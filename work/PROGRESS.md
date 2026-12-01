@@ -22,6 +22,8 @@ advisory's vulnerable code is reachable from this site's builds.
 | 12 | untrack-env (git rm --cached .env; .gitignore) | done (11:43:51-11:45) | `dependabot-addressable/12-untrack-env-V01.md` |
 | 13 | merge-push (merge into main, build, push) | done (11:44:39-11:46) | `dependabot-addressable/13-merge-push-V01.md` |
 | 14 | post-push-check (alerts closed, Pages build) | done (11:45:30-12:35; 47 min of it was the push waiting on a Keychain prompt) | `dependabot-addressable/14-post-push-check-V01.md` |
+| 15 | handoff | done (12:54:03-13:00) | `dependabot-addressable/15-handoff-V02.md`; pointer section at the top of `SESSION_HANDOFF.md` |
+| 16 | env-restore (merge in chunk 13 deleted local .env; restored from e3a2da1) | done (12:55:30-12:58) | `dependabot-addressable/16-env-restore-V01.md` |
 
 Chunks 03-09 ran in workflow `wf_2127d054-214` (11:28:46-11:38, 569 s, 7 agents, 0 errors), script `dependabot-addressable/reachability-workflow.js`. Every agent finished in under 5 minutes; the longest was chunk 04 (4 min 47 s). Header fields workflow_run_id, agent_id, transcript and prompt were filled by the main session (`fill-agent-headers.py` plus a second pass, described in that file). Transcripts are gzipped next to each chunk file and are not committed (`.gitignore`: `work/**/*.jsonl.gz`).
 
