@@ -11,6 +11,7 @@ JNSKM_Multi-Agent_Website_Reviewer.*
 # Note: .streaming-links-retry.json is NOT ignored - it needs to persist between CI runs
 
 # Secrets — never commit. Use .env.local for API keys.
+.env
 .env.local
 .env.*.local
 
@@ -26,3 +27,6 @@ __pycache__/
 .netlify/
 netlify/functions/node_modules/
 netlify/functions/package-lock.json
+
+# Agent transcripts copied into work/ (kept locally; sha256 recorded in each chunk header).
+work/**/*.jsonl.gz

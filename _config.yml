@@ -87,3 +87,5 @@ exclude:
   - CONTENT_GUIDE.md
   - MIGRATION_GUIDE.md
   - site-steward/
+  # Task work records (work/PROGRESS.md and chunk files): kept in git, not published.
+  - work/
