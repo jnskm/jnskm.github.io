@@ -11,6 +11,7 @@ JNSKM_Multi-Agent_Website_Reviewer.*
 # Note: .streaming-links-retry.json is NOT ignored - it needs to persist between CI runs
 
 # Secrets — never commit. Use .env.local for API keys.
+.env
 .env.local
 .env.*.local
 
