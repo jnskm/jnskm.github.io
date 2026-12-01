@@ -1,3 +1,21 @@
+# Session Handoff — JNSKM site
+
+## 2026-12-01 update: Dependabot alerts 6-11 fixed (addressable 2.9.1)
+
+Full handoff: `work/dependabot-addressable/15-handoff-V01.md`. Task index: `work/PROGRESS.md`.
+
+- `Gemfile.lock`: addressable 2.9.0 → 2.9.1. Alerts 6-11 are `fixed`; 0 alerts open.
+- `_config.yml`: `work/` excluded from the build. `.env` untracked and added to `.gitignore`.
+- **Owner action:** revoke the TinyPNG API key. It was readable in this public repository from
+  2025-12-18 to 2026-12-01 and remains in git history.
+- New open items (details in the full handoff): local Ruby 3.1.2 cannot install the locked
+  `public_suffix 7.0.5`, so `bundle install` rewrites `Gemfile.lock`; `check_new_music.py` copies
+  YouTube description text into `_music` bodies without escaping Liquid; `bin/serve` is published
+  on jnskm.com; the GitHub Pages build ignores `Gemfile.lock`.
+- `git push` from this Mac waits on a macOS Keychain prompt until it is answered.
+
+---
+
 # Session Handoff — JNSKM site (2026-07-13)
 
 This session built and refined **"Stay a Moment"** into a fully static feature and
