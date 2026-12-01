@@ -21,8 +21,10 @@ advisory's vulnerable code is reachable from this site's builds.
 | 11 | summary | done (11:42:24-11:44, about 2 min) | `dependabot-addressable/11-summary-V01.md` |
 | 12 | untrack-env (git rm --cached .env; .gitignore) | done (11:43:51-11:45) | `dependabot-addressable/12-untrack-env-V01.md` |
 | 13 | merge-push (merge into main, build, push) | done (11:44:39-11:46) | `dependabot-addressable/13-merge-push-V01.md` |
-| 14 | post-push-check (alerts closed, Pages build) | not started | `dependabot-addressable/14-post-push-check-V01.md` |
+| 14 | post-push-check (alerts closed, Pages build) | done (11:45:30-12:35; 47 min of it was the push waiting on a Keychain prompt) | `dependabot-addressable/14-post-push-check-V01.md` |
 
 Chunks 03-09 ran in workflow `wf_2127d054-214` (11:28:46-11:38, 569 s, 7 agents, 0 errors), script `dependabot-addressable/reachability-workflow.js`. Every agent finished in under 5 minutes; the longest was chunk 04 (4 min 47 s). Header fields workflow_run_id, agent_id, transcript and prompt were filled by the main session (`fill-agent-headers.py` plus a second pass, described in that file). Transcripts are gzipped next to each chunk file and are not committed (`.gitignore`: `work/**/*.jsonl.gz`).
 
 Decisions (2026-12-01): merge to main and push — user chose yes; `.env` — user chose untrack and ignore (chunk 12; key revocation is the user's step). Still open: local Ruby < 3.2; Liquid escaping in `check_new_music.py`.
+
+Result (2026-12-01 12:35): main pushed at 35ebcfc; Dependabot alerts 6-11 fixed; Pages build 46738947089 succeeded; work/ and .env return 404 on jnskm.com. Chunk 14 and this line are committed after the push and go out with the next push of main.
