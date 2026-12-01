@@ -20,7 +20,7 @@ advisory's vulnerable code is reachable from this site's builds.
 | 10 | exclude-work (add work/ to _config.yml exclude) | done (11:40:46-11:42, about 2 min) | `dependabot-addressable/10-exclude-work-V02.md` |
 | 11 | summary | done (11:42:24-11:44, about 2 min) | `dependabot-addressable/11-summary-V01.md` |
 | 12 | untrack-env (git rm --cached .env; .gitignore) | done (11:43:51-11:45) | `dependabot-addressable/12-untrack-env-V01.md` |
-| 13 | merge-push (merge into main, build, push) | not started | `dependabot-addressable/13-merge-push-V01.md` |
+| 13 | merge-push (merge into main, build, push) | done (11:44:39-11:46) | `dependabot-addressable/13-merge-push-V01.md` |
 | 14 | post-push-check (alerts closed, Pages build) | not started | `dependabot-addressable/14-post-push-check-V01.md` |
 
 Chunks 03-09 ran in workflow `wf_2127d054-214` (11:28:46-11:38, 569 s, 7 agents, 0 errors), script `dependabot-addressable/reachability-workflow.js`. Every agent finished in under 5 minutes; the longest was chunk 04 (4 min 47 s). Header fields workflow_run_id, agent_id, transcript and prompt were filled by the main session (`fill-agent-headers.py` plus a second pass, described in that file). Transcripts are gzipped next to each chunk file and are not committed (`.gitignore`: `work/**/*.jsonl.gz`).
