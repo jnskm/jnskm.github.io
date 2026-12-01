@@ -10,5 +10,13 @@ advisory's vulnerable code is reachable from this site's builds.
 |---|---|---|---|
 | 01 | alert-inventory | done (11:22:43-11:23:31, under 1 min) | `dependabot-addressable/01-alert-inventory-V02.md`, `01-alert-inventory-V01.json` |
 | 02 | lockfile-bump | done (11:23:38-11:27, about 4 min) | `dependabot-addressable/02-lockfile-bump-V01.md`, `02-addressable-checks.rb` |
-| 03-08 | reachability analysis and verification (workflow, 6 agents) | not started | `dependabot-addressable/03..08-*-V01.md` |
-| 09 | summary | not started | `dependabot-addressable/09-summary-V01.md` |
+| 03 | reach-idna-display (workflow agent) | running | `dependabot-addressable/03-reach-idna-display-V01.md` |
+| 04 | reach-normalize-path (workflow agent) | running | `dependabot-addressable/04-reach-normalize-path-V01.md` |
+| 05 | reach-template-match (workflow agent) | running | `dependabot-addressable/05-reach-template-match-V01.md` |
+| 06 | verify-idna-display (workflow agent) | running | `dependabot-addressable/06-verify-idna-display-V01.md` |
+| 07 | verify-normalize-path (workflow agent) | running | `dependabot-addressable/07-verify-normalize-path-V01.md` |
+| 08 | verify-template-match (workflow agent) | running | `dependabot-addressable/08-verify-template-match-V01.md` |
+| 09 | pages-build (workflow agent) | running | `dependabot-addressable/09-pages-build-V01.md` |
+| 10 | summary | not started | `dependabot-addressable/10-summary-V01.md` |
+
+Chunks 03-09 run in workflow `wf_2127d054-214` (started 2026-12-01T11:29-0800), script `dependabot-addressable/reachability-workflow.js`.
