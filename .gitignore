@@ -30,3 +30,8 @@ netlify/functions/package-lock.json
 
 # Agent transcripts copied into work/ (kept locally; sha256 recorded in each chunk header).
 work/**/*.jsonl.gz
+
+# 007 global Memory: absolute symlinks into a local folder. Not committed, because this
+# repository is public and the GitHub Pages build rejects links that point outside it.
+.claude/memory/team/007
+.claude/memory/proposals
