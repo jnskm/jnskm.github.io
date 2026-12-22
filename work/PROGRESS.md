@@ -11,6 +11,8 @@ import job; automate streaming links as much as possible.
 | 11 | review-import-job (workflow agent) | done; no blocking defect | `site-fixes/11-review-import-job-V01.md` |
 | 12 | review-public-site (workflow agent) | done; no blocking defect | `site-fixes/12-review-public-site-V01.md` |
 | 14 | fixes from chunks 11 and 12 | done | commit `site-fixes 14` |
+| 15 | merge, push, live check | done | `main` b7a75c3 pushed 2026-12-22; 129 live files match the tested build; 25 of 25 Dependabot alerts fixed |
+| 16 | import job run 51181358538 | done | created `_music/exactly-as-you-are.md` (12ffedb); Apple lookup works from GitHub Actions; Spotify lookup failed with HTTP 400 (login rejected) |
 | 13 | local tools (HE-7, A4 to A8) | not started | |
 
 ## Task: streaming-links
