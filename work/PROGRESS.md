@@ -15,7 +15,7 @@ user; site code is not changed by the review.
 | 04 | review-authoring-scripts (workflow agent) | running | `site-review/04-review-authoring-scripts-V01.md` |
 | 05-08 | verify 01-04 (workflow agents) | not started | `site-review/05-` to `08-verify-*-V01.md` |
 | 09 | completeness-check (workflow agent) | not started | `site-review/09-completeness-check-V01.md` |
-| 10 | live-browser-check (main session) | not started | `site-review/10-live-browser-check-V01.md` |
+| 10 | live-browser-check (main session) | done (11:26-11:28) | `site-review/10-live-browser-check-V01.md` |
 | 11 | summary | not started | `site-review/11-summary-V01.md` |
 
 ## Task: dependabot-addressable

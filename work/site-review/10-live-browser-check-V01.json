@@ -1,0 +1,1381 @@
+{
+ "home": [
+  {
+   "browser": "chromium",
+   "width": 1280,
+   "chips": {
+    "anxious": {
+     "chars": 966,
+     "sections": [
+      "a word",
+      "a passage",
+      "a song"
+     ],
+     "error": 0,
+     "overflow_px": 0
+    },
+    "weary": {
+     "chars": 916,
+     "sections": [
+      "a word",
+      "a passage",
+      "a song"
+     ],
+     "error": 0,
+     "overflow_px": 0
+    },
+    "grieving": {
+     "chars": 609,
+     "sections": [
+      "a word",
+      "a passage",
+      "a song"
+     ],
+     "error": 0,
+     "overflow_px": 0
+    },
+    "lonely": {
+     "chars": 1170,
+     "sections": [
+      "a word",
+      "a passage",
+      "a song"
+     ],
+     "error": 0,
+     "overflow_px": 0
+    },
+    "ashamed": {
+     "chars": 1070,
+     "sections": [
+      "a word",
+      "a passage",
+      "a song"
+     ],
+     "error": 0,
+     "overflow_px": 0
+    },
+    "doubting": {
+     "chars": 422,
+     "sections": [
+      "a word",
+      "a passage",
+      "a song"
+     ],
+     "error": 0,
+     "overflow_px": 0
+    },
+    "hopeful": {
+     "chars": 837,
+     "sections": [
+      "a word",
+      "a passage",
+      "a song"
+     ],
+     "error": 0,
+     "overflow_px": 0
+    },
+    "grateful": {
+     "chars": 897,
+     "sections": [
+      "a word",
+      "a passage",
+      "a song"
+     ],
+     "error": 0,
+     "overflow_px": 0
+    }
+   },
+   "log": [],
+   "after_forward": "chips",
+   "song_page": "https://jnskm.com/music/come-and-rest/",
+   "back_from_song": "chips or different result"
+  },
+  {
+   "browser": "chromium",
+   "width": 375,
+   "chips": {
+    "anxious": {
+     "chars": 990,
+     "sections": [
+      "a word",
+      "a passage",
+      "a song"
+     ],
+     "error": 0,
+     "overflow_px": 0
+    },
+    "weary": {
+     "chars": 687,
+     "sections": [
+      "a word",
+      "a passage",
+      "a song"
+     ],
+     "error": 0,
+     "overflow_px": 0
+    },
+    "grieving": {
+     "chars": 855,
+     "sections": [
+      "a word",
+      "a passage",
+      "a song"
+     ],
+     "error": 0,
+     "overflow_px": 0
+    },
+    "lonely": {
+     "chars": 942,
+     "sections": [
+      "a word",
+      "a passage",
+      "a song"
+     ],
+     "error": 0,
+     "overflow_px": 0
+    },
+    "ashamed": {
+     "chars": 930,
+     "sections": [
+      "a word",
+      "a passage",
+      "a song"
+     ],
+     "error": 0,
+     "overflow_px": 0
+    },
+    "doubting": {
+     "chars": 941,
+     "sections": [
+      "a word",
+      "a passage",
+      "a song"
+     ],
+     "error": 0,
+     "overflow_px": 0
+    },
+    "hopeful": {
+     "chars": 686,
+     "sections": [
+      "a word",
+      "a passage",
+      "a song"
+     ],
+     "error": 0,
+     "overflow_px": 0
+    },
+    "grateful": {
+     "chars": 734,
+     "sections": [
+      "a word",
+      "a passage",
+      "a song"
+     ],
+     "error": 0,
+     "overflow_px": 0
+    }
+   },
+   "log": [],
+   "after_forward": "chips",
+   "song_page": "https://jnskm.com/music/come-and-rest/",
+   "back_from_song": "chips or different result"
+  },
+  {
+   "browser": [
+    "webkit",
+    375,
+    720
+   ],
+   "failed": "BrowserType.launch: Executable doesn't exist at /Users/jnskm/Library/Caches/ms-playwright/webkit-2388/pw_run.sh\n\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557\n\u2551 Looks like Playwright was just installed or updated.       \u2551\n\u2551 Please run the following command to download new browsers: \u2551\n\u2551                                                            \u2551\n\u2551     playwright install            "
+  }
+ ],
+ "pages": {
+  "https://jnskm.com/": {
+   "status": 200,
+   "title": "Home | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/blog": {
+   "status": 200,
+   "title": "Blog | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/books": {
+   "status": 200,
+   "title": "Books | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/music": {
+   "status": 200,
+   "title": "Music | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/podcasts": {
+   "status": 200,
+   "title": "Podcasts | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/food/blog/2025/02/26/Food-Safety.html": {
+   "status": 200,
+   "title": "Food Safety | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/test/blog/2025/01/17/Getting_Reaquainted.html": {
+   "status": 200,
+   "title": "Getting Reaquainted | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/bible/blog/2024/06/13/acts_26_12-18.html": {
+   "status": 200,
+   "title": "Acts 26:12-18 | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/image/blog/2023/07/26/test-image-embed.html": {
+   "status": 200,
+   "title": "Test Image Embed | JNSKM",
+   "over": 0,
+   "badimg": [
+    "https://jnskm.com/assets/images/Apple_AirPods_Pro_2_01.JPG"
+   ],
+   "ph": [],
+   "log": [
+    "404 https://jnskm.com/assets/images/Apple_AirPods_Pro_2_01.JPG",
+    "console error: Failed to load resource: the server responded with a status of 404 ()"
+   ]
+  },
+  "https://jnskm.com/clothing/blog/2023/06/16/Undyed-Organic-Clothing.html": {
+   "status": 200,
+   "title": "Undyed Organic Clothing | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/starbucks/blog/2023/03/16/Starbucks-and-China.html": {
+   "status": 200,
+   "title": "Starbucks and China | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/synthetic/materials/blog/2023/01/06/nylon.html": {
+   "status": 200,
+   "title": "Nylon | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/synthetic/materials/blog/2023/01/06/nylon-diamine.html": {
+   "status": 200,
+   "title": "Nylon: Diamine | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/synthetic/materials/blog/2023/01/06/nylon-diamine-alkyl-halide.html": {
+   "status": 200,
+   "title": "Nylon: Diamine - Alkyl Halide | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/synthetic/materials/blog/2023/01/06/nylon-diamine-alkyl-halide-methane-chloride.html": {
+   "status": 200,
+   "title": "Nylon: Diamine - Alkyl Halide - Methane Chloride | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/food/blog/2023/01/04/Anticancer-Foods-Vegetables.html": {
+   "status": 200,
+   "title": "Anticancer Foods: Vegetables | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/food/blog/2023/01/04/Anticancer-Foods-Omega3.html": {
+   "status": 200,
+   "title": "Anticancer Foods: Omega-3 | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/food/blog/2023/01/04/Anticancer-Foods-Colon-Cancer.html": {
+   "status": 200,
+   "title": "Anticancer Foods: Colon Cancer | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/minimalism,/food/blog/2022/09/11/minimalism-food.html": {
+   "status": 200,
+   "title": "Minimalism: Food | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/food/blog/2022/09/10/food-as-medicine.html": {
+   "status": 200,
+   "title": "Food As Medicine | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/jekyll/blog/2022/09/09/customizations.html": {
+   "status": 200,
+   "title": "Customizations | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/jekyll/update/blog/2022/09/08/welcome-to-jekyll.html": {
+   "status": 200,
+   "title": "Welcome to Jekyll! | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/jekyll/update/blog/2022/09/08/jekyll-installed-finally.html": {
+   "status": 200,
+   "title": "Jekyll Installed, Finally. | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/books/tails-of-grace/01-sit-stay-preach/": {
+   "status": 200,
+   "title": "Book 01: Sit. Stay. Preach. | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/books/tails-of-grace/02-with-me-always/": {
+   "status": 200,
+   "title": "Book 02: With Me Always | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/books/tails-of-grace/03-one-voice/": {
+   "status": 200,
+   "title": "Book 03: One Voice. One Leash. One Lord. | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/books/tails-of-grace/04-on-business/": {
+   "status": 200,
+   "title": "Book 04: On Business | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/books/tails-of-grace/05-without-a-place/": {
+   "status": 200,
+   "title": "Book 05: Without a Place, Not Without a Shepherd | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/books/tails-of-grace/06-paws-and-reflect/": {
+   "status": 200,
+   "title": "Book 06: Paws And Reflect | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/books/tails-of-grace/07-torn-but-still-loved/": {
+   "status": 200,
+   "title": "Book 07: Torn But Still Loved | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/books/tails-of-grace/08-not-just-pedigree/": {
+   "status": 200,
+   "title": "Book 08: Not Just Pedigree | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/books/tails-of-grace/09-the-third-strand/": {
+   "status": 200,
+   "title": "Book 09: The Third Strand | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/music/99-and-one/": {
+   "status": 200,
+   "title": "99 and One | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add Bible verse here)",
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/he-knows-your-name/": {
+   "status": 200,
+   "title": "He Knows Your Name | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add Bible verse here)",
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/the-new-has-come/": {
+   "status": 200,
+   "title": "The New Has Come | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add Bible verse here)",
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/my-shepherd-rmx-ko-20250414/": {
+   "status": 200,
+   "title": "My Shepherd [RMX KO 20250414] | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/my-shepherd/": {
+   "status": 200,
+   "title": "My Shepherd | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/three-days/": {
+   "status": 200,
+   "title": "Three Days | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/forgiven/": {
+   "status": 200,
+   "title": "Forgiven | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/king-of-kings/": {
+   "status": 200,
+   "title": "King of Kings | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/no-limit-no-end/": {
+   "status": 200,
+   "title": "No Limit No End | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/music/beauty-greater/": {
+   "status": 200,
+   "title": "Beauty Greater | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/music/the-little-things/": {
+   "status": 200,
+   "title": "The Little Things | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/never-changes/": {
+   "status": 200,
+   "title": "Never Changes | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/thank-you-jesus/": {
+   "status": 200,
+   "title": "Thank You, Jesus | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/music/first-of-all/": {
+   "status": 200,
+   "title": "First Of All | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/music/still-you-see-me/": {
+   "status": 200,
+   "title": "Still You See Me | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/more-than-sparrows/": {
+   "status": 200,
+   "title": "More Than Sparrows | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/hidden/": {
+   "status": 200,
+   "title": "Hidden | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/music/shine/": {
+   "status": 200,
+   "title": "Shine | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/rest-in-me/": {
+   "status": 200,
+   "title": "Rest In Me | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/faithful-and-true/": {
+   "status": 200,
+   "title": "Faithful And True | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/strength-in-weakness/": {
+   "status": 200,
+   "title": "Strength In Weakness | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/christ-in-me/": {
+   "status": 200,
+   "title": "Christ In Me | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/trust-first/": {
+   "status": 200,
+   "title": "Trust First | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/forever/": {
+   "status": 200,
+   "title": "Forever | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/you-know-me/": {
+   "status": 200,
+   "title": "You Know Me | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/more-of-you/": {
+   "status": 200,
+   "title": "More Of You | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/gold-in-the-fire/": {
+   "status": 200,
+   "title": "Gold In The Fire | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/home/": {
+   "status": 200,
+   "title": "Home | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/come-and-rest/": {
+   "status": 200,
+   "title": "Come And Rest | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/one-more-step/": {
+   "status": 200,
+   "title": "One More Step | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/beloved/": {
+   "status": 200,
+   "title": "Beloved | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/dance-sing-celebrate/": {
+   "status": 200,
+   "title": "Dance, Sing, Celebrate | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/a-place-for-me/": {
+   "status": 200,
+   "title": "A Place For Me | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/music/full-of-mercy/": {
+   "status": 200,
+   "title": "Full Of Mercy | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/rest-in-the-lord/": {
+   "status": 200,
+   "title": "Rest In The Lord | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/perfect-peace/": {
+   "status": 200,
+   "title": "Perfect Peace | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/go-to-him/": {
+   "status": 200,
+   "title": "Go To Him | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/only-jesus/": {
+   "status": 200,
+   "title": "Only Jesus | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/your-peace/": {
+   "status": 200,
+   "title": "Your Peace | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/breathe-my-soul/": {
+   "status": 200,
+   "title": "Breathe My Soul | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/be-still-rmx20250501/": {
+   "status": 200,
+   "title": "Be Still - RMX20250501 | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/step-by-step/": {
+   "status": 200,
+   "title": "Step By Step | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/steadiness/": {
+   "status": 200,
+   "title": "Steadiness | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/right-now/": {
+   "status": 200,
+   "title": "Right Now | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/two-fish/": {
+   "status": 200,
+   "title": "Two Fish | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/stars/": {
+   "status": 200,
+   "title": "Stars | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/every-moment/": {
+   "status": 200,
+   "title": "Every Moment | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/first-love/": {
+   "status": 200,
+   "title": "First Love | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/you-stayed/": {
+   "status": 200,
+   "title": "You Stayed | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/cant-feel/": {
+   "status": 200,
+   "title": "Can't Feel | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/yours/": {
+   "status": 200,
+   "title": "Yours | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/he-will-provide/": {
+   "status": 200,
+   "title": "He Will Provide | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/surrender/": {
+   "status": 200,
+   "title": "Surrender | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/closer/": {
+   "status": 200,
+   "title": "Closer | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/rest/": {
+   "status": 200,
+   "title": "Rest | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/take-me/": {
+   "status": 200,
+   "title": "Take Me | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/guide-me/": {
+   "status": 200,
+   "title": "Guide Me | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/rise/": {
+   "status": 200,
+   "title": "Rise | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/golden/": {
+   "status": 200,
+   "title": "Golden | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/beyond/": {
+   "status": 200,
+   "title": "Beyond | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/light/": {
+   "status": 200,
+   "title": "Light | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/done/": {
+   "status": 200,
+   "title": "Done | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/never-let-go/": {
+   "status": 200,
+   "title": "Never Let Go | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/center/": {
+   "status": 200,
+   "title": "Center | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/never-alone/": {
+   "status": 200,
+   "title": "Never Alone | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/follow-me/": {
+   "status": 200,
+   "title": "Follow Me | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/choice/": {
+   "status": 200,
+   "title": "Choice | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/joy/": {
+   "status": 200,
+   "title": "Joy | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/peace/": {
+   "status": 200,
+   "title": "Peace | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/dance/": {
+   "status": 200,
+   "title": "Dance | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/eternal/": {
+   "status": 200,
+   "title": "Eternal | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/the-word-made-flesh/": {
+   "status": 200,
+   "title": "The Word Made Flesh | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/be-still/": {
+   "status": 200,
+   "title": "Be Still | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/blessed/": {
+   "status": 200,
+   "title": "Blessed | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/fear-not/": {
+   "status": 200,
+   "title": "Fear Not | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [
+    "(Add inspiration and background for this song)",
+    "(Add lyrics here)",
+    "(Add lyrics here)"
+   ],
+   "log": []
+  },
+  "https://jnskm.com/music/persist/": {
+   "status": 200,
+   "title": "Persist | JNSKM",
+   "over": 0,
+   "badimg": [],
+   "ph": [],
+   "log": []
+  },
+  "https://jnskm.com/synthetic/materials/blog/2023/01/06/2023-01-06-nylon-diamine.markdown": {
+   "status": 404,
+   "title": "Page not found \u00b7 GitHub Pages",
+   "over": 325,
+   "badimg": [],
+   "ph": [],
+   "log": [
+    "404 https://jnskm.com/synthetic/materials/blog/2023/01/06/2023-01-06-nylon-diamine.markdown",
+    "console error: Failed to load resource: the server responded with a status of 404 ()"
+   ]
+  },
+  "https://jnskm.com/synthetic/materials/blog/2023/01/06/2023-01-06-nylon-diamine-alkyl-halide": {
+   "status": 404,
+   "title": "Page not found \u00b7 GitHub Pages",
+   "over": 325,
+   "badimg": [],
+   "ph": [],
+   "log": [
+    "404 https://jnskm.com/synthetic/materials/blog/2023/01/06/2023-01-06-nylon-diamine-alkyl-halide",
+    "console error: Failed to load resource: the server responded with a status of 404 ()"
+   ]
+  }
+ },
+ "external_hosts": {
+  "youtu.be": 78,
+  "music.youtube.com": 32,
+  "open.spotify.com": 19,
+  "www.amazon.com": 10,
+  "music.apple.com": 3,
+  "help.github.com": 2,
+  "githubstatus.com": 2,
+  "twitter.com": 2,
+  "www.nytimes.com": 1,
+  "www.fastcompany.com": 1,
+  "jekyllrb.com": 1,
+  "github.com": 1,
+  "talk.jekyllrb.com": 1,
+  "jnskm.github.io": 1,
+  "music.amazon.com": 1
+ }
+}
