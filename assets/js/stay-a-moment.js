@@ -148,20 +148,29 @@
     scrollToTop();
   }
 
+  // Counts view changes, so a result that loads late (after Back, or after another
+  // choice) is not shown over the current view.
+  let view = 0;
+  let shown = null; // the feeling whose result is in the page
+
   async function pick(feelingKey) {
+    const mine = ++view;
     hide(prompt);
     hide(result);
     show(loading);
     try {
       const data = await loadData();
+      if (mine !== view) return;
       const m = (data.moments || {})[feelingKey];
       if (!m) { renderError('That one isn’t ready yet. Please try another.'); }
       else { renderTriad(m, data.passages || {}); }
+      shown = feelingKey;
     } catch (err) {
+      if (mine !== view) return;
+      shown = null;
       renderError('Something went wrong. Please try again in a moment.');
-    } finally {
-      showResult();
     }
+    showResult();
   }
 
   // --- Wire events ---
@@ -176,8 +185,15 @@
     pick(key);
   });
 
-  // Back button (or gesture) → return to the chips.
-  window.addEventListener('popstate', () => {
-    showPrompt();
+  // Back → return to the chips. Forward → show that feeling again: the same result
+  // if it is still on the page, otherwise a new passage.
+  window.addEventListener('popstate', (ev) => {
+    const key = ev.state && ev.state.sam;
+    if (!key) { view++; showPrompt(); }
+    else if (key === shown) { view++; showResult(); }
+    else pick(key);
   });
+
+  // Returning from a song or book page that the browser had to reload.
+  if (history.state && history.state.sam) pick(history.state.sam);
 })();
