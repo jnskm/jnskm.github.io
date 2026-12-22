@@ -59,3 +59,47 @@ def spotify_links():
         page = get_json(url, headers={"Authorization": f"Bearer {token}"})
         albums, url = albums + page["items"], page.get("next")
     return unique((a["name"], a["external_urls"]["spotify"]) for a in albums if a["total_tracks"] == 1)
+
+
+def set_link(text, field, url):
+    """Write `field: "url"` in the front matter if the field is empty or absent."""
+    head, front, body = text.split("---\n", 2)
+    line = f'{field}: "{url}"'
+    current = re.search(rf"^{field}:[ \t]*(.*)$", front, re.M)
+    if not current:
+        front += line + "\n"
+    elif current.group(1).strip() in ("", '""', "''"):
+        front = front[:current.start()] + line + front[current.end():]
+    return "---\n".join((head, front, body))
+
+
+def fill_links(dry_run=False):
+    """Returns (names of changed files, warnings)."""
+    sources, warnings, changed = {}, [], []
+    for field, load in (("spotify", spotify_links), ("apple_music", apple_links)):
+        try:
+            sources[field] = load()
+            if not sources[field]:
+                warnings.append(f"{field}: the service returned no singles")
+        except Exception as e:
+            warnings.append(f"{field}: lookup failed: {e}")
+    for path in sorted(MUSIC_DIR.glob("[!_]*.md")):
+        text = new = path.read_text(encoding="utf-8")
+        title = re.search(r'^title:\s*"?(.*?)"?\s*$', text, re.M)
+        video = re.search(r'^youtube:.*?(?:youtu\.be/|v=)([\w-]{11})', text, re.M)
+        if video:
+            new = set_link(new, "youtube_music", f"https://music.youtube.com/watch?v={video.group(1)}")
+        for field, links in sources.items():
+            if title and title_key(title.group(1)) in links:
+                new = set_link(new, field, links[title_key(title.group(1))])
+        if new != text:
+            changed.append(path.name)
+            if not dry_run:
+                path.write_text(new, encoding="utf-8")
+    return changed, warnings
+
+
+if __name__ == "__main__":
+    files, problems = fill_links("--dry-run" in sys.argv)
+    print(f"{len(files)} files:", *files)
+    print(*(f"::warning::{p}" for p in problems), sep="\n")
