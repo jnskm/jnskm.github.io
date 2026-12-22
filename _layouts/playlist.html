@@ -46,6 +46,12 @@ layout: default
       {% for slug in this_playlist.song_slugs %}
         {% assign song = songs_lite[slug] %}
         {% if song %}
+          {% comment %} Use the links on the song's own page, which the daily job keeps current. {% endcomment %}
+          {% assign links = song.streaming %}
+          {% if song.streaming.youtube %}
+            {% assign song_page = site.music | where: "youtube", song.streaming.youtube | first %}
+            {% if song_page %}{% assign links = song_page %}{% endif %}
+          {% endif %}
           <li class="playlist-song">
             <div class="playlist-song-info">
               <p class="playlist-song-title">
@@ -57,11 +63,11 @@ layout: default
               <p class="playlist-song-scripture">inspired by {{ song.scripture_ref }}</p>
             </div>
             <div class="playlist-song-links">
-              {% if song.streaming.youtube %}<a href="{{ song.streaming.youtube }}" target="_blank" rel="noopener">YouTube</a>{% endif %}
-              {% if song.streaming.youtube_music %}<a href="{{ song.streaming.youtube_music }}" target="_blank" rel="noopener">YouTube Music</a>{% endif %}
-              {% if song.streaming.spotify %}<a href="{{ song.streaming.spotify }}" target="_blank" rel="noopener">Spotify</a>{% endif %}
-              {% if song.streaming.apple_music %}<a href="{{ song.streaming.apple_music }}" target="_blank" rel="noopener">Apple Music</a>{% endif %}
-              {% if song.streaming.amazon_music %}<a href="{{ song.streaming.amazon_music }}" target="_blank" rel="noopener">Amazon Music</a>{% endif %}
+              {% if links.youtube and links.youtube != "" %}<a href="{{ links.youtube }}" target="_blank" rel="noopener">YouTube</a>{% endif %}
+              {% if links.youtube_music and links.youtube_music != "" %}<a href="{{ links.youtube_music }}" target="_blank" rel="noopener">YouTube Music</a>{% endif %}
+              {% if links.spotify and links.spotify != "" %}<a href="{{ links.spotify }}" target="_blank" rel="noopener">Spotify</a>{% endif %}
+              {% if links.apple_music and links.apple_music != "" %}<a href="{{ links.apple_music }}" target="_blank" rel="noopener">Apple Music</a>{% endif %}
+              {% if links.amazon_music and links.amazon_music != "" %}<a href="{{ links.amazon_music }}" target="_blank" rel="noopener">Amazon Music</a>{% endif %}
             </div>
           </li>
         {% endif %}

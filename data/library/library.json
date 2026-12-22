@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "built_at": "2026-12-22T19:43:19Z",
+  "built_at": "2026-12-22T19:46:01Z",
   "vocabulary": {
     "themes": [
       "afraid",
@@ -6389,6 +6389,7 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/b3Lo4a_wahY",
+        "apple_music": "https://music.apple.com/us/album/99-and-one-single/6823836133",
         "youtube_music": "https://music.youtube.com/watch?v=b3Lo4a_wahY"
       },
       "themes": [
@@ -6432,6 +6433,7 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/RoFy80UpDV4",
+        "apple_music": "https://music.apple.com/us/album/be-still-single/1801049114",
         "youtube_music": "https://music.youtube.com/watch?v=RoFy80UpDV4"
       },
       "themes": [
@@ -6452,6 +6454,7 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/3kHcGGNn7Y4",
+        "apple_music": "https://music.apple.com/us/album/be-still-rmx20250501-single/1812112936",
         "youtube_music": "https://music.youtube.com/watch?v=3kHcGGNn7Y4"
       },
       "themes": [
@@ -6472,6 +6475,7 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/UjOND3ru0Xk",
+        "apple_music": "https://music.apple.com/us/album/beauty-greater-single/1869285537",
         "youtube_music": "https://music.youtube.com/watch?v=UjOND3ru0Xk"
       },
       "themes": [
@@ -6493,6 +6497,7 @@
       "streaming": {
         "youtube": "https://youtu.be/TpaSPATIP_A",
         "spotify": "https://open.spotify.com/album/5wmXFPG5Hcy2FyaA7ykv4G?si=e6DXT4TJS8SppUuDWZdJ7g",
+        "apple_music": "https://music.apple.com/us/album/beloved-single/1826555008",
         "youtube_music": "https://music.youtube.com/watch?v=TpaSPATIP_A"
       },
       "themes": [
@@ -6553,6 +6558,7 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/7f7Y1m7pJm4",
+        "apple_music": "https://music.apple.com/us/album/breathe-my-soul-single/1817795145",
         "youtube_music": "https://music.youtube.com/watch?v=7f7Y1m7pJm4"
       },
       "themes": [
@@ -6634,6 +6640,7 @@
       "streaming": {
         "youtube": "https://youtu.be/-hnP6vu772M",
         "spotify": "https://open.spotify.com/album/1iFMzBA3RW42jhZWA3hftR?si=zbPBEOJIRqWAUdQpr3ZGeQ",
+        "apple_music": "https://music.apple.com/us/album/christ-in-me-single/1842192115",
         "youtube_music": "https://music.youtube.com/watch?v=-hnP6vu772M"
       },
       "themes": [
@@ -6654,6 +6661,7 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/h2SwqHq3s3s",
+        "apple_music": "https://music.apple.com/us/album/closer-single/1805991019",
         "youtube_music": "https://music.youtube.com/watch?v=h2SwqHq3s3s"
       },
       "themes": [
@@ -6673,7 +6681,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "spotify": "https://open.spotify.com/album/1I85yh2eaiHudUGf52ZUZ4?si=fcfm2itpTTmCFqrvOe_acQ"
+        "spotify": "https://open.spotify.com/album/1I85yh2eaiHudUGf52ZUZ4?si=fcfm2itpTTmCFqrvOe_acQ",
+        "apple_music": "https://music.apple.com/us/album/come-and-rest-single/1829982572"
       },
       "themes": [
         "weary",
@@ -6714,6 +6723,7 @@
       "streaming": {
         "youtube": "https://youtu.be/oEdYUuctK4E",
         "spotify": "https://open.spotify.com/album/5lLrtbXj5Nj8fafKTEzXm0?si=iys3z3jeTqeun8CTmyqXPA",
+        "apple_music": "https://music.apple.com/us/album/dance-sing-celebrate-single/1824100125",
         "youtube_music": "https://music.youtube.com/watch?v=oEdYUuctK4E"
       },
       "themes": [
@@ -6734,6 +6744,7 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/8yGFPQEiLNE",
+        "apple_music": "https://music.apple.com/us/album/done-single/1811311798",
         "youtube_music": "https://music.youtube.com/watch?v=8yGFPQEiLNE"
       },
       "themes": [
@@ -6754,6 +6765,7 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/_avOIbESHIQ?si=zGskufxb6hm5sBmv",
+        "apple_music": "https://music.apple.com/us/album/eternal-single/1811310183",
         "youtube_music": "https://music.youtube.com/watch?v=_avOIbESHIQ"
       },
       "themes": [
@@ -6774,6 +6786,7 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/khOHhvp-40k",
+        "apple_music": "https://music.apple.com/us/album/every-moment-single/1805978319",
         "youtube_music": "https://music.youtube.com/watch?v=khOHhvp-40k"
       },
       "themes": [
@@ -6795,6 +6808,7 @@
       "streaming": {
         "youtube": "https://youtu.be/KvYy7KVgKIE",
         "spotify": "https://open.spotify.com/album/3MkVPQPRZnUj1tkbWYvRLc?si=N5t6ABQIQQ-2W_nsTJDtJw",
+        "apple_music": "https://music.apple.com/us/album/faithful-and-true-single/1844116340",
         "youtube_music": "https://music.youtube.com/watch?v=KvYy7KVgKIE"
       },
       "themes": [
@@ -6814,7 +6828,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/oMuCZPgZG4I"
+        "youtube": "https://youtu.be/oMuCZPgZG4I",
+        "apple_music": "https://music.apple.com/us/album/fear-not-single/1802770921",
+        "youtube_music": "https://music.youtube.com/watch?v=oMuCZPgZG4I"
       },
       "themes": [
         "afraid",
@@ -6833,7 +6849,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/j55-_6OM_XA"
+        "youtube": "https://youtu.be/j55-_6OM_XA",
+        "youtube_music": "https://music.youtube.com/watch?v=j55-_6OM_XA"
       },
       "themes": [
         "loved",
@@ -6852,7 +6869,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/sEK3xADjW2M"
+        "youtube": "https://youtu.be/sEK3xADjW2M",
+        "apple_music": "https://music.apple.com/us/album/first-of-all-single/1859465080",
+        "youtube_music": "https://music.youtube.com/watch?v=sEK3xADjW2M"
       },
       "themes": [
         "striving",
@@ -6871,7 +6890,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/o5XrBpqNx7g"
+        "youtube": "https://youtu.be/o5XrBpqNx7g",
+        "apple_music": "https://music.apple.com/us/album/follow-me-single/1811310101",
+        "youtube_music": "https://music.youtube.com/watch?v=o5XrBpqNx7g"
       },
       "themes": [
         "called",
@@ -6891,7 +6912,9 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/NMDIkrOPT4M",
-        "spotify": "https://open.spotify.com/album/7pMzAp1sIz3UblWJkzFdT3?si=_8ld1sbLQsSL2_MnsEqk_A"
+        "spotify": "https://open.spotify.com/album/7pMzAp1sIz3UblWJkzFdT3?si=_8ld1sbLQsSL2_MnsEqk_A",
+        "apple_music": "https://music.apple.com/us/album/forever-single/1841221338",
+        "youtube_music": "https://music.youtube.com/watch?v=NMDIkrOPT4M"
       },
       "themes": [
         "anxious",
@@ -6911,6 +6934,7 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/emcpTcVba64",
+        "apple_music": "https://music.apple.com/us/album/forgiven-single/1890871026",
         "youtube_music": "https://music.youtube.com/watch?v=emcpTcVba64"
       },
       "themes": [
@@ -6930,7 +6954,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/utsJ9MbvtTk"
+        "youtube": "https://youtu.be/utsJ9MbvtTk",
+        "apple_music": "https://music.apple.com/us/album/full-of-mercy-single/1820816103",
+        "youtube_music": "https://music.youtube.com/watch?v=utsJ9MbvtTk"
       },
       "themes": [
         "guilty",
@@ -6949,7 +6975,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/dAuZZw_hINA"
+        "youtube": "https://youtu.be/dAuZZw_hINA",
+        "apple_music": "https://music.apple.com/us/album/go-to-him-single/1819503557",
+        "youtube_music": "https://music.youtube.com/watch?v=dAuZZw_hINA"
       },
       "themes": [
         "grateful",
@@ -6969,7 +6997,9 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/l1e3gGY1ymE",
-        "spotify": "https://open.spotify.com/album/4o3RqTHSlhq0XjLR1uCYAe?si=9eCHoO1xTU2OgiZoLoCxsg"
+        "spotify": "https://open.spotify.com/album/4o3RqTHSlhq0XjLR1uCYAe?si=9eCHoO1xTU2OgiZoLoCxsg",
+        "apple_music": "https://music.apple.com/us/album/gold-in-the-fire-single/1837771207",
+        "youtube_music": "https://music.youtube.com/watch?v=l1e3gGY1ymE"
       },
       "themes": [
         "weary",
@@ -6988,7 +7018,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/ajfHHtDxb-Y"
+        "youtube": "https://youtu.be/ajfHHtDxb-Y",
+        "youtube_music": "https://music.youtube.com/watch?v=ajfHHtDxb-Y"
       },
       "themes": [
         "waiting",
@@ -7007,7 +7038,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/a7Oa8BKTI-Q"
+        "youtube": "https://youtu.be/a7Oa8BKTI-Q",
+        "youtube_music": "https://music.youtube.com/watch?v=a7Oa8BKTI-Q"
       },
       "themes": [
         "confused",
@@ -7027,6 +7059,7 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/n9wCWFutYUY",
+        "apple_music": "https://music.apple.com/us/album/he-knows-your-name-single/6814470364",
         "youtube_music": "https://music.youtube.com/watch?v=n9wCWFutYUY"
       },
       "themes": [
@@ -7046,7 +7079,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/6XRDDaX0KGw"
+        "youtube": "https://youtu.be/6XRDDaX0KGw",
+        "youtube_music": "https://music.youtube.com/watch?v=6XRDDaX0KGw"
       },
       "themes": [
         "anxious",
@@ -7066,7 +7100,9 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/i3ljv2atp24",
-        "spotify": "https://open.spotify.com/album/4BJh2NMsv0p2TiE4u4406h?si=iJfoISvvRDiXLTL2VJm7nw"
+        "spotify": "https://open.spotify.com/album/4BJh2NMsv0p2TiE4u4406h?si=iJfoISvvRDiXLTL2VJm7nw",
+        "apple_music": "https://music.apple.com/us/album/hidden-single/1847222656",
+        "youtube_music": "https://music.youtube.com/watch?v=i3ljv2atp24"
       },
       "themes": [
         "lonely",
@@ -7086,7 +7122,9 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/5oPXMtrdjoQ",
-        "spotify": "https://open.spotify.com/album/5oe5XjejunkW5HvakRs838?si=EWcsB0OMSHazbC2nfQGAWA"
+        "spotify": "https://open.spotify.com/album/5oe5XjejunkW5HvakRs838?si=EWcsB0OMSHazbC2nfQGAWA",
+        "apple_music": "https://music.apple.com/us/album/home-single/1832698602",
+        "youtube_music": "https://music.youtube.com/watch?v=5oPXMtrdjoQ"
       },
       "themes": [
         "anxious",
@@ -7105,7 +7143,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/2FTCwu71Qgo"
+        "youtube": "https://youtu.be/2FTCwu71Qgo",
+        "youtube_music": "https://music.youtube.com/watch?v=2FTCwu71Qgo"
       },
       "themes": [
         "weary",
@@ -7125,6 +7164,7 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/XkdWtzgIE3o",
+        "apple_music": "https://music.apple.com/us/album/king-of-kings-single/1889149941",
         "youtube_music": "https://music.youtube.com/watch?v=XkdWtzgIE3o"
       },
       "themes": [
@@ -7143,7 +7183,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/M3bue0trxo0"
+        "youtube": "https://youtu.be/M3bue0trxo0",
+        "apple_music": "https://music.apple.com/us/album/light-single/1811307044",
+        "youtube_music": "https://music.youtube.com/watch?v=M3bue0trxo0"
       },
       "themes": [
         "loved",
@@ -7163,7 +7205,9 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/H3S76JyJTh8",
-        "spotify": "https://open.spotify.com/album/3eAjok7enQ8tYVEi7BsxCH?si=iCieTDsaSY2uihRufu4AHg"
+        "spotify": "https://open.spotify.com/album/3eAjok7enQ8tYVEi7BsxCH?si=iCieTDsaSY2uihRufu4AHg",
+        "apple_music": "https://music.apple.com/us/album/more-of-you-single/1839642902",
+        "youtube_music": "https://music.youtube.com/watch?v=H3S76JyJTh8"
       },
       "themes": [
         "lonely",
@@ -7182,7 +7226,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/3pmxEuCJ4Ks"
+        "youtube": "https://youtu.be/3pmxEuCJ4Ks",
+        "apple_music": "https://music.apple.com/us/album/more-than-sparrows-single/1848231775",
+        "youtube_music": "https://music.youtube.com/watch?v=3pmxEuCJ4Ks"
       },
       "themes": [
         "anxious",
@@ -7202,6 +7248,7 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/RvgXSXn_ay8",
+        "apple_music": "https://music.apple.com/us/album/my-shepherd-single/1893022958",
         "youtube_music": "https://music.youtube.com/watch?v=RvgXSXn_ay8"
       },
       "themes": [
@@ -7241,7 +7288,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/ak4YYYFfH4g"
+        "youtube": "https://youtu.be/ak4YYYFfH4g",
+        "youtube_music": "https://music.youtube.com/watch?v=ak4YYYFfH4g"
       },
       "themes": [
         "lonely",
@@ -7260,7 +7308,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/BDxfXENOSis"
+        "youtube": "https://youtu.be/BDxfXENOSis",
+        "apple_music": "https://music.apple.com/us/album/never-changes-single/1865262545",
+        "youtube_music": "https://music.youtube.com/watch?v=BDxfXENOSis"
       },
       "themes": [
         "grieving",
@@ -7279,7 +7329,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/Iv7oJZzlJRo"
+        "youtube": "https://youtu.be/Iv7oJZzlJRo",
+        "youtube_music": "https://music.youtube.com/watch?v=Iv7oJZzlJRo"
       },
       "themes": [
         "discouraged",
@@ -7299,6 +7350,7 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/Q8CI_kJ_P6A",
+        "apple_music": "https://music.apple.com/us/album/no-limit-no-end-single/1871914144",
         "youtube_music": "https://music.youtube.com/watch?v=Q8CI_kJ_P6A"
       },
       "themes": [
@@ -7319,7 +7371,9 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/rCURa8DmaUw",
-        "spotify": "https://open.spotify.com/album/04s6k1J66TesmhUNklI44C?si=CF6fjb6gS8q8yFmV0hf_JA"
+        "spotify": "https://open.spotify.com/album/04s6k1J66TesmhUNklI44C?si=CF6fjb6gS8q8yFmV0hf_JA",
+        "apple_music": "https://music.apple.com/us/album/one-more-step-single/1827362314",
+        "youtube_music": "https://music.youtube.com/watch?v=rCURa8DmaUw"
       },
       "themes": [
         "weary",
@@ -7338,7 +7392,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/AuWZT0FW3Y4"
+        "youtube": "https://youtu.be/AuWZT0FW3Y4",
+        "apple_music": "https://music.apple.com/us/album/only-jesus-single/1819490344",
+        "youtube_music": "https://music.youtube.com/watch?v=AuWZT0FW3Y4"
       },
       "themes": [
         "striving",
@@ -7357,7 +7413,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/qf2iKjmIcRA"
+        "youtube": "https://youtu.be/qf2iKjmIcRA",
+        "youtube_music": "https://music.youtube.com/watch?v=qf2iKjmIcRA"
       },
       "themes": [
         "anxious",
@@ -7376,7 +7433,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/HOwdVrzd16Y"
+        "youtube": "https://youtu.be/HOwdVrzd16Y",
+        "apple_music": "https://music.apple.com/us/album/perfect-peace-single/1820615505",
+        "youtube_music": "https://music.youtube.com/watch?v=HOwdVrzd16Y"
       },
       "themes": [
         "anxious",
@@ -7397,7 +7456,8 @@
       "streaming": {
         "youtube": "https://youtu.be/js2OSs1NIkw",
         "spotify": "https://open.spotify.com/album/0BGLmmFbVeN1s9Fx09j3PN?si=hJlZgUZPSXm8VpNzfYChCQ",
-        "apple_music": "https://music.apple.com/us/album/persist-single/1802387783"
+        "apple_music": "https://music.apple.com/us/album/persist-single/1802387783",
+        "youtube_music": "https://music.youtube.com/watch?v=js2OSs1NIkw"
       },
       "themes": [
         "weary",
@@ -7416,7 +7476,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/NRkgHJIQOxY"
+        "youtube": "https://youtu.be/NRkgHJIQOxY",
+        "youtube_music": "https://music.youtube.com/watch?v=NRkgHJIQOxY"
       },
       "themes": [
         "weary",
@@ -7436,7 +7497,9 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/U0cRBsHjjQo",
-        "spotify": "https://open.spotify.com/album/1JFMH4bYAeDxCS5mSKupZt?si=j3Oan1jNTVOIPZbXE4KAVQ"
+        "spotify": "https://open.spotify.com/album/1JFMH4bYAeDxCS5mSKupZt?si=j3Oan1jNTVOIPZbXE4KAVQ",
+        "apple_music": "https://music.apple.com/us/album/rest-in-me-single/1844335308",
+        "youtube_music": "https://music.youtube.com/watch?v=U0cRBsHjjQo"
       },
       "themes": [
         "weary",
@@ -7455,7 +7518,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/QeSgNBU5IWI"
+        "youtube": "https://youtu.be/QeSgNBU5IWI",
+        "apple_music": "https://music.apple.com/us/album/rest-in-the-lord-single/1820741876",
+        "youtube_music": "https://music.youtube.com/watch?v=QeSgNBU5IWI"
       },
       "themes": [
         "weary",
@@ -7474,7 +7539,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/1VImArqXhXg"
+        "youtube": "https://youtu.be/1VImArqXhXg",
+        "apple_music": "https://music.apple.com/us/album/right-now-single/1808224026",
+        "youtube_music": "https://music.youtube.com/watch?v=1VImArqXhXg"
       },
       "themes": [
         "grateful",
@@ -7493,7 +7560,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/60oHyZaa0zg"
+        "youtube": "https://youtu.be/60oHyZaa0zg",
+        "youtube_music": "https://music.youtube.com/watch?v=60oHyZaa0zg"
       },
       "themes": [
         "afraid",
@@ -7513,7 +7581,9 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/wPyMR9mpvrE",
-        "spotify": "https://open.spotify.com/album/6qLJw7uQc8RCova4fPGuQT?si=af3K8MSHQSmr6eUgPW2A7g"
+        "spotify": "https://open.spotify.com/album/6qLJw7uQc8RCova4fPGuQT?si=af3K8MSHQSmr6eUgPW2A7g",
+        "apple_music": "https://music.apple.com/us/album/shine-single/1844466205",
+        "youtube_music": "https://music.youtube.com/watch?v=wPyMR9mpvrE"
       },
       "themes": [
         "hopeful",
@@ -7532,7 +7602,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/AZA5db2NhJw"
+        "youtube": "https://youtu.be/AZA5db2NhJw",
+        "apple_music": "https://music.apple.com/us/album/stars-single/1806865231",
+        "youtube_music": "https://music.youtube.com/watch?v=AZA5db2NhJw"
       },
       "themes": [
         "hopeful",
@@ -7551,7 +7623,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/mCdgwQcPRdQ"
+        "youtube": "https://youtu.be/mCdgwQcPRdQ",
+        "apple_music": "https://music.apple.com/us/album/steadiness-single/1809297870",
+        "youtube_music": "https://music.youtube.com/watch?v=mCdgwQcPRdQ"
       },
       "themes": [
         "afraid",
@@ -7570,7 +7644,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/8bbGTxM4Pqk"
+        "youtube": "https://youtu.be/8bbGTxM4Pqk",
+        "apple_music": "https://music.apple.com/us/album/step-by-step-single/1811524691",
+        "youtube_music": "https://music.youtube.com/watch?v=8bbGTxM4Pqk"
       },
       "themes": [
         "waiting",
@@ -7589,7 +7665,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/MtaVMnbZSsg"
+        "youtube": "https://youtu.be/MtaVMnbZSsg",
+        "apple_music": "https://music.apple.com/us/album/still-you-see-me-single/1851692145",
+        "youtube_music": "https://music.youtube.com/watch?v=MtaVMnbZSsg"
       },
       "themes": [
         "forgotten",
@@ -7609,7 +7687,9 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/cZ4RIYDBCMQ",
-        "spotify": "https://open.spotify.com/album/1ZBTfUqVsGySjn8FVj2ICd?si=BL3pQvLLRviFBMf6Smfogw"
+        "spotify": "https://open.spotify.com/album/1ZBTfUqVsGySjn8FVj2ICd?si=BL3pQvLLRviFBMf6Smfogw",
+        "apple_music": "https://music.apple.com/us/album/strength-in-weakness-single/1842881721",
+        "youtube_music": "https://music.youtube.com/watch?v=cZ4RIYDBCMQ"
       },
       "themes": [
         "weary",
@@ -7628,7 +7708,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/AEvvQ5zFnLY"
+        "youtube": "https://youtu.be/AEvvQ5zFnLY",
+        "youtube_music": "https://music.youtube.com/watch?v=AEvvQ5zFnLY"
       },
       "themes": [
         "striving",
@@ -7647,7 +7728,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/WU5Gg2GeN8g"
+        "youtube": "https://youtu.be/WU5Gg2GeN8g",
+        "youtube_music": "https://music.youtube.com/watch?v=WU5Gg2GeN8g"
       },
       "themes": [
         "weary",
@@ -7689,7 +7771,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/v2xaKxmfvcI"
+        "youtube": "https://youtu.be/v2xaKxmfvcI",
+        "apple_music": "https://music.apple.com/us/album/the-little-things-single/1868632627",
+        "youtube_music": "https://music.youtube.com/watch?v=v2xaKxmfvcI"
       },
       "themes": [
         "grateful",
@@ -7709,6 +7793,7 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/cg_70JY0Upg",
+        "apple_music": "https://music.apple.com/us/album/the-new-has-come-single/6802086815",
         "youtube_music": "https://music.youtube.com/watch?v=cg_70JY0Upg"
       },
       "themes": [
@@ -7728,7 +7813,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/mFJlclakrLU?si=J9oNmn6fqJwytL2V"
+        "youtube": "https://youtu.be/mFJlclakrLU?si=J9oNmn6fqJwytL2V",
+        "youtube_music": "https://music.youtube.com/watch?v=mFJlclakrLU"
       },
       "themes": [
         "loved",
@@ -7748,6 +7834,7 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/RslmDgrluQU",
+        "apple_music": "https://music.apple.com/us/album/three-days-single/1891003531",
         "youtube_music": "https://music.youtube.com/watch?v=RslmDgrluQU"
       },
       "themes": [
@@ -7768,7 +7855,9 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/nLLBRZI9vxA",
-        "spotify": "https://open.spotify.com/album/1kplUwEYMu9ulsVlPm0M9o?si=yLUuMACSSmSY5TYnWepAVA"
+        "spotify": "https://open.spotify.com/album/1kplUwEYMu9ulsVlPm0M9o?si=yLUuMACSSmSY5TYnWepAVA",
+        "apple_music": "https://music.apple.com/us/album/trust-first-single/1841543713",
+        "youtube_music": "https://music.youtube.com/watch?v=nLLBRZI9vxA"
       },
       "themes": [
         "anxious",
@@ -7787,7 +7876,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/dnN5H6UqNQQ"
+        "youtube": "https://youtu.be/dnN5H6UqNQQ",
+        "youtube_music": "https://music.youtube.com/watch?v=dnN5H6UqNQQ"
       },
       "themes": [
         "trusting",
@@ -7807,7 +7897,9 @@
       "is_korean": false,
       "streaming": {
         "youtube": "https://youtu.be/R0U3Be3CBp4",
-        "spotify": "https://open.spotify.com/album/76Uwkw9kHKwUKTmEfQhGoR?si=HAvB4SByQYyYi1LVSUYeng"
+        "spotify": "https://open.spotify.com/album/76Uwkw9kHKwUKTmEfQhGoR?si=HAvB4SByQYyYi1LVSUYeng",
+        "apple_music": "https://music.apple.com/us/album/you-know-me-single/1840687157",
+        "youtube_music": "https://music.youtube.com/watch?v=R0U3Be3CBp4"
       },
       "themes": [
         "lonely",
@@ -7826,7 +7918,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/Xo8dv0DCmf4"
+        "youtube": "https://youtu.be/Xo8dv0DCmf4",
+        "youtube_music": "https://music.youtube.com/watch?v=Xo8dv0DCmf4"
       },
       "themes": [
         "lonely",
@@ -7845,7 +7938,9 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/ovc3UZyzcUY"
+        "youtube": "https://youtu.be/ovc3UZyzcUY",
+        "apple_music": "https://music.apple.com/us/album/your-peace-single/1818864928",
+        "youtube_music": "https://music.youtube.com/watch?v=ovc3UZyzcUY"
       },
       "themes": [
         "anxious",
@@ -7864,7 +7959,8 @@
       "is_remix": false,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/adjEab-Ykbk"
+        "youtube": "https://youtu.be/adjEab-Ykbk",
+        "youtube_music": "https://music.youtube.com/watch?v=adjEab-Ykbk"
       },
       "themes": [
         "ashamed",
