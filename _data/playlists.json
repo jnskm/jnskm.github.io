@@ -42,8 +42,11 @@
       "fear-not",
       "more-than-sparrows",
       "forever",
+      "he-knows-your-name",
       "he-will-provide",
       "home",
+      "my-shepherd",
+      "my-shepherd-remix-ko",
       "peace",
       "perfect-peace",
       "rest-in-the-lord",
@@ -52,7 +55,7 @@
       "trust-first",
       "your-peace"
     ],
-    "song_count": 15,
+    "song_count": 18,
     "streaming_playlists": {}
   },
   {
@@ -65,9 +68,11 @@
       "lonely"
     ],
     "song_slugs": [
+      "99-and-one",
       "cant-feel",
       "closer",
       "dance",
+      "he-knows-your-name",
       "hidden",
       "never-alone",
       "never-changes",
@@ -75,7 +80,7 @@
       "you-know-me",
       "you-stayed"
     ],
-    "song_count": 9,
+    "song_count": 11,
     "streaming_playlists": {}
   },
   {
@@ -115,14 +120,17 @@
       "tempted"
     ],
     "song_slugs": [
+      "forgiven",
       "full-of-mercy",
+      "three-days",
       "yours",
       "beloved",
       "strength-in-weakness",
       "thank-you-jesus",
+      "the-new-has-come",
       "you-know-me"
     ],
-    "song_count": 6,
+    "song_count": 9,
     "streaming_playlists": {}
   },
   {
@@ -135,6 +143,7 @@
     ],
     "song_slugs": [
       "golden",
+      "step-by-step",
       "a-place-for-me",
       "beauty-greater",
       "beyond",
@@ -150,6 +159,7 @@
       "gold-in-the-fire",
       "he-will-provide",
       "joy",
+      "king-of-kings",
       "light",
       "never-changes",
       "never-let-go",
@@ -163,10 +173,11 @@
       "stars",
       "still-you-see-me",
       "the-little-things",
+      "the-new-has-come",
       "the-word-made-flesh",
       "two-fish"
     ],
-    "song_count": 31,
+    "song_count": 34,
     "streaming_playlists": {}
   },
   {
@@ -197,6 +208,8 @@
       "home",
       "joy",
       "light",
+      "my-shepherd",
+      "my-shepherd-remix-ko",
       "no-limit-no-end",
       "perfect-peace",
       "stars",
@@ -205,7 +218,7 @@
       "the-word-made-flesh",
       "your-peace"
     ],
-    "song_count": 25,
+    "song_count": 27,
     "streaming_playlists": {}
   },
   {
@@ -222,6 +235,7 @@
     "song_slugs": [
       "christ-in-me",
       "follow-me",
+      "99-and-one",
       "center",
       "closer",
       "every-moment",
@@ -249,11 +263,15 @@
       "forever",
       "gold-in-the-fire",
       "golden",
+      "he-knows-your-name",
       "he-will-provide",
       "hidden",
       "home",
+      "king-of-kings",
       "light",
       "more-than-sparrows",
+      "my-shepherd",
+      "my-shepherd-remix-ko",
       "never-changes",
       "never-let-go",
       "no-limit-no-end",
@@ -263,17 +281,20 @@
       "rest-in-me",
       "stars",
       "steadiness",
+      "step-by-step",
       "still-you-see-me",
       "strength-in-weakness",
       "take-me",
       "thank-you-jesus",
+      "the-new-has-come",
       "the-word-made-flesh",
+      "three-days",
       "trust-first",
       "you-know-me",
       "your-peace",
       "yours"
     ],
-    "song_count": 52,
+    "song_count": 60,
     "streaming_playlists": {}
   }
 ]

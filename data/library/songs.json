@@ -1,5 +1,5 @@
 {
-  "total_songs": 100,
+  "total_songs": 108,
   "artist_search": {
     "youtube": "https://www.youtube.com/@JNSKM",
     "youtube_music": "https://music.youtube.com/search?q=JNSKM",
@@ -8,6 +8,30 @@
     "amazon_music": "https://music.amazon.com/search/JNSKM"
   },
   "songs": [
+    {
+      "slug": "99-and-one",
+      "title": "99 and One",
+      "scripture_ref": "Luke 15:3-7",
+      "scripture_book": "Luke",
+      "scripture_chapter": 15,
+      "scripture_verses": "3-7",
+      "source_wav": "Christian_Songs_99_and_One_inspired_by_Luke_15_3-7.wav",
+      "is_released": true,
+      "streaming": {
+        "youtube": "https://youtu.be/b3Lo4a_wahY",
+        "youtube_music": "https://music.youtube.com/watch?v=b3Lo4a_wahY"
+      },
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "variant_files": [],
+      "themes": [
+        "lonely",
+        "forgotten",
+        "loved",
+        "restored"
+      ]
+    },
     {
       "slug": "a-place-for-me",
       "title": "A Place For Me",
@@ -66,8 +90,8 @@
       "source_wav": "Christian_Songs_Be_Still_RMX20250501_inspired_by_Psalm_46.wav",
       "is_released": true,
       "streaming": {
-        "youtube": "https://youtu.be/RoFy80UpDV4",
-        "youtube_music": "https://music.youtube.com/watch?v=RoFy80UpDV4"
+        "youtube": "https://youtu.be/3kHcGGNn7Y4",
+        "youtube_music": "https://music.youtube.com/watch?v=3kHcGGNn7Y4"
       },
       "collaboration": null,
       "is_remix": true,
@@ -115,7 +139,8 @@
       "collaboration": "Breakthru Me&You",
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "beloved",
@@ -225,7 +250,8 @@
       "is_korean": false,
       "variant_files": [
         "Christian_Songs_Brokenhearted_inspired_by_Psalm_147_3_2Cor_4_8-10.wav"
-      ]
+      ],
+      "themes": []
     },
     {
       "slug": "cant-feel",
@@ -286,7 +312,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "choice",
@@ -393,7 +420,8 @@
       "collaboration": "Breakthru Me&You",
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "dance",
@@ -470,32 +498,18 @@
     {
       "slug": "either-way",
       "title": "Either Way",
-      "scripture_ref": "Isaiah 41:10",
-      "scripture_book": "Isaiah",
-      "scripture_chapter": 41,
-      "scripture_verses": "10",
-      "source_wav": "Christian_Songs_Either_Way_inspired_by_Isaiah_41_10.wav",
+      "scripture_ref": "Romans 8:28",
+      "scripture_book": "Romans",
+      "scripture_chapter": 8,
+      "scripture_verses": "28",
+      "source_wav": "Christian_Songs_Either_Way_inspired_by_Romans_8_28_v02.wav",
       "is_released": false,
       "streaming": {},
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
-    },
-    {
-      "slug": "either-way",
-      "title": "Either Way",
-      "scripture_ref": "Isaiah 41:10,Old",
-      "scripture_book": "Isaiah",
-      "scripture_chapter": 41,
-      "scripture_verses": "10,Old",
-      "source_wav": "Christian_Songs_Either_Way_inspired_by_Isaiah_41_10_Old.wav",
-      "is_released": false,
-      "streaming": {},
-      "collaboration": null,
-      "is_remix": false,
-      "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "eternal",
@@ -556,7 +570,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "exactly-as-you-are",
@@ -571,7 +586,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "faithful-and-true",
@@ -652,7 +668,9 @@
       "scripture_verses": "33",
       "source_wav": "Christian_Songs_Mareon_First_Of_All_inspired_by_Matthew_6_33.wav",
       "is_released": true,
-      "streaming": {},
+      "streaming": {
+        "youtube": "https://youtu.be/sEK3xADjW2M"
+      },
       "collaboration": "Mareon",
       "is_remix": false,
       "is_korean": false,
@@ -716,12 +734,20 @@
       "scripture_chapter": 2,
       "scripture_verses": "13-14",
       "source_wav": "Christian_Songs_Forgiven_inspired_by_Colossians_2_13–14.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "youtube": "https://youtu.be/emcpTcVba64",
+        "youtube_music": "https://music.youtube.com/watch?v=emcpTcVba64"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": [
+        "guilty",
+        "ashamed",
+        "forgiven"
+      ]
     },
     {
       "slug": "full-of-mercy",
@@ -780,7 +806,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "gods-got-me",
@@ -795,7 +822,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "gold-in-the-fire",
@@ -823,11 +851,11 @@
     {
       "slug": "golden",
       "title": "Golden",
-      "scripture_ref": "Psalm 24:17",
+      "scripture_ref": "Psalm 27:14",
       "scripture_book": "Psalm",
-      "scripture_chapter": 24,
-      "scripture_verses": "17",
-      "source_wav": "Christian_Songs_Golden_inspired_by_Psalm_24_17.wav",
+      "scripture_chapter": 27,
+      "scripture_verses": "14",
+      "source_wav": "Christian_Songs_Golden_inspired_by_Psalm_27_14.wav",
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/ajfHHtDxb-Y"
@@ -865,6 +893,29 @@
       ]
     },
     {
+      "slug": "he-knows-your-name",
+      "title": "He Knows Your Name",
+      "scripture_ref": "Isaiah 43:1",
+      "scripture_book": "Isaiah",
+      "scripture_chapter": 43,
+      "scripture_verses": "1",
+      "source_wav": "Christian_Songs_He_Knows_Your_Name_inspired_by_Isaiah_43_1.wav",
+      "is_released": true,
+      "streaming": {
+        "youtube": "https://youtu.be/n9wCWFutYUY",
+        "youtube_music": "https://music.youtube.com/watch?v=n9wCWFutYUY"
+      },
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "variant_files": [],
+      "themes": [
+        "afraid",
+        "forgotten",
+        "loved"
+      ]
+    },
+    {
       "slug": "he-will-provide",
       "title": "He Will Provide",
       "scripture_ref": "Philippians 4:19",
@@ -899,7 +950,8 @@
       "collaboration": "Breakthru Me&You",
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "hidden",
@@ -937,7 +989,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "home",
@@ -975,7 +1028,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "joy",
@@ -1012,7 +1066,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "king-of-kings",
@@ -1022,12 +1077,19 @@
       "scripture_chapter": 19,
       "scripture_verses": "16",
       "source_wav": "Christian_Songs_King_of_Kings_inspred_by_Revelation_19_16.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "youtube": "https://youtu.be/XkdWtzgIE3o",
+        "youtube_music": "https://music.youtube.com/watch?v=XkdWtzgIE3o"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": [
+        "hopeful",
+        "trusting"
+      ]
     },
     {
       "slug": "life-will-change",
@@ -1042,7 +1104,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "light",
@@ -1079,7 +1142,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "more-of-you",
@@ -1136,12 +1200,20 @@
       "scripture_chapter": 23,
       "scripture_verses": null,
       "source_wav": "Christian_Songs_My_Shepherd_inspired_by_Psalm_23.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "youtube": "https://youtu.be/RvgXSXn_ay8",
+        "youtube_music": "https://music.youtube.com/watch?v=RvgXSXn_ay8"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": [
+        "afraid",
+        "peaceful",
+        "trusting"
+      ]
     },
     {
       "slug": "my-shepherd-remix-ko",
@@ -1151,12 +1223,20 @@
       "scripture_chapter": 23,
       "scripture_verses": null,
       "source_wav": "Christian_Songs_My_Shepherd_RMX_KO_inspired_by_Psalm_23.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "youtube": "https://youtu.be/EAuRYtIdosA",
+        "youtube_music": "https://music.youtube.com/watch?v=EAuRYtIdosA"
+      },
       "collaboration": null,
       "is_remix": true,
       "is_korean": true,
-      "variant_files": []
+      "variant_files": [],
+      "themes": [
+        "afraid",
+        "peaceful",
+        "trusting"
+      ]
     },
     {
       "slug": "need-time-alone",
@@ -1171,7 +1251,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "never-alone",
@@ -1240,6 +1321,22 @@
       ]
     },
     {
+      "slug": "new-perspective",
+      "title": "New Perspective",
+      "scripture_ref": "2 Corinthians 4:17-18",
+      "scripture_book": "2 Corinthians",
+      "scripture_chapter": 4,
+      "scripture_verses": "17-18",
+      "source_wav": "Christian_Songs_New_Perspective_2_Corinthians_4_17-18.wav",
+      "is_released": false,
+      "streaming": {},
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "variant_files": [],
+      "themes": []
+    },
+    {
       "slug": "no-fear",
       "title": "No Fear",
       "scripture_ref": "Psalm 24:3",
@@ -1252,7 +1349,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "no-limit-no-end",
@@ -1276,6 +1374,22 @@
         "hopeful",
         "grateful"
       ]
+    },
+    {
+      "slug": "not-my-will",
+      "title": "Not My Will",
+      "scripture_ref": "Luke 22:42",
+      "scripture_book": "Luke",
+      "scripture_chapter": 22,
+      "scripture_verses": "42",
+      "source_wav": "Christian_Songs_Not_My_Will_inspired_by_Luke_22_42.wav",
+      "is_released": false,
+      "streaming": {},
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "one-more-step",
@@ -1373,10 +1487,10 @@
     {
       "slug": "persist",
       "title": "Persist",
-      "scripture_ref": "Galatians 6 9-10",
-      "scripture_book": null,
-      "scripture_chapter": null,
-      "scripture_verses": null,
+      "scripture_ref": "Galatians 6:9-10",
+      "scripture_book": "Galatians",
+      "scripture_chapter": 6,
+      "scripture_verses": "9-10",
       "source_wav": "Christian_Songs_Persist, based on Galatians 6_9-10.wav",
       "is_released": true,
       "streaming": {
@@ -1409,7 +1523,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "quiet-02",
@@ -1424,7 +1539,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "real-love",
@@ -1439,7 +1555,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "rest",
@@ -1565,7 +1682,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "shine",
@@ -1603,7 +1721,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "stars",
@@ -1647,6 +1766,28 @@
         "afraid",
         "trusting",
         "peaceful"
+      ]
+    },
+    {
+      "slug": "step-by-step",
+      "title": "Step By Step",
+      "scripture_ref": "Lamentations 3:22-26",
+      "scripture_book": "Lamentations",
+      "scripture_chapter": 3,
+      "scripture_verses": "22-26",
+      "source_wav": "",
+      "is_released": true,
+      "streaming": {
+        "youtube": "https://youtu.be/8bbGTxM4Pqk"
+      },
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "variant_files": [],
+      "themes": [
+        "waiting",
+        "hopeful",
+        "trusting"
       ]
     },
     {
@@ -1751,7 +1892,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "thank-you-jesus",
@@ -1802,6 +1944,29 @@
       ]
     },
     {
+      "slug": "the-new-has-come",
+      "title": "The New Has Come",
+      "scripture_ref": "2 Corinthians 5:17",
+      "scripture_book": "2 Corinthians",
+      "scripture_chapter": 5,
+      "scripture_verses": "17",
+      "source_wav": "Christian_Songs_The_New_Has_Come_inspired_by_2_Corinthians_5_17.wav",
+      "is_released": true,
+      "streaming": {
+        "youtube": "https://youtu.be/cg_70JY0Upg",
+        "youtube_music": "https://music.youtube.com/watch?v=cg_70JY0Upg"
+      },
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "variant_files": [],
+      "themes": [
+        "ashamed",
+        "restored",
+        "hopeful"
+      ]
+    },
+    {
       "slug": "the-word-made-flesh",
       "title": "The Word Made Flesh",
       "scripture_ref": "John 1:14-18",
@@ -1831,13 +1996,21 @@
       "scripture_chapter": 53,
       "scripture_verses": "5",
       "source_wav": "Christian_Songs_Three_Days_inspired_by_Isaiah_53_5_v2.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "youtube": "https://youtu.be/RslmDgrluQU",
+        "youtube_music": "https://music.youtube.com/watch?v=RslmDgrluQU"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [
         "Christian_Songs_Three_Days_inspired_by_Isaiah_53_5.wav"
+      ],
+      "themes": [
+        "guilty",
+        "forgiven",
+        "loved"
       ]
     },
     {
@@ -1876,7 +2049,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "two-fish",
@@ -1901,6 +2075,38 @@
         "hopeful",
         "called"
       ]
+    },
+    {
+      "slug": "unlovable",
+      "title": "Unlovable",
+      "scripture_ref": "Romans 5:8",
+      "scripture_book": "Romans",
+      "scripture_chapter": 5,
+      "scripture_verses": "8",
+      "source_wav": "Christian_Songs_Unlovable_inspired_by_Romans_5_8.wav",
+      "is_released": false,
+      "streaming": {},
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "variant_files": [],
+      "themes": []
+    },
+    {
+      "slug": "walk-humbly",
+      "title": "Walk Humbly",
+      "scripture_ref": "Micah 6:8",
+      "scripture_book": "Micah",
+      "scripture_chapter": 6,
+      "scripture_verses": "8",
+      "source_wav": "Christian_Songs_Walk_Humbly_inspired_by_Micah_6_8.wav",
+      "is_released": false,
+      "streaming": {},
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "you-know-me",
@@ -1938,7 +2144,24 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
+    },
+    {
+      "slug": "you-see-me",
+      "title": "You See Me",
+      "scripture_ref": "Isaiah 43:1",
+      "scripture_book": "Isaiah",
+      "scripture_chapter": 43,
+      "scripture_verses": "1",
+      "source_wav": "Christian_Songs_You_See_Me_inspired_by_Isaiah_43_1.wav",
+      "is_released": false,
+      "streaming": {},
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "you-see-me",
@@ -1953,7 +2176,8 @@
       "collaboration": "Breakthru Me&You",
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "you-stayed",
@@ -1990,7 +2214,8 @@
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
-      "variant_files": []
+      "variant_files": [],
+      "themes": []
     },
     {
       "slug": "your-peace",

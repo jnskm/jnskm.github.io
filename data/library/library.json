@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "built_at": "2026-07-15T14:37:00Z",
+  "built_at": "2026-12-22T19:43:19Z",
   "vocabulary": {
     "themes": [
       "afraid",
@@ -6378,6 +6378,27 @@
   ],
   "songs": [
     {
+      "slug": "99-and-one",
+      "title": "99 and One",
+      "scripture_ref": "Luke 15:3-7",
+      "scripture_book": "Luke",
+      "scripture_chapter": 15,
+      "scripture_verses": "3-7",
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "streaming": {
+        "youtube": "https://youtu.be/b3Lo4a_wahY",
+        "youtube_music": "https://music.youtube.com/watch?v=b3Lo4a_wahY"
+      },
+      "themes": [
+        "lonely",
+        "forgotten",
+        "loved",
+        "restored"
+      ]
+    },
+    {
       "slug": "a-place-for-me",
       "title": "A Place For Me",
       "scripture_ref": "John 14:1-3",
@@ -6430,8 +6451,8 @@
       "is_remix": true,
       "is_korean": false,
       "streaming": {
-        "youtube": "https://youtu.be/RoFy80UpDV4",
-        "youtube_music": "https://music.youtube.com/watch?v=RoFy80UpDV4"
+        "youtube": "https://youtu.be/3kHcGGNn7Y4",
+        "youtube_music": "https://music.youtube.com/watch?v=3kHcGGNn7Y4"
       },
       "themes": [
         "afraid",
@@ -6830,7 +6851,9 @@
       "collaboration": "Mareon",
       "is_remix": false,
       "is_korean": false,
-      "streaming": {},
+      "streaming": {
+        "youtube": "https://youtu.be/sEK3xADjW2M"
+      },
       "themes": [
         "striving",
         "surrendered",
@@ -6874,6 +6897,26 @@
         "anxious",
         "peaceful",
         "trusting"
+      ]
+    },
+    {
+      "slug": "forgiven",
+      "title": "Forgiven",
+      "scripture_ref": "Colossians 2:13-14",
+      "scripture_book": "Colossians",
+      "scripture_chapter": 2,
+      "scripture_verses": "13-14",
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "streaming": {
+        "youtube": "https://youtu.be/emcpTcVba64",
+        "youtube_music": "https://music.youtube.com/watch?v=emcpTcVba64"
+      },
+      "themes": [
+        "guilty",
+        "ashamed",
+        "forgiven"
       ]
     },
     {
@@ -6937,10 +6980,10 @@
     {
       "slug": "golden",
       "title": "Golden",
-      "scripture_ref": "Psalm 24:17",
+      "scripture_ref": "Psalm 27:14",
       "scripture_book": "Psalm",
-      "scripture_chapter": 24,
-      "scripture_verses": "17",
+      "scripture_chapter": 27,
+      "scripture_verses": "14",
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
@@ -6970,6 +7013,26 @@
         "confused",
         "trusting",
         "surrendered"
+      ]
+    },
+    {
+      "slug": "he-knows-your-name",
+      "title": "He Knows Your Name",
+      "scripture_ref": "Isaiah 43:1",
+      "scripture_book": "Isaiah",
+      "scripture_chapter": 43,
+      "scripture_verses": "1",
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "streaming": {
+        "youtube": "https://youtu.be/n9wCWFutYUY",
+        "youtube_music": "https://music.youtube.com/watch?v=n9wCWFutYUY"
+      },
+      "themes": [
+        "afraid",
+        "forgotten",
+        "loved"
       ]
     },
     {
@@ -7051,6 +7114,25 @@
       ]
     },
     {
+      "slug": "king-of-kings",
+      "title": "King of Kings",
+      "scripture_ref": "Revelation 19:16",
+      "scripture_book": "Revelation",
+      "scripture_chapter": 19,
+      "scripture_verses": "16",
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "streaming": {
+        "youtube": "https://youtu.be/XkdWtzgIE3o",
+        "youtube_music": "https://music.youtube.com/watch?v=XkdWtzgIE3o"
+      },
+      "themes": [
+        "hopeful",
+        "trusting"
+      ]
+    },
+    {
       "slug": "light",
       "title": "Light",
       "scripture_ref": "1 John 4:12",
@@ -7106,6 +7188,46 @@
         "anxious",
         "afraid",
         "loved"
+      ]
+    },
+    {
+      "slug": "my-shepherd",
+      "title": "My Shepherd",
+      "scripture_ref": "Psalm 23",
+      "scripture_book": "Psalm",
+      "scripture_chapter": 23,
+      "scripture_verses": null,
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "streaming": {
+        "youtube": "https://youtu.be/RvgXSXn_ay8",
+        "youtube_music": "https://music.youtube.com/watch?v=RvgXSXn_ay8"
+      },
+      "themes": [
+        "afraid",
+        "peaceful",
+        "trusting"
+      ]
+    },
+    {
+      "slug": "my-shepherd-remix-ko",
+      "title": "My Shepherd (Remix) (Korean)",
+      "scripture_ref": "Psalm 23",
+      "scripture_book": "Psalm",
+      "scripture_chapter": 23,
+      "scripture_verses": null,
+      "collaboration": null,
+      "is_remix": true,
+      "is_korean": true,
+      "streaming": {
+        "youtube": "https://youtu.be/EAuRYtIdosA",
+        "youtube_music": "https://music.youtube.com/watch?v=EAuRYtIdosA"
+      },
+      "themes": [
+        "afraid",
+        "peaceful",
+        "trusting"
       ]
     },
     {
@@ -7265,10 +7387,10 @@
     {
       "slug": "persist",
       "title": "Persist",
-      "scripture_ref": "Galatians 6 9-10",
-      "scripture_book": null,
-      "scripture_chapter": null,
-      "scripture_verses": null,
+      "scripture_ref": "Galatians 6:9-10",
+      "scripture_book": "Galatians",
+      "scripture_chapter": 6,
+      "scripture_verses": "9-10",
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
@@ -7438,6 +7560,25 @@
       ]
     },
     {
+      "slug": "step-by-step",
+      "title": "Step By Step",
+      "scripture_ref": "Lamentations 3:22-26",
+      "scripture_book": "Lamentations",
+      "scripture_chapter": 3,
+      "scripture_verses": "22-26",
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "streaming": {
+        "youtube": "https://youtu.be/8bbGTxM4Pqk"
+      },
+      "themes": [
+        "waiting",
+        "hopeful",
+        "trusting"
+      ]
+    },
+    {
       "slug": "still-you-see-me",
       "title": "Still You See Me",
       "scripture_ref": "Philippians 1:6",
@@ -7557,6 +7698,26 @@
       ]
     },
     {
+      "slug": "the-new-has-come",
+      "title": "The New Has Come",
+      "scripture_ref": "2 Corinthians 5:17",
+      "scripture_book": "2 Corinthians",
+      "scripture_chapter": 5,
+      "scripture_verses": "17",
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "streaming": {
+        "youtube": "https://youtu.be/cg_70JY0Upg",
+        "youtube_music": "https://music.youtube.com/watch?v=cg_70JY0Upg"
+      },
+      "themes": [
+        "ashamed",
+        "restored",
+        "hopeful"
+      ]
+    },
+    {
       "slug": "the-word-made-flesh",
       "title": "The Word Made Flesh",
       "scripture_ref": "John 1:14-18",
@@ -7573,6 +7734,26 @@
         "loved",
         "grateful",
         "hopeful"
+      ]
+    },
+    {
+      "slug": "three-days",
+      "title": "Three Days",
+      "scripture_ref": "Isaiah 53:5",
+      "scripture_book": "Isaiah",
+      "scripture_chapter": 53,
+      "scripture_verses": "5",
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "streaming": {
+        "youtube": "https://youtu.be/RslmDgrluQU",
+        "youtube_music": "https://music.youtube.com/watch?v=RslmDgrluQU"
+      },
+      "themes": [
+        "guilty",
+        "forgiven",
+        "loved"
       ]
     },
     {
@@ -8791,8 +8972,11 @@
         "fear-not",
         "more-than-sparrows",
         "forever",
+        "he-knows-your-name",
         "he-will-provide",
         "home",
+        "my-shepherd",
+        "my-shepherd-remix-ko",
         "peace",
         "perfect-peace",
         "rest-in-the-lord",
@@ -8801,7 +8985,7 @@
         "trust-first",
         "your-peace"
       ],
-      "song_count": 15,
+      "song_count": 18,
       "streaming_playlists": {}
     },
     {
@@ -8814,9 +8998,11 @@
         "lonely"
       ],
       "song_slugs": [
+        "99-and-one",
         "cant-feel",
         "closer",
         "dance",
+        "he-knows-your-name",
         "hidden",
         "never-alone",
         "never-changes",
@@ -8824,7 +9010,7 @@
         "you-know-me",
         "you-stayed"
       ],
-      "song_count": 9,
+      "song_count": 11,
       "streaming_playlists": {}
     },
     {
@@ -8864,14 +9050,17 @@
         "tempted"
       ],
       "song_slugs": [
+        "forgiven",
         "full-of-mercy",
+        "three-days",
         "yours",
         "beloved",
         "strength-in-weakness",
         "thank-you-jesus",
+        "the-new-has-come",
         "you-know-me"
       ],
-      "song_count": 6,
+      "song_count": 9,
       "streaming_playlists": {}
     },
     {
@@ -8884,6 +9073,7 @@
       ],
       "song_slugs": [
         "golden",
+        "step-by-step",
         "a-place-for-me",
         "beauty-greater",
         "beyond",
@@ -8899,6 +9089,7 @@
         "gold-in-the-fire",
         "he-will-provide",
         "joy",
+        "king-of-kings",
         "light",
         "never-changes",
         "never-let-go",
@@ -8912,10 +9103,11 @@
         "stars",
         "still-you-see-me",
         "the-little-things",
+        "the-new-has-come",
         "the-word-made-flesh",
         "two-fish"
       ],
-      "song_count": 31,
+      "song_count": 34,
       "streaming_playlists": {}
     },
     {
@@ -8946,6 +9138,8 @@
         "home",
         "joy",
         "light",
+        "my-shepherd",
+        "my-shepherd-remix-ko",
         "no-limit-no-end",
         "perfect-peace",
         "stars",
@@ -8954,7 +9148,7 @@
         "the-word-made-flesh",
         "your-peace"
       ],
-      "song_count": 25,
+      "song_count": 27,
       "streaming_playlists": {}
     },
     {
@@ -8971,6 +9165,7 @@
       "song_slugs": [
         "christ-in-me",
         "follow-me",
+        "99-and-one",
         "center",
         "closer",
         "every-moment",
@@ -8998,11 +9193,15 @@
         "forever",
         "gold-in-the-fire",
         "golden",
+        "he-knows-your-name",
         "he-will-provide",
         "hidden",
         "home",
+        "king-of-kings",
         "light",
         "more-than-sparrows",
+        "my-shepherd",
+        "my-shepherd-remix-ko",
         "never-changes",
         "never-let-go",
         "no-limit-no-end",
@@ -9012,17 +9211,20 @@
         "rest-in-me",
         "stars",
         "steadiness",
+        "step-by-step",
         "still-you-see-me",
         "strength-in-weakness",
         "take-me",
         "thank-you-jesus",
+        "the-new-has-come",
         "the-word-made-flesh",
+        "three-days",
         "trust-first",
         "you-know-me",
         "your-peace",
         "yours"
       ],
-      "song_count": 52,
+      "song_count": 60,
       "streaming_playlists": {}
     }
   ],
@@ -9115,12 +9317,27 @@
       "grateful",
       "drawing-near"
     ],
+    "he-knows-your-name": [
+      "afraid",
+      "grieving",
+      "drawing-near"
+    ],
     "he-will-provide": [
       "afraid",
       "waiting",
       "drawing-near"
     ],
     "home": [
+      "afraid",
+      "grateful",
+      "drawing-near"
+    ],
+    "my-shepherd": [
+      "afraid",
+      "grateful",
+      "drawing-near"
+    ],
+    "my-shepherd-remix-ko": [
       "afraid",
       "grateful",
       "drawing-near"
@@ -9152,6 +9369,10 @@
     "your-peace": [
       "afraid",
       "grateful",
+      "drawing-near"
+    ],
+    "99-and-one": [
+      "grieving",
       "drawing-near"
     ],
     "cant-feel": [
@@ -9219,8 +9440,15 @@
       "waiting",
       "drawing-near"
     ],
+    "forgiven": [
+      "stumbled"
+    ],
     "full-of-mercy": [
       "stumbled"
+    ],
+    "three-days": [
+      "stumbled",
+      "drawing-near"
     ],
     "yours": [
       "stumbled",
@@ -9236,7 +9464,16 @@
       "grateful",
       "drawing-near"
     ],
+    "the-new-has-come": [
+      "stumbled",
+      "waiting",
+      "drawing-near"
+    ],
     "golden": [
+      "waiting",
+      "drawing-near"
+    ],
+    "step-by-step": [
       "waiting",
       "drawing-near"
     ],
@@ -9270,6 +9507,10 @@
     "go-to-him": [
       "waiting",
       "grateful"
+    ],
+    "king-of-kings": [
+      "waiting",
+      "drawing-near"
     ],
     "light": [
       "waiting",
@@ -9334,7 +9575,7 @@
   },
   "stats": {
     "excerpt_count": 396,
-    "song_count": 67,
+    "song_count": 76,
     "scripture_ref_count": 81,
     "playlist_count": 8,
     "themes_covered_by_excerpts": [

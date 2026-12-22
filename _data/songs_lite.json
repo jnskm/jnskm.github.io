@@ -1,4 +1,16 @@
 {
+  "99-and-one": {
+    "slug": "99-and-one",
+    "title": "99 and One",
+    "scripture_ref": "Luke 15:3-7",
+    "streaming": {
+      "youtube": "https://youtu.be/b3Lo4a_wahY",
+      "youtube_music": "https://music.youtube.com/watch?v=b3Lo4a_wahY"
+    },
+    "collaboration": null,
+    "is_remix": false,
+    "is_korean": false
+  },
   "a-place-for-me": {
     "slug": "a-place-for-me",
     "title": "A Place For Me",
@@ -30,8 +42,8 @@
     "title": "Be Still (Remix)",
     "scripture_ref": "Psalm 46",
     "streaming": {
-      "youtube": "https://youtu.be/RoFy80UpDV4",
-      "youtube_music": "https://music.youtube.com/watch?v=RoFy80UpDV4"
+      "youtube": "https://youtu.be/3kHcGGNn7Y4",
+      "youtube_music": "https://music.youtube.com/watch?v=3kHcGGNn7Y4"
     },
     "collaboration": null,
     "is_remix": true,
@@ -270,7 +282,9 @@
     "slug": "first-of-all",
     "title": "First Of All",
     "scripture_ref": "Matthew 6:33",
-    "streaming": {},
+    "streaming": {
+      "youtube": "https://youtu.be/sEK3xADjW2M"
+    },
     "collaboration": "Mareon",
     "is_remix": false,
     "is_korean": false
@@ -293,6 +307,18 @@
     "streaming": {
       "youtube": "https://youtu.be/NMDIkrOPT4M",
       "spotify": "https://open.spotify.com/album/7pMzAp1sIz3UblWJkzFdT3?si=_8ld1sbLQsSL2_MnsEqk_A"
+    },
+    "collaboration": null,
+    "is_remix": false,
+    "is_korean": false
+  },
+  "forgiven": {
+    "slug": "forgiven",
+    "title": "Forgiven",
+    "scripture_ref": "Colossians 2:13-14",
+    "streaming": {
+      "youtube": "https://youtu.be/emcpTcVba64",
+      "youtube_music": "https://music.youtube.com/watch?v=emcpTcVba64"
     },
     "collaboration": null,
     "is_remix": false,
@@ -335,7 +361,7 @@
   "golden": {
     "slug": "golden",
     "title": "Golden",
-    "scripture_ref": "Psalm 24:17",
+    "scripture_ref": "Psalm 27:14",
     "streaming": {
       "youtube": "https://youtu.be/ajfHHtDxb-Y"
     },
@@ -349,6 +375,18 @@
     "scripture_ref": "Psalm 32:8",
     "streaming": {
       "youtube": "https://youtu.be/a7Oa8BKTI-Q"
+    },
+    "collaboration": null,
+    "is_remix": false,
+    "is_korean": false
+  },
+  "he-knows-your-name": {
+    "slug": "he-knows-your-name",
+    "title": "He Knows Your Name",
+    "scripture_ref": "Isaiah 43:1",
+    "streaming": {
+      "youtube": "https://youtu.be/n9wCWFutYUY",
+      "youtube_music": "https://music.youtube.com/watch?v=n9wCWFutYUY"
     },
     "collaboration": null,
     "is_remix": false,
@@ -400,6 +438,18 @@
     "is_remix": false,
     "is_korean": false
   },
+  "king-of-kings": {
+    "slug": "king-of-kings",
+    "title": "King of Kings",
+    "scripture_ref": "Revelation 19:16",
+    "streaming": {
+      "youtube": "https://youtu.be/XkdWtzgIE3o",
+      "youtube_music": "https://music.youtube.com/watch?v=XkdWtzgIE3o"
+    },
+    "collaboration": null,
+    "is_remix": false,
+    "is_korean": false
+  },
   "light": {
     "slug": "light",
     "title": "Light",
@@ -433,6 +483,30 @@
     "collaboration": "Mareon",
     "is_remix": false,
     "is_korean": false
+  },
+  "my-shepherd": {
+    "slug": "my-shepherd",
+    "title": "My Shepherd",
+    "scripture_ref": "Psalm 23",
+    "streaming": {
+      "youtube": "https://youtu.be/RvgXSXn_ay8",
+      "youtube_music": "https://music.youtube.com/watch?v=RvgXSXn_ay8"
+    },
+    "collaboration": null,
+    "is_remix": false,
+    "is_korean": false
+  },
+  "my-shepherd-remix-ko": {
+    "slug": "my-shepherd-remix-ko",
+    "title": "My Shepherd (Remix) (Korean)",
+    "scripture_ref": "Psalm 23",
+    "streaming": {
+      "youtube": "https://youtu.be/EAuRYtIdosA",
+      "youtube_music": "https://music.youtube.com/watch?v=EAuRYtIdosA"
+    },
+    "collaboration": null,
+    "is_remix": true,
+    "is_korean": true
   },
   "never-alone": {
     "slug": "never-alone",
@@ -527,7 +601,7 @@
   "persist": {
     "slug": "persist",
     "title": "Persist",
-    "scripture_ref": "Galatians 6 9-10",
+    "scripture_ref": "Galatians 6:9-10",
     "streaming": {
       "youtube": "https://youtu.be/js2OSs1NIkw",
       "spotify": "https://open.spotify.com/album/0BGLmmFbVeN1s9Fx09j3PN?si=hJlZgUZPSXm8VpNzfYChCQ",
@@ -627,6 +701,17 @@
     "is_remix": false,
     "is_korean": false
   },
+  "step-by-step": {
+    "slug": "step-by-step",
+    "title": "Step By Step",
+    "scripture_ref": "Lamentations 3:22-26",
+    "streaming": {
+      "youtube": "https://youtu.be/8bbGTxM4Pqk"
+    },
+    "collaboration": null,
+    "is_remix": false,
+    "is_korean": false
+  },
   "still-you-see-me": {
     "slug": "still-you-see-me",
     "title": "Still You See Me",
@@ -698,12 +783,36 @@
     "is_remix": false,
     "is_korean": false
   },
+  "the-new-has-come": {
+    "slug": "the-new-has-come",
+    "title": "The New Has Come",
+    "scripture_ref": "2 Corinthians 5:17",
+    "streaming": {
+      "youtube": "https://youtu.be/cg_70JY0Upg",
+      "youtube_music": "https://music.youtube.com/watch?v=cg_70JY0Upg"
+    },
+    "collaboration": null,
+    "is_remix": false,
+    "is_korean": false
+  },
   "the-word-made-flesh": {
     "slug": "the-word-made-flesh",
     "title": "The Word Made Flesh",
     "scripture_ref": "John 1:14-18",
     "streaming": {
       "youtube": "https://youtu.be/mFJlclakrLU?si=J9oNmn6fqJwytL2V"
+    },
+    "collaboration": null,
+    "is_remix": false,
+    "is_korean": false
+  },
+  "three-days": {
+    "slug": "three-days",
+    "title": "Three Days",
+    "scripture_ref": "Isaiah 53:5",
+    "streaming": {
+      "youtube": "https://youtu.be/RslmDgrluQU",
+      "youtube_music": "https://music.youtube.com/watch?v=RslmDgrluQU"
     },
     "collaboration": null,
     "is_remix": false,
