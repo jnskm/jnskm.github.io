@@ -7,13 +7,8 @@ on:
   # Allow manual trigger
   workflow_dispatch:
     inputs:
-      force_check:
-        description: 'Force check even if no new videos'
-        required: false
-        default: 'false'
-        type: boolean
       test_spotify:
-        description: 'Run the Spotify connectivity self-test and stop'
+        description: 'Test the Apple Music and Spotify lookups and stop, without saving'
         required: false
         default: false
         type: boolean
@@ -40,14 +35,13 @@ jobs:
         run: |
           pip install requests pyyaml python-slugify Pillow
 
-      # Manual-only: verify Spotify credentials + link resolution without an upload.
-      - name: Spotify self-test
+      # Manual only: look up streaming links and print the result without saving.
+      - name: Streaming link test
         if: ${{ inputs.test_spotify }}
-        run: python scripts/check_new_music.py --self-test-spotify
+        run: python scripts/streaming_links.py --dry-run
         env:
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
-          SPOTIFY_ARTIST: ${{ vars.SPOTIFY_ARTIST }}
 
       - name: Check for new music
         id: check_music
@@ -57,22 +51,23 @@ jobs:
           YOUTUBE_PLAYLIST_ID: 'PLyxPXRjXeZFtRQQdEXH_pMndVzNPRDqkO'
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # Spotify Web API — anchors streaming-link resolution on the canonical
-          # release. Add these as repo secrets (free, at developer.spotify.com).
+          # Spotify needs both secrets. Without them only the other links are filled.
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
-          # Your DistroKid artist name, so same-titled songs by others aren't matched.
-          SPOTIFY_ARTIST: ${{ vars.SPOTIFY_ARTIST }}
 
       - name: Commit new music entries
-        if: steps.check_music.outputs.new_music == 'true'
+        if: ${{ !inputs.test_spotify }}
+        env:
+          # Passed as data: a title inserted into the script could run as shell code.
+          TITLES: ${{ steps.check_music.outputs.titles }}
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add _music/
-          git add assets/images/music/
-          git add .music-tracker.json
-          # Track streaming link retry queue (persists between runs for delayed platform availability)
-          git add .streaming-links-retry.json 2>/dev/null || true
-          git diff --staged --quiet || git commit -m "Add new music: ${{ steps.check_music.outputs.titles }}"
+          git add _music/ assets/images/music/ .music-tracker.json
+          git diff --staged --quiet && exit 0
+          git commit -m "Update music: $TITLES"
           git push
+
+      - name: Report a page that could not be created
+        if: steps.check_music.outputs.failed == 'true'
+        run: exit 1

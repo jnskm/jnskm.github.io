@@ -6,7 +6,7 @@ This script:
 1. Uses the YouTube Data API to fetch ALL videos from a playlist
 2. Compares against previously tracked videos AND existing _music/ files
 3. Creates new _music/ entries for any new videos
-4. Matches the existing simple format used in the site
+4. Fills empty streaming links on all song pages (streaming_links.py)
 """
 
 import os
@@ -18,6 +18,8 @@ from urllib.request import urlopen, Request
 from urllib.error import URLError, HTTPError
 from io import BytesIO
 from slugify import slugify
+
+from streaming_links import fill_links
 
 # PIL is optional - if not available, thumbnails won't be downloaded
 try:
@@ -32,11 +34,6 @@ REPO_ROOT = Path(__file__).parent.parent
 MUSIC_DIR = REPO_ROOT / '_music'
 IMAGES_DIR = REPO_ROOT / 'assets' / 'images' / 'music'
 TRACKER_FILE = REPO_ROOT / '.music-tracker.json'
-STREAMING_RETRY_FILE = REPO_ROOT / '.streaming-links-retry.json'
-
-# Streaming link retry settings
-STREAMING_RETRY_DAYS = 14  # Keep retrying for this many days
-REQUIRED_PLATFORMS = ['spotify', 'apple_music', 'amazon_music', 'youtube_music']
 
 # Cover image settings
 COVER_IMAGE_MAX_SIZE = 1080  # Maximum output size (won't upscale beyond source)
@@ -52,223 +49,8 @@ YOUTUBE_API_KEY = os.environ.get('YOUTUBE_API_KEY', '')
 YOUTUBE_API_PLAYLIST_ITEMS = 'https://www.googleapis.com/youtube/v3/playlistItems'
 YOUTUBE_API_VIDEOS = 'https://www.googleapis.com/youtube/v3/videos'
 
-# Songlink/Odesli API for finding streaming links
-SONGLINK_API = 'https://api.song.link/v1-alpha.1/links'
-
-# Spotify Web API — used to anchor Odesli lookups on the canonical release.
-# DistroKid has no public API, so we can't ask it "what did I just release."
-# Odesli can map one known URL to the others, but matching a *lyric video* to the
-# audio release is unreliable. Finding the Spotify track first and letting Odesli
-# expand from that canonical URL is far more robust.
-# Set SPOTIFY_CLIENT_ID / SPOTIFY_CLIENT_SECRET (free, at developer.spotify.com).
-# SPOTIFY_ARTIST is optional but strongly recommended: it restricts the search to
-# your DistroKid artist name so same-titled songs by others don't get matched.
-SPOTIFY_CLIENT_ID = os.environ.get('SPOTIFY_CLIENT_ID', '')
-SPOTIFY_CLIENT_SECRET = os.environ.get('SPOTIFY_CLIENT_SECRET', '')
-SPOTIFY_ARTIST = os.environ.get('SPOTIFY_ARTIST', '')
-SPOTIFY_TOKEN_URL = 'https://accounts.spotify.com/api/token'
-SPOTIFY_SEARCH_URL = 'https://api.spotify.com/v1/search'
 
 
-def fetch_streaming_links(source_url: str) -> dict:
-    """
-    Use Songlink/Odesli API to find streaming links for a song.
-    Given ANY known platform URL (a YouTube video or a Spotify track), returns
-    links to Spotify, Apple Music, Amazon Music, and YouTube Music.
-
-    Returns a dict with keys: spotify, apple_music, amazon_music, youtube_music
-    Values are URLs or empty strings if not found.
-    """
-    links = {
-        'spotify': '',
-        'apple_music': '',
-        'amazon_music': '',
-        'youtube_music': '',
-    }
-
-    try:
-        # URL encode the source URL
-        from urllib.parse import quote
-        encoded_url = quote(source_url, safe='')
-        api_url = f"{SONGLINK_API}?url={encoded_url}"
-
-        req = Request(api_url, headers={'User-Agent': 'Mozilla/5.0'})
-        with urlopen(req, timeout=15) as response:
-            data = json.loads(response.read().decode('utf-8'))
-
-        # Extract links from the response
-        links_by_platform = data.get('linksByPlatform', {})
-
-        if 'spotify' in links_by_platform:
-            links['spotify'] = links_by_platform['spotify'].get('url', '')
-
-        if 'appleMusic' in links_by_platform:
-            links['apple_music'] = links_by_platform['appleMusic'].get('url', '')
-
-        if 'amazonMusic' in links_by_platform:
-            links['amazon_music'] = links_by_platform['amazonMusic'].get('url', '')
-
-        if 'youtubeMusic' in links_by_platform:
-            links['youtube_music'] = links_by_platform['youtubeMusic'].get('url', '')
-
-        # Log what we found
-        found = [k for k, v in links.items() if v]
-        if found:
-            print(f"  Found streaming links: {', '.join(found)}")
-        else:
-            print(f"  No streaming links found (song may not be on other platforms yet)")
-
-    except (URLError, HTTPError) as e:
-        print(f"  Could not fetch streaming links: {e}")
-    except json.JSONDecodeError as e:
-        print(f"  Error parsing Songlink response: {e}")
-    except Exception as e:
-        print(f"  Unexpected error fetching streaming links: {e}")
-
-    return links
-
-
-# Cache the Spotify app token for the lifetime of one run.
-_spotify_token_cache = {'token': None}
-
-
-def get_spotify_token() -> str:
-    """
-    Get a Spotify Web API access token via the client-credentials flow.
-    Returns '' if credentials aren't configured or the request fails.
-    Cached for the duration of the run.
-    """
-    if _spotify_token_cache['token'] is not None:
-        return _spotify_token_cache['token']
-
-    # Strip stray whitespace/newlines that can sneak in when pasting the
-    # credentials into a GitHub secret — a common cause of a 400 invalid_client.
-    client_id = SPOTIFY_CLIENT_ID.strip()
-    client_secret = SPOTIFY_CLIENT_SECRET.strip()
-    if not (client_id and client_secret):
-        _spotify_token_cache['token'] = ''
-        return ''
-
-    import base64
-    from urllib.parse import urlencode
-
-    # Spotify accepts the credentials two equivalent ways. Try the standard
-    # HTTP Basic header first; if that's rejected, retry with the id/secret as
-    # POST body params. If BOTH fail, the problem is the credentials/app itself,
-    # not the request method.
-    for mode in ('basic-header', 'body-params'):
-        try:
-            if mode == 'basic-header':
-                creds = base64.b64encode(
-                    f"{client_id}:{client_secret}".encode()
-                ).decode()
-                data = urlencode({'grant_type': 'client_credentials'}).encode()
-                headers = {
-                    'Authorization': f'Basic {creds}',
-                    'Content-Type': 'application/x-www-form-urlencoded',
-                }
-            else:  # body-params
-                data = urlencode({
-                    'grant_type': 'client_credentials',
-                    'client_id': client_id,
-                    'client_secret': client_secret,
-                }).encode()
-                headers = {'Content-Type': 'application/x-www-form-urlencoded'}
-
-            req = Request(SPOTIFY_TOKEN_URL, data=data, headers=headers)
-            with urlopen(req, timeout=15) as resp:
-                payload = json.loads(resp.read().decode('utf-8'))
-            token = payload.get('access_token', '')
-            if token:
-                print(f"  Spotify token obtained via {mode}")
-                _spotify_token_cache['token'] = token
-                return token
-        except HTTPError as e:
-            # Spotify returns a JSON body naming the exact error (e.g. invalid_client).
-            detail = ''
-            try:
-                detail = e.read().decode('utf-8')
-            except Exception:
-                pass
-            print(f"  Spotify token error ({mode}): HTTP {e.code} {detail}")
-        except Exception as e:
-            print(f"  Spotify token error ({mode}): {e}")
-
-    _spotify_token_cache['token'] = ''
-    return ''
-
-
-def search_spotify_url(title: str, artist: str = '') -> str:
-    """
-    Search Spotify for a track and return its canonical open.spotify.com URL,
-    or '' if nothing suitable is found / Spotify isn't configured.
-
-    Requires an artist name (arg or SPOTIFY_ARTIST): the search is scoped to it and
-    results are filtered to a matching artist, so a same-titled track by someone else
-    is never picked. Without an artist name, anchoring is skipped (returns '') rather
-    than risk a wrong match — many worship titles are generic ("Beloved", "Closer").
-    """
-    token = get_spotify_token()
-    artist_name = artist or SPOTIFY_ARTIST
-    if not token or not title or not artist_name:
-        return ''
-
-    try:
-        from urllib.parse import urlencode
-        query = f'track:{title} artist:{artist_name}'
-        params = urlencode({'q': query, 'type': 'track', 'limit': 5})
-        req = Request(
-            f"{SPOTIFY_SEARCH_URL}?{params}",
-            headers={'Authorization': f'Bearer {token}'},
-        )
-        with urlopen(req, timeout=15) as resp:
-            data = json.loads(resp.read().decode('utf-8'))
-
-        items = data.get('tracks', {}).get('items', [])
-        # Only accept a track actually credited to our artist.
-        for item in items:
-            names = [a.get('name', '').lower() for a in item.get('artists', [])]
-            if artist_name.lower() in names:
-                return item.get('external_urls', {}).get('spotify', '')
-        return ''
-    except Exception as e:
-        print(f"  Spotify search error: {e}")
-        return ''
-
-
-def resolve_streaming_links(source_url: str, title: str = '', artist: str = '') -> dict:
-    """
-    Resolve streaming links, anchoring on the canonical Spotify release when possible.
-
-    1. Find the Spotify track (via the Spotify API, scoped to our artist) and let
-       Odesli expand from that canonical URL — the reliable path.
-    2. Fall back to / supplement with an Odesli lookup from `source_url` (the
-       YouTube lyric video), filling any platform the Spotify path didn't cover.
-
-    Results are merged, keeping the first non-empty value found for each platform.
-    """
-    links = {'spotify': '', 'apple_music': '', 'amazon_music': '', 'youtube_music': ''}
-
-    # 1. Anchor on Spotify.
-    spotify_url = search_spotify_url(title, artist)
-    if spotify_url:
-        links['spotify'] = spotify_url
-        for key, value in fetch_streaming_links(spotify_url).items():
-            if value and not links[key]:
-                links[key] = value
-
-    # 2. Fall back to the YouTube-anchored lookup for anything still missing.
-    if not all(links.values()):
-        for key, value in fetch_streaming_links(source_url).items():
-            if value and not links[key]:
-                links[key] = value
-
-    found = [k for k, v in links.items() if v]
-    if found:
-        print(f"  Resolved streaming links: {', '.join(found)}")
-    else:
-        print(f"  No streaming links found yet (song may not be distributed yet)")
-    return links
 
 
 def clean_title(title: str) -> str:
@@ -320,10 +102,8 @@ def get_video_durations(video_ids: list[str], api_key: str) -> dict[str, int]:
                 duration_seconds = parse_iso_duration(duration_str)
                 durations[video_id] = duration_seconds
 
-        except (URLError, HTTPError) as e:
-            print(f"Error fetching video durations: {e}")
-        except json.JSONDecodeError as e:
-            print(f"Error parsing duration response: {e}")
+        except (URLError, HTTPError, json.JSONDecodeError) as e:
+            raise SystemExit(f"::error::YouTube duration request failed: {e}")
 
     return durations
 
@@ -441,12 +221,8 @@ def fetch_playlist_videos_api(playlist_id: str, api_key: str) -> list[dict]:
             if not next_page_token:
                 break
 
-        except (URLError, HTTPError) as e:
-            print(f"Error fetching playlist from API: {e}")
-            break
-        except json.JSONDecodeError as e:
-            print(f"Error parsing API response: {e}")
-            break
+        except (URLError, HTTPError, json.JSONDecodeError) as e:
+            raise SystemExit(f"::error::YouTube playlist request failed: {e}")
 
     return videos
 
@@ -591,232 +367,8 @@ def save_tracked_videos(video_ids: set[str]):
     """Save the set of processed video IDs."""
     with open(TRACKER_FILE, 'w') as f:
         json.dump({
-            'processed_videos': list(video_ids),
-            'last_updated': datetime.utcnow().isoformat(),
+            'processed_videos': sorted(video_ids),
         }, f, indent=2)
-
-
-def load_streaming_retry_queue() -> dict:
-    """
-    Load the streaming link retry queue.
-    Returns a dict mapping video_id -> {
-        'title': str,
-        'filepath': str,
-        'first_added': ISO date string,
-        'missing_platforms': list of platform names still missing
-    }
-    """
-    if STREAMING_RETRY_FILE.exists():
-        try:
-            with open(STREAMING_RETRY_FILE, 'r') as f:
-                return json.load(f)
-        except (json.JSONDecodeError, IOError):
-            return {}
-    return {}
-
-
-def save_streaming_retry_queue(queue: dict):
-    """Save the streaming link retry queue."""
-    with open(STREAMING_RETRY_FILE, 'w') as f:
-        json.dump(queue, f, indent=2)
-
-
-def add_to_streaming_retry_queue(video_id: str, title: str, filepath: str, missing_platforms: list):
-    """
-    Add a song to the streaming link retry queue.
-    Will be checked daily until all platforms have the song or STREAMING_RETRY_DAYS passes.
-    """
-    queue = load_streaming_retry_queue()
-
-    if video_id not in queue:
-        queue[video_id] = {
-            'title': title,
-            'filepath': str(filepath),
-            'first_added': datetime.utcnow().date().isoformat(),
-            'missing_platforms': missing_platforms,
-        }
-        save_streaming_retry_queue(queue)
-        print(f"  Added to streaming retry queue (will check for {STREAMING_RETRY_DAYS} days)")
-
-
-def update_streaming_retry_entry(video_id: str, missing_platforms: list):
-    """Update the missing platforms for an entry in the retry queue."""
-    queue = load_streaming_retry_queue()
-    if video_id in queue:
-        queue[video_id]['missing_platforms'] = missing_platforms
-        save_streaming_retry_queue(queue)
-
-
-def remove_from_streaming_retry_queue(video_id: str):
-    """Remove a song from the retry queue (all platforms found or expired)."""
-    queue = load_streaming_retry_queue()
-    if video_id in queue:
-        del queue[video_id]
-        save_streaming_retry_queue(queue)
-
-
-def get_missing_platforms(streaming_links: dict) -> list:
-    """Return list of platforms that don't have links yet."""
-    missing = []
-    for platform in REQUIRED_PLATFORMS:
-        if not streaming_links.get(platform):
-            missing.append(platform)
-    return missing
-
-
-def process_streaming_retry_queue() -> int:
-    """
-    Process the streaming link retry queue.
-    Checks each song for new streaming links and updates the music files.
-    Removes entries that are complete or have expired.
-
-    Returns the number of files updated.
-    """
-    queue = load_streaming_retry_queue()
-    if not queue:
-        return 0
-
-    print(f"\nChecking {len(queue)} song(s) in streaming retry queue...")
-    updated_count = 0
-    to_remove = []
-    today = datetime.utcnow().date()
-
-    for video_id, entry in queue.items():
-        title = entry['title']
-        filepath = Path(entry['filepath'])
-        first_added = datetime.fromisoformat(entry['first_added']).date()
-        days_elapsed = (today - first_added).days
-        missing_platforms = entry.get('missing_platforms', REQUIRED_PLATFORMS)
-
-        # Check if expired
-        if days_elapsed > STREAMING_RETRY_DAYS:
-            print(f"  {title}: Retry period expired ({days_elapsed} days), removing from queue")
-            to_remove.append(video_id)
-            continue
-
-        # Check if file still exists
-        if not filepath.exists():
-            print(f"  {title}: File no longer exists, removing from queue")
-            to_remove.append(video_id)
-            continue
-
-        print(f"  {title}: Day {days_elapsed}/{STREAMING_RETRY_DAYS}, missing: {', '.join(missing_platforms)}")
-
-        # Fetch current streaming links
-        youtube_url = f"https://youtu.be/{video_id}"
-        streaming_links = resolve_streaming_links(youtube_url, title=title)
-
-        # Check which platforms are still missing
-        still_missing = get_missing_platforms(streaming_links)
-
-        if not still_missing:
-            # All platforms found!
-            print(f"    ✓ All streaming platforms found!")
-            if update_music_file_streaming_links(filepath, streaming_links):
-                updated_count += 1
-            to_remove.append(video_id)
-        elif len(still_missing) < len(missing_platforms):
-            # Some new platforms found
-            newly_found = set(missing_platforms) - set(still_missing)
-            print(f"    + New platforms found: {', '.join(newly_found)}")
-            if update_music_file_streaming_links(filepath, streaming_links):
-                updated_count += 1
-            # Update the missing platforms list
-            update_streaming_retry_entry(video_id, still_missing)
-        else:
-            print(f"    - No new platforms found yet")
-
-    # Remove completed/expired entries
-    for video_id in to_remove:
-        remove_from_streaming_retry_queue(video_id)
-
-    return updated_count
-
-
-def update_music_file_streaming_links(filepath: Path, streaming_links: dict) -> bool:
-    """
-    Update a music file's front matter and Listen On section with new streaming links.
-    Only updates fields that are currently empty.
-
-    Returns True if the file was modified.
-    """
-    try:
-        content = filepath.read_text()
-    except Exception as e:
-        print(f"    Error reading {filepath}: {e}")
-        return False
-
-    modified = False
-
-    # Update front matter fields
-    for platform, url in streaming_links.items():
-        if not url:
-            continue
-
-        # Map platform names to front matter field names
-        field_map = {
-            'spotify': 'spotify',
-            'apple_music': 'apple_music',
-            'amazon_music': 'amazon_music',
-            'youtube_music': 'youtube_music',
-        }
-
-        field_name = field_map.get(platform)
-        if not field_name:
-            continue
-
-        # Check if field exists and is empty
-        pattern = rf'^({field_name}:\s*)""\s*$'
-        if re.search(pattern, content, re.MULTILINE):
-            content = re.sub(pattern, rf'\1"{url}"', content, flags=re.MULTILINE)
-            modified = True
-
-    # Update Listen On section if it exists
-    if '## Listen On' in content:
-        # Find the Listen On section
-        listen_match = re.search(r'(## Listen On\s*\n)(.*?)(?=\n## |\Z)', content, re.DOTALL)
-        if listen_match:
-            listen_content = listen_match.group(2)
-
-            # Add links for platforms not already in the section
-            new_links = []
-
-            # Get YouTube URL from front matter for the Listen On section
-            yt_match = re.search(r'^youtube:\s*"([^"]+)"', content, re.MULTILINE)
-            youtube_url = yt_match.group(1) if yt_match else ''
-
-            if streaming_links.get('youtube_music') and 'YouTube Music' not in listen_content:
-                new_links.append(f"- [YouTube Music]({streaming_links['youtube_music']})")
-            if streaming_links.get('spotify') and 'Spotify' not in listen_content:
-                new_links.append(f"- [Spotify]({streaming_links['spotify']})")
-            if streaming_links.get('apple_music') and 'Apple Music' not in listen_content:
-                new_links.append(f"- [Apple Music]({streaming_links['apple_music']})")
-            if streaming_links.get('amazon_music') and 'Amazon Music' not in listen_content:
-                new_links.append(f"- [Amazon Music]({streaming_links['amazon_music']})")
-
-            if new_links:
-                # Find where to insert (after existing links or at start of section)
-                existing_links = listen_content.strip()
-                if existing_links and '](http' in existing_links:
-                    # Append after existing links
-                    new_listen_content = existing_links + '\n' + '\n'.join(new_links)
-                else:
-                    # Replace placeholder or empty content
-                    new_listen_content = '\n'.join(new_links)
-
-                content = content[:listen_match.start(2)] + new_listen_content + '\n' + content[listen_match.end(2):]
-                modified = True
-
-    if modified:
-        try:
-            filepath.write_text(content)
-            print(f"    Updated: {filepath.name}")
-            return True
-        except Exception as e:
-            print(f"    Error writing {filepath}: {e}")
-            return False
-
-    return False
 
 
 def extract_bible_verse(description: str) -> str:
@@ -857,7 +409,7 @@ def create_music_entry(video: dict) -> Path:
     - ## Bible Verse section (from YouTube description)
     - ## Inspiration section (placeholder)
     - ## Lyrics section (placeholder)
-    - ## Listen On section (placeholder)
+    - ## Listen On heading (the layout prints the links)
     """
     # Clean the title for display
     display_title = clean_title(video['title'])
@@ -880,36 +432,27 @@ def create_music_entry(video: dict) -> Path:
     youtube_music_url = f'https://music.youtube.com/watch?v={video["video_id"]}'
 
     # Download and resize the thumbnail
-    download_and_resize_thumbnail(video['video_id'], slug)
-
-    # Resolve streaming links (Spotify-anchored, YouTube fallback)
-    print(f"  Fetching streaming links for {display_title}...")
-    streaming_links = resolve_streaming_links(youtube_short_url, title=display_title)
-
-    # Use fetched links or fallback to defaults
-    spotify_url = streaming_links.get('spotify', '')
-    apple_music_url = streaming_links.get('apple_music', '')
-    amazon_music_url = streaming_links.get('amazon_music', '')
-    if streaming_links.get('youtube_music'):
-        youtube_music_url = streaming_links['youtube_music']
+    has_cover = download_and_resize_thumbnail(video['video_id'], slug)
 
     # Extract Bible verse from YouTube description
-    bible_verse = extract_bible_verse(video.get('description', ''))
+    # Braces are escaped so that Jekyll does not run them as Liquid code.
+    bible_verse = extract_bible_verse(video.get('description', '')).replace('{', '&#123;')
 
     # Build the file content matching the template structure
     content_lines = [
         '---',
-        f'title: "{display_title}"',
+        # A JSON string is a valid YAML string, so quotes and backslashes are safe.
+        f'title: {json.dumps(display_title, ensure_ascii=False)}',
         f'date: {date_str}',
-        f'cover_image: "/assets/images/music/{slug}.png"',
+        *([f'cover_image: "/assets/images/music/{slug}.png"'] if has_cover else []),
         '# Recommended image dimensions: 300x300px (1:1 aspect ratio, square)',
         '# This ensures optimal display and fast loading on all devices',
         '# File size should be under 100KB for best performance',
         f'youtube: "{youtube_short_url}"',
         f'youtube_music: "{youtube_music_url}"',
-        f'spotify: "{spotify_url}"',
-        f'apple_music: "{apple_music_url}"',
-        f'amazon_music: "{amazon_music_url}"',
+        'spotify: ""',
+        'apple_music: ""',
+        'amazon_music: ""',
         '---',
     ]
 
@@ -939,24 +482,8 @@ def create_music_entry(video: dict) -> Path:
     content_lines.append('</pre>')
     content_lines.append('')
 
-    # Add Listen On section with streaming links
+    # The layout prints the links from the front matter under this heading.
     content_lines.append('## Listen On')
-    listen_on_links = []
-    if youtube_short_url:
-        listen_on_links.append(f'- [YouTube]({youtube_short_url})')
-    if youtube_music_url:
-        listen_on_links.append(f'- [YouTube Music]({youtube_music_url})')
-    if spotify_url:
-        listen_on_links.append(f'- [Spotify]({spotify_url})')
-    if apple_music_url:
-        listen_on_links.append(f'- [Apple Music]({apple_music_url})')
-    if amazon_music_url:
-        listen_on_links.append(f'- [Amazon Music]({amazon_music_url})')
-
-    if listen_on_links:
-        content_lines.extend(listen_on_links)
-    else:
-        content_lines.append('(Add streaming links here)')
     content_lines.append('')
 
     # Write the file
@@ -975,187 +502,7 @@ def create_music_entry(video: dict) -> Path:
 
     print(f"Created: {filepath}")
 
-    # Check if any streaming platforms are missing and add to retry queue
-    missing_platforms = get_missing_platforms(streaming_links)
-    if missing_platforms:
-        add_to_streaming_retry_queue(
-            video['video_id'],
-            display_title,
-            filepath,
-            missing_platforms
-        )
-
     return filepath
-
-
-def build_listen_on_content(streaming_links: dict, youtube_url: str = "", youtube_music_url: str = "") -> str:
-    """
-    Build the Listen On section content with streaming links.
-    Returns markdown formatted links.
-    """
-    links = []
-
-    # Get URLs from streaming_links dict or use provided defaults
-    yt_url = youtube_url or streaming_links.get('youtube', '')
-    ytm_url = youtube_music_url or streaming_links.get('youtube_music', '')
-    spotify_url = streaming_links.get('spotify', '')
-    apple_music_url = streaming_links.get('apple_music', '')
-    amazon_music_url = streaming_links.get('amazon_music', '')
-
-    if yt_url:
-        links.append(f'- [YouTube]({yt_url})')
-    if ytm_url:
-        links.append(f'- [YouTube Music]({ytm_url})')
-    if spotify_url:
-        links.append(f'- [Spotify]({spotify_url})')
-    if apple_music_url:
-        links.append(f'- [Apple Music]({apple_music_url})')
-    if amazon_music_url:
-        links.append(f'- [Amazon Music]({amazon_music_url})')
-
-    return '\n'.join(links) if links else ''
-
-
-def update_existing_music_entry(filepath: Path, bible_verse: str = "", streaming_links: dict = None) -> bool:
-    """
-    Update an existing music entry file to add missing sections.
-    Preserves all existing content - only adds sections that don't exist.
-    Can also populate Listen On section with streaming links if empty.
-
-    Returns True if the file was modified, False otherwise.
-    """
-    if streaming_links is None:
-        streaming_links = {}
-
-    try:
-        content = filepath.read_text()
-    except Exception as e:
-        print(f"  Error reading {filepath}: {e}")
-        return False
-
-    modified = False
-    sections_to_check = ['## Bible Verse', '## Inspiration', '## Lyrics', '## Listen On']
-
-    # Check which sections are missing
-    missing_sections = []
-    for section in sections_to_check:
-        if section not in content:
-            missing_sections.append(section)
-
-    # Check if Listen On section exists but is empty (only has the header)
-    listen_on_empty = False
-    if '## Listen On' in content and '## Listen On' not in missing_sections:
-        # Find the Listen On section and check if it has any links
-        listen_match = re.search(r'## Listen On\s*\n(.*?)(?=\n## |\Z)', content, re.DOTALL)
-        if listen_match:
-            listen_content = listen_match.group(1).strip()
-            # Consider empty if no markdown links or just placeholder text
-            if not listen_content or listen_content == '(Add streaming links here)' or '](http' not in listen_content:
-                listen_on_empty = True
-
-    if not missing_sections and not listen_on_empty:
-        return False  # All sections present and Listen On has content
-
-    # Find the end of front matter (after second ---)
-    front_matter_end = content.find('---', content.find('---') + 3)
-    if front_matter_end == -1:
-        print(f"  Warning: Could not find front matter in {filepath}")
-        return False
-
-    # Position after the closing ---
-    insert_pos = front_matter_end + 3
-
-    # Find where the body content starts (skip newlines after front matter)
-    body_start = insert_pos
-    while body_start < len(content) and content[body_start] in '\n\r':
-        body_start += 1
-
-    # Get existing body content
-    body_content = content[body_start:] if body_start < len(content) else ""
-
-    # Build new content by adding missing sections in order
-    new_body_parts = []
-
-    # Bible Verse section
-    if '## Bible Verse' in missing_sections:
-        new_body_parts.append('## Bible Verse')
-        if bible_verse:
-            new_body_parts.append(bible_verse)
-        else:
-            new_body_parts.append('(Add Bible verse here)')
-        new_body_parts.append('')
-        modified = True
-
-    # Check if we need to add other sections at the end
-    sections_to_add_at_end = []
-
-    if '## Inspiration' in missing_sections:
-        sections_to_add_at_end.append(('## Inspiration', '\n(Add inspiration and background for this song)\n'))
-        modified = True
-
-    if '## Lyrics' in missing_sections:
-        lyrics_placeholder = '''<pre class="lyrics-content">
-<span class="lyrics-section-header">[Verse 1]</span>
-(Add lyrics here)
-
-<span class="lyrics-section-header">[Chorus]</span>
-(Add lyrics here)
-</pre>
-'''
-        sections_to_add_at_end.append(('## Lyrics', lyrics_placeholder))
-        modified = True
-
-    if '## Listen On' in missing_sections:
-        # Build Listen On content with streaming links
-        listen_content = build_listen_on_content(streaming_links)
-        sections_to_add_at_end.append(('## Listen On', listen_content))
-        modified = True
-
-    # Handle empty Listen On section - populate with streaming links
-    if listen_on_empty and streaming_links:
-        listen_content = build_listen_on_content(streaming_links)
-        if listen_content:
-            # Replace the empty Listen On section with populated one
-            content = re.sub(
-                r'## Listen On\s*\n.*?(?=\n## |\Z)',
-                f'## Listen On\n{listen_content}\n',
-                content,
-                flags=re.DOTALL
-            )
-            modified = True
-            print(f"  Populated Listen On section with streaming links")
-
-    if not modified:
-        return False
-
-    # Reconstruct the file
-    new_content = content[:insert_pos] + '\n'
-
-    # Add Bible Verse at the beginning if missing
-    if new_body_parts:
-        new_content += '\n'.join(new_body_parts) + '\n'
-
-    # Add existing body content
-    new_content += body_content
-
-    # Add missing sections at the end
-    for section_header, section_content in sections_to_add_at_end:
-        if not new_content.endswith('\n'):
-            new_content += '\n'
-        new_content += f'\n{section_header}\n{section_content}'
-
-    # Ensure file ends with newline
-    if not new_content.endswith('\n'):
-        new_content += '\n'
-
-    # Write the updated content
-    try:
-        filepath.write_text(new_content)
-        print(f"  Updated: {filepath.name} (added: {', '.join(missing_sections)})")
-        return True
-    except Exception as e:
-        print(f"  Error writing {filepath}: {e}")
-        return False
 
 
 def set_github_output(name: str, value: str):
@@ -1166,116 +513,6 @@ def set_github_output(name: str, value: str):
             f.write(f'{name}={value}\n')
     else:
         print(f"Output: {name}={value}")
-
-
-def update_all_existing_files(videos: list[dict]) -> int:
-    """
-    Update all existing music files to add any missing sections.
-    Uses video data to populate Bible verses from YouTube descriptions.
-    Fetches streaming links via Songlink API for files with empty Listen On sections.
-
-    Returns the number of files updated.
-    """
-    updated_count = 0
-
-    # Build a mapping of video_id -> video data for Bible verse lookup
-    video_by_id = {v['video_id']: v for v in videos}
-
-    # Patterns to extract video ID from file content
-    video_id_patterns = [
-        r'youtu\.be/([a-zA-Z0-9_-]{11})',
-        r'youtube\.com/watch\?v=([a-zA-Z0-9_-]{11})',
-    ]
-
-    for filepath in MUSIC_DIR.glob('*.md'):
-        if filepath.name.startswith('_'):  # Skip templates
-            continue
-
-        try:
-            content = filepath.read_text()
-
-            # Find the video ID in this file
-            video_id = None
-            for pattern in video_id_patterns:
-                match = re.search(pattern, content)
-                if match:
-                    video_id = match.group(1)
-                    break
-
-            # Get Bible verse from YouTube if we have the video data
-            bible_verse = ""
-            if video_id and video_id in video_by_id:
-                bible_verse = extract_bible_verse(video_by_id[video_id].get('description', ''))
-
-            # Check if Listen On section needs streaming links
-            streaming_links = {}
-            listen_on_empty = False
-            if '## Listen On' in content:
-                listen_match = re.search(r'## Listen On\s*\n(.*?)(?=\n## |\Z)', content, re.DOTALL)
-                if listen_match:
-                    listen_content = listen_match.group(1).strip()
-                    if not listen_content or listen_content == '(Add streaming links here)' or '](http' not in listen_content:
-                        listen_on_empty = True
-
-            # Fetch streaming links if Listen On is empty and we have a video ID
-            if listen_on_empty and video_id:
-                youtube_url = f"https://youtu.be/{video_id}"
-                title_match = re.search(r'^title:\s*"?([^"\n]+)"?', content, re.MULTILINE)
-                title = title_match.group(1).strip() if title_match else ''
-                print(f"  Fetching streaming links for {filepath.name}...")
-                streaming_links = resolve_streaming_links(youtube_url, title=title)
-
-            # Update the file if needed
-            if update_existing_music_entry(filepath, bible_verse, streaming_links):
-                updated_count += 1
-
-        except Exception as e:
-            print(f"  Error processing {filepath}: {e}")
-
-    return updated_count
-
-
-def self_test_spotify():
-    """
-    Diagnostic: verify Spotify credentials + link resolution end to end,
-    without needing a new upload or a queued retry.
-
-    Run locally or in CI with:  python scripts/check_new_music.py --self-test-spotify
-    Override the sample song with the TEST_SONG_TITLE env var (use an exact
-    released title). Prints only booleans and URLs — never the secret itself.
-    """
-    print("=== Spotify self-test ===")
-    print(f"SPOTIFY_CLIENT_ID set:     {bool(SPOTIFY_CLIENT_ID)}")
-    print(f"SPOTIFY_CLIENT_SECRET set: {bool(SPOTIFY_CLIENT_SECRET)}")
-    print(f"SPOTIFY_ARTIST:            {SPOTIFY_ARTIST or '(not set)'}")
-    # Both Spotify credentials are 32 hex chars. A different length means a
-    # copy-paste problem (truncation, extra whitespace) — not a real value.
-    print(f"CLIENT_ID length:          {len(SPOTIFY_CLIENT_ID.strip())} (expect 32)")
-    print(f"CLIENT_SECRET length:      {len(SPOTIFY_CLIENT_SECRET.strip())} (expect 32)")
-    # The Client ID is not a secret (it appears in OAuth URLs) — echo it so it can
-    # be checked against the dashboard, and to catch an ID/secret swap.
-    print(f"CLIENT_ID value:           {SPOTIFY_CLIENT_ID.strip()}")
-
-    token = get_spotify_token()
-    print(f"Access token obtained:     {bool(token)}")
-    if not token:
-        print("FAIL: no token — check the SPOTIFY_CLIENT_ID / SPOTIFY_CLIENT_SECRET secrets.")
-        return
-    if not SPOTIFY_ARTIST:
-        print("WARN: SPOTIFY_ARTIST not set, so the anchor stays off. Add it as a repo variable.")
-        return
-
-    sample = os.environ.get('TEST_SONG_TITLE', 'A Place For Me')
-    url = search_spotify_url(sample)
-    print(f"Spotify match for '{sample}' by '{SPOTIFY_ARTIST}': {url or '(no match)'}")
-    if url:
-        links = fetch_streaming_links(url)
-        print(f"Odesli expansion from that release: {links}")
-        print("PASS: Spotify anchoring is working.")
-    else:
-        print("No match for the sample title. Credentials are fine; try TEST_SONG_TITLE "
-              "with an exact released title, or confirm SPOTIFY_ARTIST matches Spotify exactly.")
-    print("=== end Spotify self-test ===")
 
 
 def main():
@@ -1293,8 +530,7 @@ def main():
         print("4. Add it as a GitHub Secret named YOUTUBE_API_KEY")
         print("\nSee docs/MUSIC-AUTOMATION.md for detailed instructions.")
         print("="*60 + "\n")
-        set_github_output('new_music', 'false')
-        return
+        raise SystemExit(1)
 
     # Ensure music directory exists
     MUSIC_DIR.mkdir(parents=True, exist_ok=True)
@@ -1305,9 +541,11 @@ def main():
     print(f"Found {len(videos)} videos in playlist")
 
     if not videos:
-        print("No videos found or API error occurred.")
-        set_github_output('new_music', 'false')
-        return
+        raise SystemExit("::error::The YouTube playlist is empty")
+
+    # A private or deleted video has no real title. Skip it and leave it out of the
+    # tracker, so it is imported when it becomes public.
+    videos = [v for v in videos if v['title'] not in ('Private video', 'Deleted video')]
 
     # Fetch video durations to filter out shorts
     print("Fetching video durations...")
@@ -1318,18 +556,6 @@ def main():
     print("Filtering duplicates (keeping full songs over shorts)...")
     videos = filter_duplicates_keep_longest(videos, durations)
     print(f"After filtering: {len(videos)} unique songs")
-
-    # Update existing files with missing sections
-    print("\nChecking existing files for missing sections...")
-    updated_count = update_all_existing_files(videos)
-    if updated_count > 0:
-        print(f"Updated {updated_count} existing files with missing sections.")
-    else:
-        print("All existing files have complete sections.")
-
-    # Process streaming link retry queue (check for newly available streaming links)
-    retry_updated = process_streaming_retry_queue()
-    updated_count += retry_updated
 
     # Load previously tracked videos
     tracked = load_tracked_videos()
@@ -1342,48 +568,37 @@ def main():
     # Combine both sets
     already_processed = tracked | existing
 
-    # Find new videos
-    new_videos = []
-    for video in videos:
-        if video['video_id'] not in already_processed:
-            new_videos.append(video)
-            tracked.add(video['video_id'])
-        else:
-            tracked.add(video['video_id'])
+    # Find new videos. A new ID is tracked only after its page exists.
+    new_videos = [v for v in videos if v['video_id'] not in already_processed]
+    tracked |= {v['video_id'] for v in videos} & already_processed
 
     print(f"New music videos to add: {len(new_videos)}")
 
     # Create entries for new videos
     created_titles = []
+    failed = False
     for video in new_videos:
         try:
             create_music_entry(video)
             created_titles.append(clean_title(video['title']))
+            tracked.add(video['video_id'])
         except Exception as e:
-            print(f"Error creating entry for '{video['title']}': {e}")
-
-    # Save updated tracker
+            failed = True
+            print(f"::error::Could not create a page for '{video['title']}': {e}")
     save_tracked_videos(tracked)
 
-    # Set outputs for GitHub Actions
-    if created_titles or updated_count > 0:
-        set_github_output('new_music', 'true')
-        if created_titles:
-            titles_str = ', '.join(created_titles)
-            if len(titles_str) > 100:
-                titles_str = titles_str[:97] + '...'
-            set_github_output('titles', titles_str)
-            print(f"\nSuccessfully created {len(created_titles)} new music entries!")
-        if updated_count > 0:
-            print(f"Updated {updated_count} existing files.")
-    else:
-        set_github_output('new_music', 'false')
-        print("\nNo new music found and no files needed updating.")
+    # Fill empty streaming links on every song page, new and old.
+    linked, warnings = fill_links()
+    print(f"Added streaming links to {len(linked)} song page(s):", *linked)
+    for warning in warnings:
+        print(f"::warning::{warning}")
+
+    # The workflow commits whatever changed. These outputs supply the commit message
+    # and make the job fail after the commit when a page could not be created.
+    titles = ' '.join(', '.join(created_titles).split())[:100]
+    set_github_output('titles', titles or 'streaming links and tracking data')
+    set_github_output('failed', str(failed).lower())
 
 
 if __name__ == '__main__':
-    import sys
-    if '--self-test-spotify' in sys.argv:
-        self_test_spotify()
-    else:
-        main()
+    main()
