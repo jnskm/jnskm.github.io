@@ -1,0 +1,120 @@
+{
+ "meta": {
+  "task": "site-review",
+  "chunk": "02 review-site-build",
+  "version": "V01",
+  "status": "done",
+  "started": "2026-12-22 11:25:38 PST",
+  "finished": "2026-12-22 11:28:13 PST"
+ },
+ "findings": [
+  {
+   "id": "02-1",
+   "file": "_data/songs_lite.json",
+   "line": 33,
+   "defect": "\"Be Still (Remix)\" links to the original song video, not the remix. Shown on playlists afraid and drawing-near.",
+   "evidence": "songs_lite be-still-remix = RoFy80UpDV4 (line 33) = be-still; _music/be-still-rmx20250501.md:5 = 3kHcGGNn7Y4. YouTube oembed titles: \"Be Still\" vs \"Be Still: RMX20250501\". Live playlist main text equals the local build.",
+   "who_is_affected": "Visitors who click the remix on two playlists",
+   "happening_now": "yes",
+   "suggested_fix": "Set the youtube and youtube_music URLs to 3kHcGGNn7Y4 in the songs data source and regenerate.",
+   "reproduced": true
+  },
+  {
+   "id": "02-2",
+   "file": "_data/songs_lite.json",
+   "line": 273,
+   "defect": "\"First Of All\" has no listening links on playlists weary, grateful and drawing-near, although its song page has a YouTube link.",
+   "evidence": "songs_lite first-of-all streaming = {}; it is the only one of 67 entries with no links; _music/first-of-all.md has a youtube URL.",
+   "who_is_affected": "Visitors on three playlists",
+   "happening_now": "yes",
+   "suggested_fix": "Fill streaming for first-of-all from its _music front matter; add a check for empty streaming.",
+   "reproduced": true
+  },
+  {
+   "id": "02-3",
+   "file": "scripts/check_new_music.py",
+   "line": 921,
+   "defect": "69 of 76 song pages show template placeholders to visitors. The generator writes them for new songs. Partly known: the handoff lists only the Bible verse placeholder.",
+   "evidence": "Live HTML: \"(Add lyrics here)\" 138 times on 69 pages; \"(Add inspiration and background for this song)\" on 69; \"(Add Bible verse here)\" on 3: 99-and-one, he-knows-your-name, the-new-has-come. Generator writes them at lines 921, 927, 935 and 938.",
+   "who_is_affected": "Visitors to 69 song pages",
+   "happening_now": "yes",
+   "suggested_fix": "Hide sections whose content is only a placeholder in the layout or stop generating them; fill the three verses.",
+   "reproduced": true
+  },
+  {
+   "id": "02-4",
+   "file": "scripts/check_new_music.py",
+   "line": 943,
+   "defect": "Newly generated song pages show each listening link twice: once in the body list and once from _layouts/music.html:29-51.",
+   "evidence": "Live: 3 of 76 pages have the same URL in both places (99-and-one, he-knows-your-name, the-new-has-come); the other 73 have an empty body list. Commit 7a62c8a (2026-07-25) de-duplicated existing pages; these three songs are dated after it.",
+   "who_is_affected": "Visitors to the 3 newest songs, and each future song",
+   "happening_now": "yes",
+   "suggested_fix": "Write only the heading in the generator and in the updater at line 775, as existing pages have.",
+   "reproduced": true
+  },
+  {
+   "id": "02-5",
+   "file": "podcasts.md",
+   "line": 5,
+   "defect": "The Podcasts page in the main menu has no content. /videos/ is also empty but is not in the menu.",
+   "evidence": "Live main-element word count: podcasts 0, videos 0. _includes/header.html:14 links to /podcasts. _videos holds only _template.md.",
+   "who_is_affected": "Every visitor who selects Podcasts",
+   "happening_now": "yes",
+   "suggested_fix": "Remove the menu link until there is content, or add content.",
+   "reproduced": true
+  },
+  {
+   "id": "02-6",
+   "file": "_posts/blog/2023-07-26-test-image-embed.md",
+   "line": 9,
+   "defect": "A published test post has a missing image, and one nylon post has two broken links to source filenames.",
+   "evidence": "Live HTTP 404: /assets/images/Apple_AirPods_Pro_2_01.JPG and /synthetic/materials/blog/2023/01/06/2023-01-06-nylon-diamine.markdown. Also 404: .../2023-01-06-nylon-diamine-alkyl-halide. Source: 2023-01-06-nylon-diamine-alkyl-halide-methane-chloride.markdown:11,13. \"Test Image Embed\" is also in the live feed.",
+   "who_is_affected": "Blog and feed readers",
+   "happening_now": "yes",
+   "suggested_fix": "Unpublish the test post or add the image; use post_url links in the nylon post.",
+   "reproduced": true
+  },
+  {
+   "id": "02-7",
+   "file": "_includes/header.html",
+   "line": 11,
+   "defect": "14 live pages have no inbound link in site HTML: 8 playlists, bible-studies, devotionals, videos and 3 older book posts.",
+   "evidence": "Compared all href values in 128 live pages with page URLs. stay-a-moment.js and moments.json have 0 matches for playlist, bible-studies or devotionals paths. Whether the omission is intended is unknown.",
+   "who_is_affected": "Visitors, who cannot browse to these pages",
+   "happening_now": "yes",
+   "suggested_fix": "Add links to playlists, Bible Studies and Devotionals, or confirm they are deliberately unlinked.",
+   "reproduced": true
+  },
+  {
+   "id": "02-8",
+   "file": "_config.yml",
+   "line": 79,
+   "defect": "Repository files are served publicly because the exclude list omits them. bin/serve is known in the handoff; the others are not listed there.",
+   "evidence": "Live HTTP 200: /bin/serve, /docs/MUSIC-AUTOMATION.md (also .html), /videos.json, /Gemfile, /Gemfile.lock. The repository is already public, so this is not a new disclosure.",
+   "who_is_affected": "No visitor-facing malfunction; internal files are reachable",
+   "happening_now": "yes",
+   "suggested_fix": "Add bin/, docs/, videos.json, Gemfile and Gemfile.lock to exclude, after confirming no page reads videos.json.",
+   "reproduced": true
+  }
+ ],
+ "works": [
+  "Build completes with jekyll 4.4.1: 128 HTML pages",
+  "All 128 page URLs return 200 live; main-element text equals the local build on 128 of 128 (a control pair differs)",
+  "No unrendered Liquid, duplicate ids, malformed nesting, empty titles or leftover Markdown found by the script",
+  "Internal links resolve except 3 targets; 91 of 93 checked live asset and link paths return 200",
+  "All 79 YouTube ids return 200 from oembed",
+  "moments.json: 8 feelings, 331 passages, no missing passage ids, all 9 book URLs resolve; live file is byte-identical",
+  "live feed.xml parses, 10 entries",
+  "_template files are absent from the local build (not requested live); work/, scripts/, data/library/, site-steward/, .env, CLAUDE.md, SESSION_HANDOFF.md, .music-tracker.json, .streaming-links-retry.json are not served (404 for the URL tested in each)",
+  "sitemap.xml and robots.txt are absent (404); unknown URLs return the default GitHub Pages 404 page"
+ ],
+ "not_checked": [
+  "Visual layout, CSS and JavaScript behaviour in a browser",
+  "Jekyll 3.10 build locally (the live output was compared instead)",
+  "Date correctness against an external source (YouTube publish dates)",
+  "Non-YouTube external links (Spotify, Apple, Amazon and others)",
+  "Correctness of verse text and lyrics",
+  "Whether any script or page reads videos.json"
+ ],
+ "dropped_count": 3
+}

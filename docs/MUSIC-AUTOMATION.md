@@ -109,25 +109,28 @@ When a new music entry is created automatically, it will have:
 - ✅ Date (from YouTube publish date)
 - ✅ YouTube link
 - ✅ Cover image (auto-downloaded from YouTube, cropped to square, resized to 1080x1080)
-- ❌ Spotify link (needs manual update)
-- ❌ Apple Music link (needs manual update)
+- ✅ YouTube Music link; Apple Music and Spotify links once the song is on those services
 - ❌ Amazon Music link (needs manual update)
 - ❌ Lyrics (needs manual update)
 
 **Note:** The cover image is automatically downloaded from the YouTube thumbnail, cropped from 16:9 to square (centered), and resized to 1080x1080 pixels to match your existing album art.
 
-### Adding Streaming Links
+### Streaming Links
 
-After DistroKid distributes your music to other platforms (usually 1-3 days), edit the created file to add links:
+The daily job fills empty links on every song page (`scripts/streaming_links.py`). It never changes a link that is already there.
 
-1. Go to `_music/your-song-name.md`
-2. Add the streaming links:
+| Service | How the link is found |
+|---|---|
+| YouTube Music | Built from the YouTube video ID |
+| Apple Music | Apple's public catalogue lookup; no key needed |
+| Spotify | Spotify Web API; needs the repository secrets `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET` from an app whose owner has Spotify Premium |
+| Amazon Music | By hand: Amazon has no public catalogue API |
 
-```yaml
-spotify: "https://open.spotify.com/track/..."
-apple_music: "https://music.apple.com/..."
-amazon_music: "https://music.amazon.com/..."
-```
+A link is stored only when exactly one single by JNSKM has the same title as the song page. If the title on a service differs, add the link by hand in `_music/your-song-name.md`.
+
+To test the lookups without saving anything, run the workflow by hand with the test option selected, or run `python3 scripts/streaming_links.py --dry-run`.
+
+If YouTube cannot be read, the job fails and changes nothing. If Spotify or Apple cannot be read, the job shows a warning and tries again the next day.
 
 ### Adding Lyrics
 
@@ -145,19 +148,9 @@ lyrics: |
 
 ## Customization
 
-### Filtering Videos
+### Choosing Videos
 
-The script tries to detect music videos vs. other content. Edit `scripts/check_new_music.py` to customize:
-
-```python
-# Keywords that indicate a video IS music
-MUSIC_KEYWORDS = ['official', 'audio', 'music', ...]
-
-# Keywords that indicate a video is NOT music
-NON_MUSIC_KEYWORDS = ['vlog', 'tutorial', ...]
-```
-
-If your channel is music-only, you can simplify by changing `is_music_video()` to always return `True`.
+Every public video in the playlist becomes a song page. When several videos have the same title, only the longest is used. Private videos are skipped until they are public.
 
 ### Schedule
 
@@ -190,14 +183,11 @@ Make sure you've completed the setup steps above. The API key must be added as a
 
 The YouTube Data API has a daily quota (10,000 units). Each playlist fetch uses about 1-2 units per 50 videos. Normal usage (once daily) won't hit this limit, but if you run it many times manually, you might temporarily hit the quota.
 
-### Re-processing videos
+### Importing a video again
 
-To re-process all videos (e.g., after fixing a bug):
-
-1. Delete `.music-tracker.json`
-2. Run the workflow manually
-
-This will create entries for ALL videos in the playlist (not limited to 15 like RSS feeds).
+1. Delete the song page in `_music/`, if there is one
+2. Remove the video ID from `.music-tracker.json`
+3. Run the workflow manually
 
 ## Technical Notes
 
@@ -223,7 +213,6 @@ Thumbnails are automatically:
 
 Potential improvements you could add:
 
-- **Spotify API integration**: Automatically fetch Spotify links when available
 - **Lyrics API**: Auto-fetch lyrics from services like Genius
 - **DistroKid webhook**: Trigger updates when DistroKid confirms distribution
 
@@ -236,4 +225,5 @@ Potential improvements you could add:
 | `_layouts/music.html` | Template for music pages |
 | `music.md` | Music listing page |
 | `scripts/check_new_music.py` | Automation script |
+| `scripts/streaming_links.py` | Fills empty streaming links |
 | `.music-tracker.json` | Processed video tracker |

@@ -8,7 +8,7 @@ cover_image: "/assets/images/music/my-shepherd.png"
 youtube: "https://youtu.be/RvgXSXn_ay8"
 youtube_music: "https://music.youtube.com/watch?v=RvgXSXn_ay8"
 spotify: ""
-apple_music: ""
+apple_music: "https://music.apple.com/us/album/my-shepherd-single/1893022958"
 amazon_music: ""
 ---
 ## Bible Verse

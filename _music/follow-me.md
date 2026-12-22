@@ -3,6 +3,8 @@ title: "Follow Me"
 date: 2025-03-07
 cover_image: "/assets/images/music/follow-me.png"
 youtube: "https://youtu.be/o5XrBpqNx7g"
+youtube_music: "https://music.youtube.com/watch?v=o5XrBpqNx7g"
+apple_music: "https://music.apple.com/us/album/follow-me-single/1811310101"
 ---
 ## Bible Verse
 Hebrews 7:25 (ASV)

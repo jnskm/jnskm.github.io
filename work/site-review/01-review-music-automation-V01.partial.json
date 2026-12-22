@@ -1,0 +1,110 @@
+{
+ "findings": [
+  {
+   "id": "MUS-1",
+   "file": "scripts/check_new_music.py",
+   "line": 1346,
+   "defect": "The song \"Exactly As You Are\" (video T-UIgR08q_k) has no page on the site and will never be imported. It was imported on 2026-02-22 while private, as \"Private video\"; that page was deleted on 2026-07-13, but the ID stayed in .music-tracker.json. main() skips every tracked ID, and the script neither skips private videos at import nor retries them.",
+   "evidence": "78 tracked IDs minus 75 IDs in _music = T-UIgR08q_k, GXwPy0zu94k, ZEc1GFo_Ndw. YouTube oembed for T-UIgR08q_k: \"Christian Songs - Exactly As You Are (inspired by Ephesians 1:4-5)\", author JNSKM. git show 9e97d60:_music/private-video.md contains youtu.be/T-UIgR08q_k and title \"Private video\"; f6e2292 removed it. grep of https://jnskm.com/music/ for the title: 0 matches.",
+   "reproduced": true,
+   "who_is_affected": "Visitors: one public song is missing.",
+   "happening_now": "yes",
+   "suggested_fix": "Remove T-UIgR08q_k from the tracker so the next run imports it (first confirm it is still in the playlist). Skip titles \"Private video\" and \"Deleted video\" without adding them to the tracker."
+  },
+  {
+   "id": "MUS-2",
+   "file": "scripts/check_new_music.py",
+   "line": 921,
+   "defect": "Generated pages publish template text to visitors: \"(Add lyrics here)\", \"(Add inspiration and background for this song)\" and \"(Add Bible verse here)\". PARTLY KNOWN: SESSION_HANDOFF.md open item 2 lists the Bible verse text only. Lines 927, 935 and 938 write the other two.",
+   "evidence": "grep over 76 song files: lyrics text in 69, inspiration text in 69, Bible verse text in 3. curl https://jnskm.com/music/99-and-one/ shows all three; /music/first-love/ shows the lyrics and inspiration text.",
+   "reproduced": true,
+   "who_is_affected": "Visitors to 69 of 76 song pages.",
+   "happening_now": "yes",
+   "suggested_fix": "Leave out sections that have no content, in create_music_entry and update_existing_music_entry, and remove the text from existing pages (or hide it in the layout)."
+  },
+  {
+   "id": "MUS-3",
+   "file": "scripts/check_new_music.py",
+   "line": 122,
+   "defect": "Streaming link lookup cannot work: the public Odesli API has been withdrawn, so every lookup returns 401. The code prints \"song may not be distributed yet\" and the job succeeds. scripts/fetch_streaming_urls.py:35 calls the same endpoint. The Spotify step also fails; its invalid_client error is KNOWN (handoff open item 1).",
+   "evidence": "GET api.song.link/v1-alpha.1/links returned 401 {\"code\":\"PUBLIC_API_ACCESS_DEPRECATED\"}. Run 51110779863 (2026-12-22): 70 songs looked up, 70 responses 401. The oldest readable log, 2026-09-24, already has 71; earlier logs return HTTP 410. Bot commits without a song file stopped after 2026-08-18, which suggests the API stopped about 2026-08-19 (inference). Front matter without a link, of 76: Amazon 75, Apple 73, Spotify 57, YouTube Music 47.",
+   "reproduced": true,
+   "who_is_affected": "Visitors: the three songs added since 2026-08-17 have no Spotify, Apple Music or Amazon Music link. The owner gets no failure notice.",
+   "happening_now": "yes",
+   "suggested_fix": "Choose another link source (Odesli key if offered, Spotify and Apple APIs, or manual entry). Stop on the first 401 and emit a workflow warning or failure."
+  },
+  {
+   "id": "MUS-4",
+   "file": "scripts/check_new_music.py",
+   "line": 902,
+   "defect": "Titles and Bible verse text are written without escaping. A title with a double quote or a backslash produces invalid YAML front matter. Unescaped Liquid in descriptions is KNOWN (handoff).",
+   "evidence": "create_music_entry with title He Said \"Come\": yaml.safe_load fails \"expected <block end>, but found <scalar>\". Title Back\\slash: \"found unknown escape character\". Title Normal parses. Effect on the Jekyll page was not run.",
+   "reproduced": true,
+   "who_is_affected": "Visitors, when such a title is uploaded. The three newest pages do not have such titles.",
+   "happening_now": "no",
+   "suggested_fix": "Write front matter values with json.dumps(value, ensure_ascii=False) or yaml.safe_dump; wrap description text in raw tags or escape Liquid."
+  },
+  {
+   "id": "MUS-5",
+   "file": ".github/workflows/check-new-music.yml",
+   "line": 77,
+   "defect": "A video title is placed directly in a shell command, so $(...) or backticks in a title run on the runner, in a job with contents: write. Quotes in a title also change the commit command.",
+   "evidence": "Harmless local demonstration of the same quoting: \"Add new music: He said $(echo SUBSTITUTED)\" printed \"He said SUBSTITUTED\". The workflow itself was not run.",
+   "reproduced": true,
+   "who_is_affected": "The repository, if a playlist video has such a title. Whoever controls titles in the playlist controls this input.",
+   "happening_now": "no",
+   "suggested_fix": "Pass the title through env: TITLES and use git commit -m \"Add new music: $TITLES\"."
+  },
+  {
+   "id": "MUS-6",
+   "file": "scripts/check_new_music.py",
+   "line": 323,
+   "defect": "A failed duration request is ignored. All durations count as 0, so the first of two same-titled videos is kept, which can be the Short. The next successful run then adds the full song as a second page.",
+   "evidence": "main() on fixtures, Short listed first. Run 1 with no durations: song-x.md = Short. Run 2 with durations: song-x.md = Short, song-x-1.md = full song. Separately, a 500 on playlist page 2 returned only page 1 with no error; that delays songs on later pages.",
+   "reproduced": true,
+   "who_is_affected": "Visitors would see a Short as the song and a duplicate page. No current case was identified.",
+   "happening_now": "unknown",
+   "suggested_fix": "Raise an error when the duration or playlist request fails, so the run stops before writing and shows as failed."
+  },
+  {
+   "id": "MUS-7",
+   "file": "scripts/check_new_music.py",
+   "line": 1369,
+   "defect": "new_music is set to true only for a new song or an updated file. A change to the retry queue alone is not committed, so the expired entry is removed again on every run.",
+   "evidence": "main() with a 60-day-old entry: printed \"Retry period expired\", queue became {}, output new_music=false. Run 51110779863 printed \"99 and One: Retry period expired (60 days), removing from queue\", and .streaming-links-retry.json still holds that entry.",
+   "reproduced": true,
+   "who_is_affected": "Repository data only; no visitor effect.",
+   "happening_now": "yes",
+   "suggested_fix": "Set the output when the queue or tracker contents changed, and save the tracker sorted, without rewriting last_updated when nothing changed."
+  },
+  {
+   "id": "MUS-8",
+   "file": "scripts/check_new_music.py",
+   "line": 1139,
+   "defect": "update_existing_music_entry fills the empty Listen On section in content, but builds the file from body_content captured at line 1074. The links are lost, yet it returns True. While Odesli worked, this is the likely cause of daily commits with no song change.",
+   "evidence": "Fixture with empty Listen On and four links: returned True, file unchanged, no \"spotify\" in it. Git history: 206 bot commits contain no _music file, 2026-01-17 to 2026-08-18. The link to those commits is inferred; their logs have expired.",
+   "reproduced": true,
+   "who_is_affected": "Repository history. Visitors still get links from the front matter through _layouts/music.html.",
+   "happening_now": "no",
+   "suggested_fix": "Remove the Listen On filling, because the layout already prints the links; fixing it to write would print them twice."
+  }
+ ],
+ "works": [
+  "create_music_entry writes parseable front matter for an ordinary title (fixture, yaml.safe_load).",
+  "filter_duplicates_keep_longest keeps the 240 s video over the 50 s video when durations are present (fixture).",
+  "Expired retry entries are removed from the queue file on disk (fixture; the commit is what is missing, MUS-7).",
+  "All 75 video IDs found in _music are in the tracker, and the tracker has no duplicate IDs (78 of 78 unique).",
+  "GXwPy0zu94k and ZEc1GFo_Ndw are second videos titled More Than Sparrows and Christ in Me; both songs have pages using other video IDs.",
+  "The scheduled workflow is running: 268 runs listed since 2026-04-03, 267 successful, 1 failed (2026-05-27)."
+ ],
+ "not_checked": [
+  "Exact date the 401 responses began: logs before 2026-09-24 return HTTP 410.",
+  "Cause of the failed run on 2026-05-27: log expired.",
+  "Current playlist membership of T-UIgR08q_k (needs the API key).",
+  "How Jekyll 3.10 renders a page with invalid front matter.",
+  "docs/MUSIC-AUTOMATION.md was not compared line by line with the code.",
+  "Thumbnail download and cover images; accuracy of existing streaming links.",
+  "fetch_streaming_urls.py main(); its render_md, run on 99-and-one.md, dropped the three front matter comment lines and quoted the date. Not counted as a finding."
+ ],
+ "dropped_count": 0
+}

@@ -3,6 +3,7 @@ title: "He Will Provide"
 date: 2025-03-21
 cover_image: "/assets/images/music/he-will-provide.png"
 youtube: "https://youtu.be/6XRDDaX0KGw"
+youtube_music: "https://music.youtube.com/watch?v=6XRDDaX0KGw"
 ---
 ## Bible Verse
 Philippians 4:19 (ASV)

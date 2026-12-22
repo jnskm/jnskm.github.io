@@ -1,0 +1,18 @@
+{
+ "verdict": "The iTunes Lookup API returns the JNSKM catalog (artist id 1800973059) without a key: 76 tracks. 53 of 76 song files match exactly one track by title; 23 have no same-title track; 0 have more than one candidate.",
+ "usable_unattended": "yes",
+ "credentials_needed": "none",
+ "songs_tested": 76,
+ "songs_matched": 53,
+ "wrong_match_risk": "Low with exact title equality inside artist id 1800973059. All 3 stored Apple links equal the proposed links. For 10 matched songs the Apple and YouTube durations differ by at most 3 seconds. Substring or fuzzy matching is unsafe: \"You See Me\" is a separate track from \"Still You See Me\", and \"My Shepherd\" exists on Apple while \"My Shepherd [RMX KO 20250414]\" does not. Release date cannot be a rule: it differs from the site date in 24 of 53 matches, by -14 to +62 days.",
+ "recommended_call": "GET https://itunes.apple.com/lookup?id=1800973059&entity=song&limit=200&country=us once per run, plus the same URL with entity=album. Accept a track only if artistId == 1800973059, trackCount == 1, and its title equals the song title after NFKC, casefold, apostrophe removal and replacement of other punctuation by spaces, with exactly one candidate. Join on collectionId and store collectionViewUrl from the ALBUM response without the query string: https://music.apple.com/us/album/<name>-single/<collectionId>. Otherwise store nothing. If resultCount reaches 200, report possible truncation.",
+ "evidence": "Lookup of the 3 stored album ids returned artist JNSKM, id 1800973059. US and KR lookups returned the same 76 track ids. Searches \"JNSKM never let go\" and \"JNSKM the word made flesh\" returned no JNSKM track. 3 proposed or equivalent links opened with HTTP 200 and the right title. Apple states a limit of approximately 20 calls per minute, subject to change (https://performance-partners.apple.com/search-api). Records: /Users/jnskm/Documents/Code/jnskm.github.io/work/streaming-links/01-apple-V01.md and /Users/jnskm/Documents/Code/jnskm.github.io/work/streaming-links/01-apple-V01-map.json",
+ "not_checked": [
+  "Requests from a GitHub Actions runner; all requests came from this computer",
+  "Whether the 23 unmatched songs were ever released through DistroKid or are on Apple under another title or artist; only 2 were searched by title, and the search for a third (My Shepherd RMX KO) returned only My Shepherd",
+  "Durations for 43 of the 53 matches; YouTube returned a bot-check page for closer and persist, and I made no retry",
+  "HTTP status of the other 50 proposed links",
+  "Delay between a release and its appearance in the API (responses carry cache-control max-age=86400)",
+  "Audio was not compared"
+ ]
+}

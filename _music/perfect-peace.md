@@ -3,6 +3,8 @@ title: "Perfect Peace"
 date: 2025-06-13
 cover_image: "/assets/images/music/perfect-peace.png"
 youtube: "https://youtu.be/HOwdVrzd16Y"
+youtube_music: "https://music.youtube.com/watch?v=HOwdVrzd16Y"
+apple_music: "https://music.apple.com/us/album/perfect-peace-single/1820615505"
 ---
 ## Bible Verse
 Isaiah 26:3 (ASV)

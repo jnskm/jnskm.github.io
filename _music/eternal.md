@@ -4,6 +4,7 @@ date: "2025-03-01"
 cover_image: "/assets/images/music/eternal.png"
 youtube: "https://youtu.be/_avOIbESHIQ?si=zGskufxb6hm5sBmv"
 youtube_music: "https://music.youtube.com/watch?v=_avOIbESHIQ"
+apple_music: "https://music.apple.com/us/album/eternal-single/1811310183"
 ---
 ## Bible Verse
 2 Corinthians 4:16-18 (ASV)

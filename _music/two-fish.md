@@ -3,6 +3,7 @@ title: "Two Fish"
 date: 2025-04-10
 cover_image: "/assets/images/music/two-fish.png"
 youtube: "https://youtu.be/dnN5H6UqNQQ"
+youtube_music: "https://music.youtube.com/watch?v=dnN5H6UqNQQ"
 ---
 ## Bible Verse
 John 6:1-14 (ASV)

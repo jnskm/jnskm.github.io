@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "status": "done",
+  "finished": "2026-12-22 11:49:33 PST"
+ },
+ "defects": [
+  {
+   "file": "_layouts/music.html",
+   "reproduced": true,
+   "introduced_by_branch": true,
+   "blocks_publication": false,
+   "line": 40,
+   "defect": "The production build omits a whole section when its only content is an iframe, image, or other tag without text.",
+   "evidence": "Fixture song with \"## Video\" + YouTube iframe and \"## Photo\" + image: both headings and both elements are absent from the Jekyll 3.9.5 production output. Cause: strip_html returns an empty string for the section.",
+   "reason": "None of the current song pages has such a section, so no published content is lost now. It would affect a future page, and the local development build would still show the section."
+  },
+  {
+   "file": "_layouts/music.html",
+   "reproduced": true,
+   "introduced_by_branch": true,
+   "blocks_publication": false,
+   "line": 45,
+   "defect": "All content typed under \"Listen On\" is discarded in the production build, including links or text that are not in the front matter.",
+   "evidence": "Fixture with a Bandcamp link and an h3 under Listen On: both absent from output. On current pages, body links are dropped on 99-and-one, he-knows-your-name and the-new-has-come; each has the same YouTube and YouTube Music URLs in front matter, which are printed below.",
+   "reason": "The layout comment states this is intended, and the three current pages lose only duplicate links. A future link without a front matter field would not appear."
+  },
+  {
+   "file": "_layouts/music.html",
+   "reproduced": true,
+   "introduced_by_branch": true,
+   "blocks_publication": false,
+   "line": 35,
+   "defect": "The text \"<h2\" inside an HTML comment is treated as a section start, which leaves an unclosed \"<!--\" in the page and drops text after it.",
+   "evidence": "Fixture \"<!-- <h2 hidden --> REAL3 after comment\": output ends at \"<!-- \" and REAL3 is missing. \"<h2\" in inline code or written as an entity was preserved.",
+   "reason": "No published song page contains an HTML comment; only _music/_template.md does, and it has no \"<h2\" in its comment."
+  }
+ ],
+ "checked_ok": [
+  "Base and branch build without errors on Jekyll 3.9.5 and 4.4.1; for the branch only feed.xml differs between versions (the first differing line has the generator version).",
+  "Across all song pages, the production output lost only template text, its headings and duplicate Listen On links; no \"(Add \" text remains.",
+  "Fixtures preserved: h2 with attributes, \"<h2\" in code or as an entity, \"(Add\" inside real text, partly filled template, no headings, h3 inside sections, empty page.",
+  "Development build: all 76 song pages show 4 h2 sections and load inline-edit.js.",
+  "184 playlist rows on all playlist pages: links equal the matching song page links; no listed slug is missing and no song was dropped.",
+  "Song library: 9 songs added, none removed; golden (Psalm 27:14) and persist (Galatians 6:9-10) references now match their pages; be-still-remix now has the YouTube link of its own page, be-still-rmx20250501.",
+  "33 homepage passages differ; I read the changed parts, starts and ends: page numbers removed, unfinished last sentences cut, 4 verses restored before their citations. Rebuilding with build_moments.py gives an identical moments.json.",
+  "Homepage in Chrome: direct load, tap, reload, Back, Forward, Back from a song page, hash change; no page errors. Base failed Forward (showed chips). The author test file also passed all its checks.",
+  "Internal links: 3 broken on base, 0 on branch.",
+  "CSS: the .post-content h2 first-child and first-of-type rules still match when leading sections are omitted; one song page screenshot viewed.",
+  "Apple Music: 53 song links resolve in the iTunes lookup, all by JNSKM with the song title in the release name."
+ ],
+ "not_checked": [
+  "The exact GitHub Pages build (Jekyll 3.10 and its default plugins): github-pages 231 is installed but bundler could not resolve it, so 3.9.5 without those plugins was used.",
+  "Safari and Firefox: Playwright WebKit did not start.",
+  "Real phones and narrow screen widths.",
+  "After Back from a song page in Chrome, the feeling is kept but the random passage can differ; the code comments describe a new passage in that case. Not counted as a defect.",
+  "Whether YouTube, YouTube Music, Spotify and Amazon links open the correct songs.",
+  "Full reading of the 298 unchanged passages."
+ ]
+}

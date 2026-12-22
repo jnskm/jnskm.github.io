@@ -3,6 +3,8 @@ title: "The Little Things"
 date: 2026-01-13
 cover_image: "/assets/images/music/christian-songs-the-little-things-inspired-by-psal.png"
 youtube: "https://youtu.be/v2xaKxmfvcI"
+youtube_music: "https://music.youtube.com/watch?v=v2xaKxmfvcI"
+apple_music: "https://music.apple.com/us/album/the-little-things-single/1868632627"
 ---
 ## Bible Verse
 

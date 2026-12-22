@@ -8,7 +8,7 @@ cover_image: "/assets/images/music/no-limit-no-end.png"
 youtube: "https://youtu.be/Q8CI_kJ_P6A"
 youtube_music: "https://music.youtube.com/watch?v=Q8CI_kJ_P6A"
 spotify: ""
-apple_music: ""
+apple_music: "https://music.apple.com/us/album/no-limit-no-end-single/1871914144"
 amazon_music: ""
 ---
 ## Bible Verse

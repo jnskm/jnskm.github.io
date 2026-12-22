@@ -4,6 +4,8 @@ date: 2025-10-03
 cover_image: "/assets/images/music/rest-in-me.png"
 youtube: "https://youtu.be/U0cRBsHjjQo"
 spotify: "https://open.spotify.com/album/1JFMH4bYAeDxCS5mSKupZt?si=j3Oan1jNTVOIPZbXE4KAVQ"
+youtube_music: "https://music.youtube.com/watch?v=U0cRBsHjjQo"
+apple_music: "https://music.apple.com/us/album/rest-in-me-single/1844335308"
 ---
 ## Bible Verse
 Matthew 11:28-29 (ASV)

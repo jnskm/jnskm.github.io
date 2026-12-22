@@ -1,5 +1,45 @@
 # Work progress
 
+## Task: site-fixes
+
+Branch: `task/site-fixes` (from `task/site-review`). Decisions 2026-12-22: visitor-facing fixes first, then the
+import job; automate streaming links as much as possible.
+
+| # | Chunk | Status | Output |
+|---|---|---|---|
+| 01-10 | fixes (one commit each) | done | `site-fixes/00-fixes-record-V01.md` |
+| 11 | review-import-job (workflow agent) | done; no blocking defect | `site-fixes/11-review-import-job-V01.md` |
+| 12 | review-public-site (workflow agent) | done; no blocking defect | `site-fixes/12-review-public-site-V01.md` |
+| 14 | fixes from chunks 11 and 12 | done | commit `site-fixes 14` |
+| 13 | local tools (HE-7, A4 to A8) | not started | |
+
+## Task: streaming-links
+
+| # | Chunk | Status | Output |
+|---|---|---|---|
+| 01-03 | sources: apple, spotify, amazon-and-aggregators (workflow `wf_231736db-1bb`) | done | `streaming-links/01-` to `03-*-V01.md` |
+| 04 | verify-sources (workflow agent) | done; no claim refuted | `streaming-links/04-verify-sources-V01.md` |
+
+## Task: site-review
+
+Branch: `task/site-review` (from `main` at `82ebd2e`). Started 2026-12-22.
+Goal: answer "is our code working correctly?" with checked findings. Findings are reported to the
+user; site code is not changed by the review.
+
+| # | Chunk | Status | Output |
+|---|---|---|---|
+| 00 | overlay (007 overlay, `_config.yml` exclude, `.gitignore`) | done | `CLAUDE.md`, `.claude/memory/` |
+| 01 | review-music-automation (workflow agent) | done | `site-review/01-review-music-automation-V01.md` |
+| 02 | review-site-build (workflow agent) | done | `site-review/02-review-site-build-V01.md` |
+| 03 | review-homepage-and-editor (workflow agent) | done | `site-review/03-review-homepage-and-editor-V01.md` |
+| 04 | review-authoring-scripts (workflow agent) | done | `site-review/04-review-authoring-scripts-V01.md` |
+| 05-08 | verify 01-04 (workflow agents) | done | `site-review/05-` to `08-verify-*-V01.md` |
+| 09 | completeness-check (workflow agent) | done | `site-review/09-completeness-check-V01.md` |
+| 10 | live-browser-check (main session) | done (11:26-11:28) | `site-review/10-live-browser-check-V01.md` |
+| 11 | summary | done | `site-review/11-summary-V01.md` |
+
+Chunks 01-09 ran in workflow `wf_d1afb100-d92` (755 s). Agent index: `site-review/agents-V01.md`. Fixes wait for the user's decision.
+
 ## Task: dependabot-addressable
 
 Branch: `task/dependabot-addressable` (from `main` at `e3a2da1`).

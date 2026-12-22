@@ -4,6 +4,7 @@ date: "2025-02-27"
 cover_image: "/assets/images/music/be-still.png"
 youtube: "https://youtu.be/RoFy80UpDV4"
 youtube_music: "https://music.youtube.com/watch?v=RoFy80UpDV4"
+apple_music: "https://music.apple.com/us/album/be-still-single/1801049114"
 ---
 ## Bible Verse
 Psalm 46 (ASV)

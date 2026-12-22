@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "task": "streaming-links",
+  "chunk": "03 amazon-and-aggregators",
+  "version": "V01",
+  "status": "done",
+  "finished": "2026-12-22 11:43:10 PST"
+ },
+ "verdict": "YouTube Music: usable without a lookup or key; form https://music.youtube.com/watch?v=<YouTube id>. Amazon Music: no source usable by an individual was found (Web API is closed beta); leave the link out. Odesli: public API returns 401; a search summary of its docs says no new keys, allowlisting by form only. Additional result: keyless Deezer album list gives a UPC, and keyless iTunes lookup by UPC gave the correct Apple Music album for 5 of 5 songs tested. MusicBrainz has no artist JNSKM.",
+ "usable_unattended": "yes",
+ "credentials_needed": "None for YouTube Music links, Deezer or iTunes lookup. Amazon Web API needs Amazon approval; Odesli needs allowlisting.",
+ "songs_tested": 76,
+ "songs_matched": 53,
+ "wrong_match_risk": "Deezer/iTunes: low when limited to Deezer artist 307890001 and Apple artistId 1800973059 with exact normalized title. One UPC (199333023104) returned two Apple albums, 'Be Still (RMX20250501)' and 'Be Still', so the title must be checked after the UPC lookup too. Some matched release dates differ from the site date by about 7 weeks (Done, Eternal, Follow Me, Light); whether these are the same recordings was not checked. YouTube Music: same video id, so no wrong-song risk; the link opens the YouTube video, not the distributed audio release.",
+ "recommended_call": "1) youtube_music = https://music.youtube.com/watch?v=<id from youtube field>; optional check: GET it and require an og:title meta tag (HTTP status is 200 even for an invalid id). 2) GET https://api.deezer.com/artist/307890001/albums?limit=200; accept only one album whose title equals the song title after NFKC, lowercase, removal of a trailing ' - Single' and of non-alphanumerics; keep version text such as RMX or KO. 3) GET https://api.deezer.com/album/<id> for upc. 4) GET https://itunes.apple.com/lookup?upc=<upc>&country=US; accept only one result with artistId 1800973059 and the same normalized title; use its collectionViewUrl. 5) amazon_music: leave empty; keep links entered by hand.",
+ "evidence": "76 song files (77 _music/*.md less _template.md). Deezer: 76 singles by JNSKM, 53 songs matched by exact normalized title, 23 not matched, none with multiple matches. UPC to Apple: 5/5 returned the right title and artist; 3 of the 5 equal the Apple ids already stored on the site. YouTube Music: 19/19 sampled songs returned og:title with the song name; invalid-id control returned none. Amazon album pages return the same 200 shell for a nonexistent id. HyperFollow: persist and a-place-for-me 200 with the right title; artist root and /rest returned a 403 bot challenge, so requests stopped. Artist name JNSKM from 3 stored Apple and 2 stored Spotify albums. About 57 direct requests.",
+ "not_checked": [
+  "YouTube Music playback in a browser; only server HTML was read, for 19 of 75 songs with a youtube field (come-and-rest.md has none)",
+  "UPC to Apple for the other 48 Deezer matches",
+  "Why 23 songs have no Deezer match (including Rest and Joy)",
+  "Whether 'My Shepherd [RMX KO 20250414]' is released under another title",
+  "Audio identity of any match",
+  "Whether HyperFollow pages contain an Amazon link: no direct service URL matched in the two pages read, and they were not examined further",
+  "Whether an Amazon search link renders results in a browser; an artist-page id was not found",
+  "Odesli's own notice text: the Notion page did not render to the fetcher",
+  "Deezer and Apple terms of use for this purpose",
+  "Runs from a GitHub Actions address"
+ ]
+}

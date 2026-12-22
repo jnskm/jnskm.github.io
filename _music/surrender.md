@@ -3,6 +3,7 @@ title: "Surrender"
 date: 2025-03-20
 cover_image: "/assets/images/music/surrender.png"
 youtube: "https://youtu.be/AEvvQ5zFnLY"
+youtube_music: "https://music.youtube.com/watch?v=AEvvQ5zFnLY"
 ---
 ## Bible Verse
 Matthew 16:24-25 (ASV)

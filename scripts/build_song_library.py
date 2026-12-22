@@ -171,7 +171,7 @@ def parse_scripture_ref(raw: str) -> tuple[str, str | None, int | None, str | No
     # Normalize en-dash to hyphen
     raw = raw.replace("\u2013", "-").replace("\u2014", "-")
     # Strip any leading/trailing underscores
-    raw = raw.strip("_")
+    raw = raw.strip("_ ").replace(" ", "_")  # "Galatians 6_9-10" has a space
     tokens = raw.split("_")
 
     # Try to match the book name — can be one or two tokens
@@ -392,6 +392,7 @@ def main():
         candidates.setdefault(key, []).append((wav, flags, left))
 
     songs: list[Song] = []
+    used_pages: set[str] = set()
     for key, entries in sorted(candidates.items()):
         # Pick the latest by mtime (so _v2 wins over original automatically)
         entries.sort(key=lambda e: e[0].stat().st_mtime, reverse=True)
@@ -416,13 +417,19 @@ def main():
 
         # Match to _music/*.md (case-insensitive). A matching entry means
         # the song is publicly released on at least one platform.
-        md_candidate = music_md.get(full_slug.lower()) or music_md.get(base_slug.lower())
+        md_candidate = music_md.get(full_slug.lower())
         if md_candidate is None and flags["is_remix"]:
-            # Fallback: try a version-dated slug like "be-still-rmx20250501"
-            for cand_slug in music_md:
-                if cand_slug.startswith(base_slug.lower() + "-rmx"):
+            # A remix has its own page with a dated slug, like "be-still-rmx20250501"
+            # or "my-shepherd-rmx-ko-20250414". It never uses the original's page.
+            for cand_slug in sorted(music_md):
+                if (cand_slug.startswith(base_slug.lower() + "-rmx")
+                        and ("-ko" in cand_slug) == flags["is_korean"]):
                     md_candidate = music_md[cand_slug]
                     break
+        elif md_candidate is None:
+            md_candidate = music_md.get(base_slug.lower())
+        if md_candidate:
+            used_pages.add(md_candidate["slug"])
 
         streaming = md_candidate["streaming"] if md_candidate else {}
         is_released = md_candidate is not None
@@ -445,6 +452,25 @@ def main():
                 themes=existing_themes_by_slug.get(full_slug, []),
             )
         )
+
+    # A song page without a local .wav file is still a released song. Take its
+    # reference from the first line of the page's Bible Verse section.
+    for page in sorted(music_md.values(), key=lambda p: p["slug"]):
+        if page["slug"] in used_pages:
+            continue
+        slug = page["slug"].lower()
+        text = (MUSIC_DIR / f"{page['slug']}.md").read_text()
+        m = re.search(r"^## Bible Verse\s*\n+(.+?)\s*(?:\([A-Z]+\))?\s*$", text, re.M)
+        ref = "" if not m or m.group(1).startswith("(") else m.group(1)
+        display, book, chapter, verses = parse_scripture_ref(ref.replace(":", "_"))
+        songs.append(Song(
+            slug=slug, title=page["frontmatter"].get("title", page["slug"]),
+            scripture_ref=display, scripture_book=book, scripture_chapter=chapter,
+            scripture_verses=verses, source_wav="", is_released=True,
+            streaming=page["streaming"], collaboration=None,
+            is_remix="-rmx" in slug, is_korean="-ko" in slug, variant_files=[],
+            themes=existing_themes_by_slug.get(slug, []),
+        ))
 
     # Sort songs by title (case-insensitive)
     songs.sort(key=lambda s: s.title.lower())

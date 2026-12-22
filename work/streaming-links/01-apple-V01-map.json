@@ -1,0 +1,1318 @@
+{
+ "meta": {
+  "task": "streaming-links",
+  "chunk": "01 apple map",
+  "version": "V01",
+  "description": "Proposed Apple Music link for each song file",
+  "status": "done",
+  "created": "2026-12-22 11:42:13 PST",
+  "produced_by": "workflow subagent, claude-opus-5-6; details in 01-apple-V01.md",
+  "inputs": [
+   {
+    "file": "_music/99-and-one.md",
+    "sha256": "73a8c608f7ab2242b1388470abd389f71d17437e59075f9e90de6d3c716c0174"
+   },
+   {
+    "file": "_music/a-place-for-me.md",
+    "sha256": "e9742167743fa36b450a2fb0d1da491269e0c33ecfc1cefaf1c82f87759de51c"
+   },
+   {
+    "file": "_music/be-still-rmx20250501.md",
+    "sha256": "304272b4babb66c6956c7c99a07e0a9a30ab342f60424c59f1fa498eacbf9898"
+   },
+   {
+    "file": "_music/be-still.md",
+    "sha256": "7928d7ff8137eeda44b378aec3443ed9c99eeb503bf7bcd35dd5c362cca8fa97"
+   },
+   {
+    "file": "_music/beauty-greater.md",
+    "sha256": "edb21cc541e0b6748d0d9eef93ef5b966fb15ff0c4b20d73dcb3ff35529265da"
+   },
+   {
+    "file": "_music/beloved.md",
+    "sha256": "f895c03dc4ec87e4f662c1e4ac3f7c85f79cf4ef6b30bbe69877a2c4381f1eb5"
+   },
+   {
+    "file": "_music/beyond.md",
+    "sha256": "2797cfa20b64d0ac3662c5474486d471da62dd47f93f2c00526e93db7dd84bf0"
+   },
+   {
+    "file": "_music/blessed.md",
+    "sha256": "0da7ddec5462161d2db4530590beab19ef19d6a93180dc7c20d7ba8e755c5fb3"
+   },
+   {
+    "file": "_music/breathe-my-soul.md",
+    "sha256": "15371b6a61baea6527a9eb637b40d9613aa912af1224edff025e6a22dddb3ddc"
+   },
+   {
+    "file": "_music/cant-feel.md",
+    "sha256": "a5819ea9a6772f0ff74467d5af52d3f076882ae4cdb43c81e2c8ca86ae72f2dd"
+   },
+   {
+    "file": "_music/center.md",
+    "sha256": "d1d3f5b75e167a0b141f93e84d4b0d1e689ef39d65d5a0e783004c1d301d2bba"
+   },
+   {
+    "file": "_music/choice.md",
+    "sha256": "9b26865f7db856a847beba5869d44f779624cace8fb6b6b9922d3d2a3701e533"
+   },
+   {
+    "file": "_music/christ-in-me.md",
+    "sha256": "3bfe3162bbe82d641bb6a71dc0eede83e29778b1b7017ca4f21fe5629b858574"
+   },
+   {
+    "file": "_music/closer.md",
+    "sha256": "97771a61a1b3b45ed48de18d2c8c5c091e22a9e4ad9e027819fe6089c233878d"
+   },
+   {
+    "file": "_music/come-and-rest.md",
+    "sha256": "6141e0e07f476389ef989a877338e8aeed4bf261c7ac79ddd889adff4b70335a"
+   },
+   {
+    "file": "_music/dance-sing-celebrate.md",
+    "sha256": "ace6c8e5a14f43c0ec42562c62e3aee959de2c9c7778d7e0fe69494df10301f8"
+   },
+   {
+    "file": "_music/dance.md",
+    "sha256": "c78bcaa8e259b37e3c1185d1869cb1430a55a50193609df9b1d6efbada3b259e"
+   },
+   {
+    "file": "_music/done.md",
+    "sha256": "ea71ba790a9856183a7801fde38e343d82fe1d5db04a7e5ff613e81b7ce2ca5e"
+   },
+   {
+    "file": "_music/eternal.md",
+    "sha256": "7ef897a95bfb1140bb791b656e0bdf73429d6368b5d50452f3c0a4f696f41c66"
+   },
+   {
+    "file": "_music/every-moment.md",
+    "sha256": "8a32ae3c6d0486b93c32ac9b08c9293b593b270f0e401196874adce6aafb0832"
+   },
+   {
+    "file": "_music/faithful-and-true.md",
+    "sha256": "2284bb1b61e0eea836b01075739a62666c45d6362803101a8635ad9bf1e9e56f"
+   },
+   {
+    "file": "_music/fear-not.md",
+    "sha256": "bf20bfb5b9c7f6e6fcdfdf28abdd12e0465ce1bc4bb216f3b1f34ef2c24eb795"
+   },
+   {
+    "file": "_music/first-love.md",
+    "sha256": "889941058b5cbc3bc46d54b917cab10d5274967c5c2a17fa77643735d8b7faf4"
+   },
+   {
+    "file": "_music/first-of-all.md",
+    "sha256": "c0d9fe6c8572828d02674edab5e1e632f74d965669bbb14a75d06537019a7c9b"
+   },
+   {
+    "file": "_music/follow-me.md",
+    "sha256": "304085e5e2aa12e3b608217a6b0919a55eaab1019fd021baa1f43ab219bdd0c9"
+   },
+   {
+    "file": "_music/forever.md",
+    "sha256": "921aeb02a41f96404da0283265d7477c9091cb00fe746818b34c6f2c9d634454"
+   },
+   {
+    "file": "_music/forgiven.md",
+    "sha256": "9c0576fdd6635b44a25eea2bdf582d0b60090106c11dd2650063d53753904899"
+   },
+   {
+    "file": "_music/full-of-mercy.md",
+    "sha256": "5f86512ebf3dd1adb8b88646d7a18c67d6985fa4a856d4e9d42c810511f48f2a"
+   },
+   {
+    "file": "_music/go-to-him.md",
+    "sha256": "8dc927e818c5e4488650c34f55fe6f3ae5c878723724efcb20a3f1e01be27539"
+   },
+   {
+    "file": "_music/gold-in-the-fire.md",
+    "sha256": "10055a822efc79c9cc3d6e9e4ddd82726ad62464c6bf20ac4862cea27d437112"
+   },
+   {
+    "file": "_music/golden.md",
+    "sha256": "8da94efc846cc7d970580edad23d335cae4a527820802d64f7def42cbff58ae2"
+   },
+   {
+    "file": "_music/guide-me.md",
+    "sha256": "8d2c67450d926454cc17728f0b4d97e4b4375acc56a95828020c64cf8ebc4265"
+   },
+   {
+    "file": "_music/he-knows-your-name.md",
+    "sha256": "8dfd7831f33813e028d0f910570d288e966554e8358da9790a1936ba64a5fc0d"
+   },
+   {
+    "file": "_music/he-will-provide.md",
+    "sha256": "0b9171e8e80e7f860c9b88b4daa0085bccf6c8613a4a0aa2159d5a5e5b9aa434"
+   },
+   {
+    "file": "_music/hidden.md",
+    "sha256": "803db2a976cd1e36832735be5c559549689e639252183b26a3ef1d2b671a132d"
+   },
+   {
+    "file": "_music/home.md",
+    "sha256": "caa2fbef9aa7dbb000a3ca3de6f5cbbc225b874f63fe4a78ad3e4cbb65acf5fb"
+   },
+   {
+    "file": "_music/joy.md",
+    "sha256": "37b9a9309ee55498f8e458d2040f18e8ce82c0dc18e152cb1f5f61e39646cd44"
+   },
+   {
+    "file": "_music/king-of-kings.md",
+    "sha256": "dcb1b1b3d84da4054b6c9a032d56d73c71a4b4432ceacdafd48bb73db93be18d"
+   },
+   {
+    "file": "_music/light.md",
+    "sha256": "e9fe36fd42ec9c7b061864974783321d89a7000f0700e65a95cfcee2f480854e"
+   },
+   {
+    "file": "_music/more-of-you.md",
+    "sha256": "648e3177a33e5cc5ce401edd1e1c5b21753de3173e8756ae1a9e2ac70e4e1d6d"
+   },
+   {
+    "file": "_music/more-than-sparrows.md",
+    "sha256": "bdbaa4a1bf652af2a1dbaeb1ad89c80d778da7a377eb0ecded02423120cefcdf"
+   },
+   {
+    "file": "_music/my-shepherd-rmx-ko-20250414.md",
+    "sha256": "06671963147a235ff97569c20d5fe5260d0b70ecf947c6b1ad87381874713aca"
+   },
+   {
+    "file": "_music/my-shepherd.md",
+    "sha256": "ebd634fcbabffce2b8ecad64e3d7ad74355f49a84fbb45eec43f2ba7c99577a2"
+   },
+   {
+    "file": "_music/never-alone.md",
+    "sha256": "84ed6e33b4eab6e44db56f61be40e5a252b74ed7f2abdaca4bdd0460db70cc79"
+   },
+   {
+    "file": "_music/never-changes.md",
+    "sha256": "b0a9d713d589da47acd5b211379608a8ef4930454519222866a34a5de49e3d60"
+   },
+   {
+    "file": "_music/never-let-go.md",
+    "sha256": "92f91c13c07cd09dca1f33766a8a807c2c14958fb8f6897459b9aee29250c5b3"
+   },
+   {
+    "file": "_music/no-limit-no-end.md",
+    "sha256": "1e95327691a74516c5121f7ee5460d8d92ab6f5bd61f1f06017bcc902f5285e0"
+   },
+   {
+    "file": "_music/one-more-step.md",
+    "sha256": "2ffa4295d925c33f6d43076a5d36644354973133a8698acd5f350a8dc3e5f5f2"
+   },
+   {
+    "file": "_music/only-jesus.md",
+    "sha256": "15a75dbac042e40c55d68b1d6690ec25d158c7eb823c38b4132c040e55e42bad"
+   },
+   {
+    "file": "_music/peace.md",
+    "sha256": "a3789c893d9a8def23037db92d011ad39bb0330b446a92311b072690f65e9e0c"
+   },
+   {
+    "file": "_music/perfect-peace.md",
+    "sha256": "17600f0db47b5b3b038fd8446c0cb91229a7cd73c544c5175a287b77cdf364f5"
+   },
+   {
+    "file": "_music/persist.md",
+    "sha256": "2b9013e46d5d38f530a64dc97989ea4810016f8dbfc902fcff1a8dc8b838bc82"
+   },
+   {
+    "file": "_music/rest-in-me.md",
+    "sha256": "11028a4786dbccca90fe92edecb5e096293060218a3857023661633498f64b98"
+   },
+   {
+    "file": "_music/rest-in-the-lord.md",
+    "sha256": "82ff187fbca6a21ba4f88df9a7436fd753bc3deef56cfc76ad0760b5c81f7e57"
+   },
+   {
+    "file": "_music/rest.md",
+    "sha256": "f1133cbe9302fd3aa1ef8a604b9c4bc89fabfd337608d4bf400f04895ecead85"
+   },
+   {
+    "file": "_music/right-now.md",
+    "sha256": "4150e80a1c25b3c07813dbf2d18b6ae89ac3e48b047d9cecdf7140203e140de6"
+   },
+   {
+    "file": "_music/rise.md",
+    "sha256": "42147c6ead55aaae6c6ca53de24203cbc172ef0dc7cebd87bb3f38abdb5ed37c"
+   },
+   {
+    "file": "_music/shine.md",
+    "sha256": "9d6eb1dc078e9e1cbce7151769e779896d0bf0b852c6225904c77e6b30bf57bd"
+   },
+   {
+    "file": "_music/stars.md",
+    "sha256": "7c30d482ff9d87ca88a07559c5976b61f37bceaf9e2467e61b7e464353e87d2e"
+   },
+   {
+    "file": "_music/steadiness.md",
+    "sha256": "19eda9caec0db75cdf2f471f911701e588e04076754d11b131283885857b9354"
+   },
+   {
+    "file": "_music/step-by-step.md",
+    "sha256": "8697f16d7970875a62ec0b0282bfe40dee0c4f429ab03311dd36b82870fc10a9"
+   },
+   {
+    "file": "_music/still-you-see-me.md",
+    "sha256": "c126f13abf386d6e991699cb562598b7814963974953f74776a24ac61974c174"
+   },
+   {
+    "file": "_music/strength-in-weakness.md",
+    "sha256": "8e453a9b52852d9245579249d45e1d3771090f7073f24e150cc6747151e76ba7"
+   },
+   {
+    "file": "_music/surrender.md",
+    "sha256": "9c5cb5dcd7f37deca80046235cfab74e423f330416f0f1a984a83fc56a0fe87c"
+   },
+   {
+    "file": "_music/take-me.md",
+    "sha256": "6da458669801f386e8ebe295b83c6dc4d75b47ab4af1e7e05dd5f2439075ead6"
+   },
+   {
+    "file": "_music/thank-you-Jesus.md",
+    "sha256": "68d581a9f1334438e2acea74ccd60ca0ca3ba7600c2b8499089a3b1799e61862"
+   },
+   {
+    "file": "_music/the-little-things.md",
+    "sha256": "53b9d6e6f60b365be3f666342eb02e79e4e4d4691be4847ffc54146c35a83f80"
+   },
+   {
+    "file": "_music/the-new-has-come.md",
+    "sha256": "e2cfc0289645cb016acffe88bbe45d28cab401cb7c747f361a4d18cd351f7d24"
+   },
+   {
+    "file": "_music/the-word-made-flesh.md",
+    "sha256": "8a81b4d10b2b7b02e0c08035716894bedce879097d1e545abe69172442b21b61"
+   },
+   {
+    "file": "_music/three-days.md",
+    "sha256": "f318944a1842f1474d0c7240b9bdac9abe806cb715fd0cbc29532c22f3cc1ff5"
+   },
+   {
+    "file": "_music/trust-first.md",
+    "sha256": "f24d3661a69948685c654b32d78cc98ba59852bb02871a0162bfc5aa4cb2336f"
+   },
+   {
+    "file": "_music/two-fish.md",
+    "sha256": "9990d48f3b79879304b018f5d965c46ac6f97e0299b53e94cd0df23db8a88e4a"
+   },
+   {
+    "file": "_music/you-know-me.md",
+    "sha256": "70ff934c981b2d5be3ff11bf344cbbfdb64499b6c4b468777645a03b8ae322df"
+   },
+   {
+    "file": "_music/you-stayed.md",
+    "sha256": "86e2b7fd0c7fcb0aa46cb16a52ba2958ab35ff607f7d4591e076b125474f8ea9"
+   },
+   {
+    "file": "_music/your-peace.md",
+    "sha256": "8566611e166ba0ad489c69d26b4fbed52bc27444ed5c77e99b186086383dbca4"
+   },
+   {
+    "file": "_music/yours.md",
+    "sha256": "9afd4af4b08010c8d4a3f69c9d1a60ee8791f30b14032a0db8795a166fd0e821"
+   }
+  ],
+  "inputs_commit": "b6773219686bc6f42ee59dd6339319253771f753",
+  "method": "see 01-apple-V01.md",
+  "verification": "see 01-apple-V01.md",
+  "limits": "proposal only; nothing written to _music",
+  "supersedes": "none",
+  "source_response": {
+   "url": "https://itunes.apple.com/lookup?id=1800973059&entity=song&limit=200&country=us",
+   "sha256": "67b2c4185d6aef4735f69f0aca78985f72a97c0cb781c9c594ce1e0598a0c9fb"
+  },
+  "album_response": {
+   "url": "https://itunes.apple.com/lookup?id=1800973059&entity=album&limit=200&country=us",
+   "sha256": "9050ef72826448aad122455d96e30cdce6f73e864d4a1fac6801d8cbcb4719d8"
+  }
+ },
+ "matched": [
+  {
+   "slug": "99-and-one",
+   "title": "99 and One",
+   "url": "https://music.apple.com/us/album/99-and-one-single/6823836133",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "99 and One",
+   "track_id": 6823836134,
+   "collection_id": 6823836133,
+   "track_url": "https://music.apple.com/us/album/99-and-one/6823836133?i=6823836134",
+   "site_date": "2026-10-23",
+   "apple_release_date": "2026-10-17",
+   "apple_seconds": 192,
+   "date_gap_days": -6,
+   "youtube_seconds": 193
+  },
+  {
+   "slug": "a-place-for-me",
+   "title": "A Place For Me",
+   "url": "https://music.apple.com/us/album/a-place-for-me-single/1821578312",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "A Place For Me",
+   "track_id": 1821578313,
+   "collection_id": 1821578312,
+   "track_url": "https://music.apple.com/us/album/a-place-for-me/1821578312?i=1821578313",
+   "site_date": "2025-06-19",
+   "apple_release_date": "2025-06-19",
+   "apple_seconds": 210,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "be-still-rmx20250501",
+   "title": "Be Still - RMX20250501",
+   "url": "https://music.apple.com/us/album/be-still-rmx20250501-single/1812112936",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Be Still (RMX20250501)",
+   "track_id": 1812112937,
+   "collection_id": 1812112936,
+   "track_url": "https://music.apple.com/us/album/be-still-rmx20250501/1812112936?i=1812112937",
+   "site_date": "2025-05-08",
+   "apple_release_date": "2025-05-01",
+   "apple_seconds": 238,
+   "date_gap_days": -7,
+   "youtube_seconds": 241
+  },
+  {
+   "slug": "be-still",
+   "title": "Be Still",
+   "url": "https://music.apple.com/us/album/be-still-single/1801049114",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Be Still",
+   "track_id": 1801049115,
+   "collection_id": 1801049114,
+   "track_url": "https://music.apple.com/us/album/be-still/1801049114?i=1801049115",
+   "site_date": "2025-02-27",
+   "apple_release_date": "2025-03-15",
+   "apple_seconds": 239,
+   "date_gap_days": 16,
+   "youtube_seconds": 240
+  },
+  {
+   "slug": "beauty-greater",
+   "title": "Beauty Greater",
+   "url": "https://music.apple.com/us/album/beauty-greater-single/1869285537",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Beauty Greater",
+   "track_id": 1869285538,
+   "collection_id": 1869285537,
+   "track_url": "https://music.apple.com/us/album/beauty-greater/1869285537?i=1869285538",
+   "site_date": "2026-01-14",
+   "apple_release_date": "2026-01-14",
+   "apple_seconds": 228,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "beloved",
+   "title": "Beloved",
+   "url": "https://music.apple.com/us/album/beloved-single/1826555008",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Beloved",
+   "track_id": 1826555009,
+   "collection_id": 1826555008,
+   "track_url": "https://music.apple.com/us/album/beloved/1826555008?i=1826555009",
+   "site_date": "2025-07-13",
+   "apple_release_date": "2025-07-13",
+   "apple_seconds": 203,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "breathe-my-soul",
+   "title": "Breathe My Soul",
+   "url": "https://music.apple.com/us/album/breathe-my-soul-single/1817795145",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Breathe My Soul",
+   "track_id": 1817795566,
+   "collection_id": 1817795145,
+   "track_url": "https://music.apple.com/us/album/breathe-my-soul/1817795145?i=1817795566",
+   "site_date": "2025-05-30",
+   "apple_release_date": "2025-05-30",
+   "apple_seconds": 228,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "christ-in-me",
+   "title": "Christ In Me",
+   "url": "https://music.apple.com/us/album/christ-in-me-single/1842192115",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Christ in Me",
+   "track_id": 1842192116,
+   "collection_id": 1842192115,
+   "track_url": "https://music.apple.com/us/album/christ-in-me/1842192115?i=1842192116",
+   "site_date": "2025-09-24",
+   "apple_release_date": "2025-09-23",
+   "apple_seconds": 151,
+   "date_gap_days": -1
+  },
+  {
+   "slug": "closer",
+   "title": "Closer",
+   "url": "https://music.apple.com/us/album/closer-single/1805991019",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Closer",
+   "track_id": 1805991110,
+   "collection_id": 1805991019,
+   "track_url": "https://music.apple.com/us/album/closer/1805991019?i=1805991110",
+   "site_date": "2025-03-19",
+   "apple_release_date": "2025-04-01",
+   "apple_seconds": 209,
+   "date_gap_days": 13
+  },
+  {
+   "slug": "come-and-rest",
+   "title": "Come And Rest",
+   "url": "https://music.apple.com/us/album/come-and-rest-single/1829982572",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Come And Rest",
+   "track_id": 1829982573,
+   "collection_id": 1829982572,
+   "track_url": "https://music.apple.com/us/album/come-and-rest/1829982572?i=1829982573",
+   "site_date": "2025-07-27",
+   "apple_release_date": "2025-07-29",
+   "apple_seconds": 274,
+   "date_gap_days": 2
+  },
+  {
+   "slug": "dance-sing-celebrate",
+   "title": "Dance, Sing, Celebrate",
+   "url": "https://music.apple.com/us/album/dance-sing-celebrate-single/1824100125",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Dance, Sing, Celebrate",
+   "track_id": 1824100126,
+   "collection_id": 1824100125,
+   "track_url": "https://music.apple.com/us/album/dance-sing-celebrate/1824100125?i=1824100126",
+   "site_date": "2025-06-30",
+   "apple_release_date": "2025-06-30",
+   "apple_seconds": 164,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "done",
+   "title": "Done",
+   "url": "https://music.apple.com/us/album/done-single/1811311798",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Done",
+   "track_id": 1811311799,
+   "collection_id": 1811311798,
+   "track_url": "https://music.apple.com/us/album/done/1811311798?i=1811311799",
+   "site_date": "2025-03-11",
+   "apple_release_date": "2025-05-02",
+   "apple_seconds": 174,
+   "date_gap_days": 52,
+   "youtube_seconds": 177
+  },
+  {
+   "slug": "eternal",
+   "title": "Eternal",
+   "url": "https://music.apple.com/us/album/eternal-single/1811310183",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Eternal",
+   "track_id": 1811310184,
+   "collection_id": 1811310183,
+   "track_url": "https://music.apple.com/us/album/eternal/1811310183?i=1811310184",
+   "site_date": "2025-03-01",
+   "apple_release_date": "2025-05-02",
+   "apple_seconds": 203,
+   "date_gap_days": 62,
+   "youtube_seconds": 201
+  },
+  {
+   "slug": "every-moment",
+   "title": "Every Moment",
+   "url": "https://music.apple.com/us/album/every-moment-single/1805978319",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Every Moment",
+   "track_id": 1805978320,
+   "collection_id": 1805978319,
+   "track_url": "https://music.apple.com/us/album/every-moment/1805978319?i=1805978320",
+   "site_date": "2025-04-01",
+   "apple_release_date": "2025-04-01",
+   "apple_seconds": 217,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "faithful-and-true",
+   "title": "Faithful And True",
+   "url": "https://music.apple.com/us/album/faithful-and-true-single/1844116340",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Faithful and True",
+   "track_id": 1844116341,
+   "collection_id": 1844116340,
+   "track_url": "https://music.apple.com/us/album/faithful-and-true/1844116340?i=1844116341",
+   "site_date": "2025-09-30",
+   "apple_release_date": "2025-09-30",
+   "apple_seconds": 201,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "fear-not",
+   "title": "Fear Not",
+   "url": "https://music.apple.com/us/album/fear-not-single/1802770921",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Fear Not",
+   "track_id": 1802770923,
+   "collection_id": 1802770921,
+   "track_url": "https://music.apple.com/us/album/fear-not/1802770921?i=1802770923",
+   "site_date": "2025-02-25",
+   "apple_release_date": "2025-03-29",
+   "apple_seconds": 198,
+   "date_gap_days": 32,
+   "youtube_seconds": 198
+  },
+  {
+   "slug": "first-of-all",
+   "title": "First Of All",
+   "url": "https://music.apple.com/us/album/first-of-all-single/1859465080",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "First of All",
+   "track_id": 1859465081,
+   "collection_id": 1859465080,
+   "track_url": "https://music.apple.com/us/album/first-of-all/1859465080?i=1859465081",
+   "site_date": "2025-12-07",
+   "apple_release_date": "2025-12-07",
+   "apple_seconds": 284,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "follow-me",
+   "title": "Follow Me",
+   "url": "https://music.apple.com/us/album/follow-me-single/1811310101",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Follow Me",
+   "track_id": 1811310102,
+   "collection_id": 1811310101,
+   "track_url": "https://music.apple.com/us/album/follow-me/1811310101?i=1811310102",
+   "site_date": "2025-03-07",
+   "apple_release_date": "2025-05-03",
+   "apple_seconds": 163,
+   "date_gap_days": 57,
+   "youtube_seconds": 165
+  },
+  {
+   "slug": "forever",
+   "title": "Forever",
+   "url": "https://music.apple.com/us/album/forever-single/1841221338",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Forever",
+   "track_id": 1841221339,
+   "collection_id": 1841221338,
+   "track_url": "https://music.apple.com/us/album/forever/1841221338?i=1841221339",
+   "site_date": "2025-09-20",
+   "apple_release_date": "2025-09-19",
+   "apple_seconds": 255,
+   "date_gap_days": -1
+  },
+  {
+   "slug": "forgiven",
+   "title": "Forgiven",
+   "url": "https://music.apple.com/us/album/forgiven-single/1890871026",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Forgiven",
+   "track_id": 1890871027,
+   "collection_id": 1890871026,
+   "track_url": "https://music.apple.com/us/album/forgiven/1890871026?i=1890871027",
+   "site_date": "2026-04-03",
+   "apple_release_date": "2026-04-03",
+   "apple_seconds": 259,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "full-of-mercy",
+   "title": "Full Of Mercy",
+   "url": "https://music.apple.com/us/album/full-of-mercy-single/1820816103",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Full Of Mercy",
+   "track_id": 1820816104,
+   "collection_id": 1820816103,
+   "track_url": "https://music.apple.com/us/album/full-of-mercy/1820816103?i=1820816104",
+   "site_date": "2025-06-17",
+   "apple_release_date": "2025-06-17",
+   "apple_seconds": 215,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "go-to-him",
+   "title": "Go To Him",
+   "url": "https://music.apple.com/us/album/go-to-him-single/1819503557",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Go To Him",
+   "track_id": 1819503558,
+   "collection_id": 1819503557,
+   "track_url": "https://music.apple.com/us/album/go-to-him/1819503557?i=1819503558",
+   "site_date": "2025-06-10",
+   "apple_release_date": "2025-06-10",
+   "apple_seconds": 168,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "gold-in-the-fire",
+   "title": "Gold In The Fire",
+   "url": "https://music.apple.com/us/album/gold-in-the-fire-single/1837771207",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Gold in the Fire",
+   "track_id": 1837771208,
+   "collection_id": 1837771207,
+   "track_url": "https://music.apple.com/us/album/gold-in-the-fire/1837771207?i=1837771208",
+   "site_date": "2025-09-02",
+   "apple_release_date": "2025-09-02",
+   "apple_seconds": 193,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "he-knows-your-name",
+   "title": "He Knows Your Name",
+   "url": "https://music.apple.com/us/album/he-knows-your-name-single/6814470364",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "He Knows Your Name",
+   "track_id": 6814470365,
+   "collection_id": 6814470364,
+   "track_url": "https://music.apple.com/us/album/he-knows-your-name/6814470364?i=6814470365",
+   "site_date": "2026-09-21",
+   "apple_release_date": "2026-09-20",
+   "apple_seconds": 183,
+   "date_gap_days": -1
+  },
+  {
+   "slug": "hidden",
+   "title": "Hidden",
+   "url": "https://music.apple.com/us/album/hidden-single/1847222656",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Hidden",
+   "track_id": 1847222657,
+   "collection_id": 1847222656,
+   "track_url": "https://music.apple.com/us/album/hidden/1847222656?i=1847222657",
+   "site_date": "2025-10-16",
+   "apple_release_date": "2025-10-16",
+   "apple_seconds": 185,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "home",
+   "title": "Home",
+   "url": "https://music.apple.com/us/album/home-single/1832698602",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Home",
+   "track_id": 1832698603,
+   "collection_id": 1832698602,
+   "track_url": "https://music.apple.com/us/album/home/1832698602?i=1832698603",
+   "site_date": "2025-08-24",
+   "apple_release_date": "2025-08-10",
+   "apple_seconds": 304,
+   "date_gap_days": -14,
+   "youtube_seconds": 305
+  },
+  {
+   "slug": "king-of-kings",
+   "title": "King of Kings",
+   "url": "https://music.apple.com/us/album/king-of-kings-single/1889149941",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "King of Kings",
+   "track_id": 1889149942,
+   "collection_id": 1889149941,
+   "track_url": "https://music.apple.com/us/album/king-of-kings/1889149941?i=1889149942",
+   "site_date": "2026-03-29",
+   "apple_release_date": "2026-03-29",
+   "apple_seconds": 234,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "light",
+   "title": "Light",
+   "url": "https://music.apple.com/us/album/light-single/1811307044",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Light",
+   "track_id": 1811307045,
+   "collection_id": 1811307044,
+   "track_url": "https://music.apple.com/us/album/light/1811307044?i=1811307045",
+   "site_date": "2025-03-12",
+   "apple_release_date": "2025-04-30",
+   "apple_seconds": 197,
+   "date_gap_days": 49,
+   "youtube_seconds": 198
+  },
+  {
+   "slug": "more-of-you",
+   "title": "More Of You",
+   "url": "https://music.apple.com/us/album/more-of-you-single/1839642902",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "More of You",
+   "track_id": 1839642903,
+   "collection_id": 1839642902,
+   "track_url": "https://music.apple.com/us/album/more-of-you/1839642902?i=1839642903",
+   "site_date": "2025-09-11",
+   "apple_release_date": "2025-09-11",
+   "apple_seconds": 186,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "more-than-sparrows",
+   "title": "More Than Sparrows",
+   "url": "https://music.apple.com/us/album/more-than-sparrows-single/1848231775",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "More Than Sparrows",
+   "track_id": 1848231776,
+   "collection_id": 1848231775,
+   "track_url": "https://music.apple.com/us/album/more-than-sparrows/1848231775?i=1848231776",
+   "site_date": "2025-10-20",
+   "apple_release_date": "2025-10-20",
+   "apple_seconds": 190,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "my-shepherd",
+   "title": "My Shepherd",
+   "url": "https://music.apple.com/us/album/my-shepherd-single/1893022958",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "My Shepherd",
+   "track_id": 1893022959,
+   "collection_id": 1893022958,
+   "track_url": "https://music.apple.com/us/album/my-shepherd/1893022958?i=1893022959",
+   "site_date": "2026-04-12",
+   "apple_release_date": "2026-04-12",
+   "apple_seconds": 177,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "never-changes",
+   "title": "Never Changes",
+   "url": "https://music.apple.com/us/album/never-changes-single/1865262545",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Never Changes",
+   "track_id": 1865262546,
+   "collection_id": 1865262545,
+   "track_url": "https://music.apple.com/us/album/never-changes/1865262545?i=1865262546",
+   "site_date": "2025-12-30",
+   "apple_release_date": "2025-12-29",
+   "apple_seconds": 299,
+   "date_gap_days": -1
+  },
+  {
+   "slug": "no-limit-no-end",
+   "title": "No Limit No End",
+   "url": "https://music.apple.com/us/album/no-limit-no-end-single/1871914144",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "No Limit No End",
+   "track_id": 1871914145,
+   "collection_id": 1871914144,
+   "track_url": "https://music.apple.com/us/album/no-limit-no-end/1871914144?i=1871914145",
+   "site_date": "2026-01-25",
+   "apple_release_date": "2026-01-24",
+   "apple_seconds": 275,
+   "date_gap_days": -1
+  },
+  {
+   "slug": "one-more-step",
+   "title": "One More Step",
+   "url": "https://music.apple.com/us/album/one-more-step-single/1827362314",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "One More Step",
+   "track_id": 1827362315,
+   "collection_id": 1827362314,
+   "track_url": "https://music.apple.com/us/album/one-more-step/1827362314?i=1827362315",
+   "site_date": "2025-07-16",
+   "apple_release_date": "2025-07-16",
+   "apple_seconds": 227,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "only-jesus",
+   "title": "Only Jesus",
+   "url": "https://music.apple.com/us/album/only-jesus-single/1819490344",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Only Jesus",
+   "track_id": 1819490346,
+   "collection_id": 1819490344,
+   "track_url": "https://music.apple.com/us/album/only-jesus/1819490344?i=1819490346",
+   "site_date": "2025-06-08",
+   "apple_release_date": "2025-06-08",
+   "apple_seconds": 205,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "perfect-peace",
+   "title": "Perfect Peace",
+   "url": "https://music.apple.com/us/album/perfect-peace-single/1820615505",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Perfect Peace",
+   "track_id": 1820615506,
+   "collection_id": 1820615505,
+   "track_url": "https://music.apple.com/us/album/perfect-peace/1820615505?i=1820615506",
+   "site_date": "2025-06-13",
+   "apple_release_date": "2025-06-13",
+   "apple_seconds": 164,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "persist",
+   "title": "Persist",
+   "url": "https://music.apple.com/us/album/persist-single/1802387783",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Persist",
+   "track_id": 1802387784,
+   "collection_id": 1802387783,
+   "track_url": "https://music.apple.com/us/album/persist/1802387783?i=1802387784",
+   "site_date": "2025-02-24",
+   "apple_release_date": "2025-03-22",
+   "apple_seconds": 247,
+   "date_gap_days": 26
+  },
+  {
+   "slug": "rest-in-me",
+   "title": "Rest In Me",
+   "url": "https://music.apple.com/us/album/rest-in-me-single/1844335308",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Rest in Me",
+   "track_id": 1844335789,
+   "collection_id": 1844335308,
+   "track_url": "https://music.apple.com/us/album/rest-in-me/1844335308?i=1844335789",
+   "site_date": "2025-10-03",
+   "apple_release_date": "2025-10-03",
+   "apple_seconds": 205,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "rest-in-the-lord",
+   "title": "Rest In The Lord",
+   "url": "https://music.apple.com/us/album/rest-in-the-lord-single/1820741876",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Rest In The Lord",
+   "track_id": 1820741877,
+   "collection_id": 1820741876,
+   "track_url": "https://music.apple.com/us/album/rest-in-the-lord/1820741876?i=1820741877",
+   "site_date": "2025-06-15",
+   "apple_release_date": "2025-06-15",
+   "apple_seconds": 162,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "right-now",
+   "title": "Right Now",
+   "url": "https://music.apple.com/us/album/right-now-single/1808224026",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Right Now",
+   "track_id": 1808224027,
+   "collection_id": 1808224026,
+   "track_url": "https://music.apple.com/us/album/right-now/1808224026?i=1808224027",
+   "site_date": "2025-04-14",
+   "apple_release_date": "2025-04-12",
+   "apple_seconds": 209,
+   "date_gap_days": -2
+  },
+  {
+   "slug": "shine",
+   "title": "Shine",
+   "url": "https://music.apple.com/us/album/shine-single/1844466205",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Shine",
+   "track_id": 1844466206,
+   "collection_id": 1844466205,
+   "track_url": "https://music.apple.com/us/album/shine/1844466205?i=1844466206",
+   "site_date": "2025-10-04",
+   "apple_release_date": "2025-10-04",
+   "apple_seconds": 177,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "stars",
+   "title": "Stars",
+   "url": "https://music.apple.com/us/album/stars-single/1806865231",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Stars",
+   "track_id": 1806865232,
+   "collection_id": 1806865231,
+   "track_url": "https://music.apple.com/us/album/stars/1806865231?i=1806865232",
+   "site_date": "2025-04-05",
+   "apple_release_date": "2025-04-05",
+   "apple_seconds": 213,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "steadiness",
+   "title": "Steadiness",
+   "url": "https://music.apple.com/us/album/steadiness-single/1809297870",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Steadiness",
+   "track_id": 1809297871,
+   "collection_id": 1809297870,
+   "track_url": "https://music.apple.com/us/album/steadiness/1809297870?i=1809297871",
+   "site_date": "2025-04-17",
+   "apple_release_date": "2025-04-19",
+   "apple_seconds": 219,
+   "date_gap_days": 2
+  },
+  {
+   "slug": "step-by-step",
+   "title": "Step By Step",
+   "url": "https://music.apple.com/us/album/step-by-step-single/1811524691",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Step By Step",
+   "track_id": 1811524692,
+   "collection_id": 1811524691,
+   "track_url": "https://music.apple.com/us/album/step-by-step/1811524691?i=1811524692",
+   "site_date": "2025-04-29",
+   "apple_release_date": "2025-04-30",
+   "apple_seconds": 178,
+   "date_gap_days": 1
+  },
+  {
+   "slug": "still-you-see-me",
+   "title": "Still You See Me",
+   "url": "https://music.apple.com/us/album/still-you-see-me-single/1851692145",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Still You See Me",
+   "track_id": 1851692146,
+   "collection_id": 1851692145,
+   "track_url": "https://music.apple.com/us/album/still-you-see-me/1851692145?i=1851692146",
+   "site_date": "2025-11-13",
+   "apple_release_date": "2025-11-03",
+   "apple_seconds": 224,
+   "date_gap_days": -10,
+   "youtube_seconds": 225
+  },
+  {
+   "slug": "strength-in-weakness",
+   "title": "Strength In Weakness",
+   "url": "https://music.apple.com/us/album/strength-in-weakness-single/1842881721",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Strength in Weakness",
+   "track_id": 1842881722,
+   "collection_id": 1842881721,
+   "track_url": "https://music.apple.com/us/album/strength-in-weakness/1842881721?i=1842881722",
+   "site_date": "2025-09-27",
+   "apple_release_date": "2025-09-27",
+   "apple_seconds": 169,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "thank-you-Jesus",
+   "title": "Thank You, Jesus",
+   "url": "https://music.apple.com/us/album/thank-you-jesus-single/1861694052",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Thank You, Jesus",
+   "track_id": 1861694053,
+   "collection_id": 1861694052,
+   "track_url": "https://music.apple.com/us/album/thank-you-jesus/1861694052?i=1861694053",
+   "site_date": "2025-12-15",
+   "apple_release_date": "2025-12-15",
+   "apple_seconds": 278,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "the-little-things",
+   "title": "The Little Things",
+   "url": "https://music.apple.com/us/album/the-little-things-single/1868632627",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "The Little Things",
+   "track_id": 1868632628,
+   "collection_id": 1868632627,
+   "track_url": "https://music.apple.com/us/album/the-little-things/1868632627?i=1868632628",
+   "site_date": "2026-01-13",
+   "apple_release_date": "2026-01-12",
+   "apple_seconds": 214,
+   "date_gap_days": -1
+  },
+  {
+   "slug": "the-new-has-come",
+   "title": "The New Has Come",
+   "url": "https://music.apple.com/us/album/the-new-has-come-single/6802086815",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "The New Has Come",
+   "track_id": 6802086816,
+   "collection_id": 6802086815,
+   "track_url": "https://music.apple.com/us/album/the-new-has-come/6802086815?i=6802086816",
+   "site_date": "2026-08-16",
+   "apple_release_date": "2026-08-16",
+   "apple_seconds": 263,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "three-days",
+   "title": "Three Days",
+   "url": "https://music.apple.com/us/album/three-days-single/1891003531",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Three Days",
+   "track_id": 1891003532,
+   "collection_id": 1891003531,
+   "track_url": "https://music.apple.com/us/album/three-days/1891003531?i=1891003532",
+   "site_date": "2026-04-04",
+   "apple_release_date": "2026-04-05",
+   "apple_seconds": 314,
+   "date_gap_days": 1
+  },
+  {
+   "slug": "trust-first",
+   "title": "Trust First",
+   "url": "https://music.apple.com/us/album/trust-first-single/1841543713",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Trust First",
+   "track_id": 1841543714,
+   "collection_id": 1841543713,
+   "track_url": "https://music.apple.com/us/album/trust-first/1841543713?i=1841543714",
+   "site_date": "2025-09-22",
+   "apple_release_date": "2025-09-21",
+   "apple_seconds": 170,
+   "date_gap_days": -1
+  },
+  {
+   "slug": "you-know-me",
+   "title": "You Know Me",
+   "url": "https://music.apple.com/us/album/you-know-me-single/1840687157",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "You Know Me",
+   "track_id": 1840687158,
+   "collection_id": 1840687157,
+   "track_url": "https://music.apple.com/us/album/you-know-me/1840687157?i=1840687158",
+   "site_date": "2025-09-16",
+   "apple_release_date": "2025-09-16",
+   "apple_seconds": 335,
+   "date_gap_days": 0
+  },
+  {
+   "slug": "your-peace",
+   "title": "Your Peace",
+   "url": "https://music.apple.com/us/album/your-peace-single/1818864928",
+   "match_basis": "artistId 1800973059 and equal normalized title; exactly one candidate; single with trackCount 1",
+   "apple_title": "Your Peace",
+   "track_id": 1818864929,
+   "collection_id": 1818864928,
+   "track_url": "https://music.apple.com/us/album/your-peace/1818864928?i=1818864929",
+   "site_date": "2025-06-04",
+   "apple_release_date": "2025-06-04",
+   "apple_seconds": 194,
+   "date_gap_days": 0
+  }
+ ],
+ "unmatched": [
+  {
+   "slug": "beyond",
+   "title": "Beyond",
+   "candidates": 0
+  },
+  {
+   "slug": "blessed",
+   "title": "Blessed",
+   "candidates": 0
+  },
+  {
+   "slug": "cant-feel",
+   "title": "Can't Feel",
+   "candidates": 0
+  },
+  {
+   "slug": "center",
+   "title": "Center",
+   "candidates": 0
+  },
+  {
+   "slug": "choice",
+   "title": "Choice",
+   "candidates": 0
+  },
+  {
+   "slug": "dance",
+   "title": "Dance",
+   "candidates": 0
+  },
+  {
+   "slug": "first-love",
+   "title": "First Love",
+   "candidates": 0
+  },
+  {
+   "slug": "golden",
+   "title": "Golden",
+   "candidates": 0
+  },
+  {
+   "slug": "guide-me",
+   "title": "Guide Me",
+   "candidates": 0
+  },
+  {
+   "slug": "he-will-provide",
+   "title": "He Will Provide",
+   "candidates": 0
+  },
+  {
+   "slug": "joy",
+   "title": "Joy",
+   "candidates": 0
+  },
+  {
+   "slug": "my-shepherd-rmx-ko-20250414",
+   "title": "My Shepherd [RMX KO 20250414]",
+   "candidates": 0
+  },
+  {
+   "slug": "never-alone",
+   "title": "Never Alone",
+   "candidates": 0
+  },
+  {
+   "slug": "never-let-go",
+   "title": "Never Let Go",
+   "candidates": 0
+  },
+  {
+   "slug": "peace",
+   "title": "Peace",
+   "candidates": 0
+  },
+  {
+   "slug": "rest",
+   "title": "Rest",
+   "candidates": 0
+  },
+  {
+   "slug": "rise",
+   "title": "Rise",
+   "candidates": 0
+  },
+  {
+   "slug": "surrender",
+   "title": "Surrender",
+   "candidates": 0
+  },
+  {
+   "slug": "take-me",
+   "title": "Take Me",
+   "candidates": 0
+  },
+  {
+   "slug": "the-word-made-flesh",
+   "title": "The Word Made Flesh",
+   "candidates": 0
+  },
+  {
+   "slug": "two-fish",
+   "title": "Two Fish",
+   "candidates": 0
+  },
+  {
+   "slug": "you-stayed",
+   "title": "You Stayed",
+   "candidates": 0
+  },
+  {
+   "slug": "yours",
+   "title": "Yours",
+   "candidates": 0
+  }
+ ],
+ "apple_tracks_without_song_file": [
+  {
+   "title": "God's Got Me",
+   "url": "https://music.apple.com/us/album/gods-got-me-single/1813474745",
+   "release_date": "2025-05-08"
+  },
+  {
+   "title": "Unlovable",
+   "url": "https://music.apple.com/us/album/unlovable-single/6770671911",
+   "release_date": "2026-05-17"
+  },
+  {
+   "title": "Life Will Change",
+   "url": "https://music.apple.com/us/album/life-will-change-single/1885764920",
+   "release_date": "2026-03-16"
+  },
+  {
+   "title": "Set Free",
+   "url": "https://music.apple.com/us/album/set-free-single/1891247265",
+   "release_date": "2026-04-05"
+  },
+  {
+   "title": "Literally Serious",
+   "url": "https://music.apple.com/us/album/literally-serious-single/1807662926",
+   "release_date": "2025-04-09"
+  },
+  {
+   "title": "Look To Jesus",
+   "url": "https://music.apple.com/us/album/look-to-jesus-single/1813030249",
+   "release_date": "2025-05-06"
+  },
+  {
+   "title": "Not My Will",
+   "url": "https://music.apple.com/us/album/not-my-will-single/6779968132",
+   "release_date": "2026-06-12"
+  },
+  {
+   "title": "All I Got",
+   "url": "https://music.apple.com/us/album/all-i-got-single/1812246640",
+   "release_date": "2025-05-02"
+  },
+  {
+   "title": "Keep Going",
+   "url": "https://music.apple.com/us/album/keep-going-single/1891875040",
+   "release_date": "2026-04-06"
+  },
+  {
+   "title": "Everything To Me",
+   "url": "https://music.apple.com/us/album/everything-to-me-single/1890710609",
+   "release_date": "2026-04-02"
+  },
+  {
+   "title": "Walk Humbly",
+   "url": "https://music.apple.com/us/album/walk-humbly-single/6800320791",
+   "release_date": "2026-08-10"
+  },
+  {
+   "title": "Need Time Alone",
+   "url": "https://music.apple.com/us/album/need-time-alone-single/1810802650",
+   "release_date": "2025-04-26"
+  },
+  {
+   "title": "Show Up",
+   "url": "https://music.apple.com/us/album/show-up-single/1813646358",
+   "release_date": "2025-05-09"
+  },
+  {
+   "title": "In His Love",
+   "url": "https://music.apple.com/us/album/in-his-love-single/1880983390",
+   "release_date": "2026-02-25"
+  },
+  {
+   "title": "Lean",
+   "url": "https://music.apple.com/us/album/lean-single/1812240965",
+   "release_date": "2025-05-02"
+  },
+  {
+   "title": "You See Me",
+   "url": "https://music.apple.com/us/album/you-see-me-single/6806892453",
+   "release_date": "2026-08-30"
+  },
+  {
+   "title": "Exactly As You Are",
+   "url": "https://music.apple.com/us/album/exactly-as-you-are-single/1878722313",
+   "release_date": "2026-02-16"
+  },
+  {
+   "title": "Love Is Not Easy",
+   "url": "https://music.apple.com/us/album/love-is-not-easy-single/1886396437",
+   "release_date": "2026-03-18"
+  },
+  {
+   "title": "Real Love",
+   "url": "https://music.apple.com/us/album/real-love-single/1883539672",
+   "release_date": "2026-03-08"
+  },
+  {
+   "title": "New Perspective",
+   "url": "https://music.apple.com/us/album/new-perspective-single/1895571015",
+   "release_date": "2026-04-26"
+  },
+  {
+   "title": "Either Way",
+   "url": "https://music.apple.com/us/album/either-way-single/1895861589",
+   "release_date": "2026-04-25"
+  },
+  {
+   "title": "Check The Heart",
+   "url": "https://music.apple.com/us/album/check-the-heart-single/1810812621",
+   "release_date": "2025-04-25"
+  },
+  {
+   "title": "God With Us",
+   "url": "https://music.apple.com/us/album/god-with-us-single/1812793967",
+   "release_date": "2025-05-05"
+  }
+ ]
+}

@@ -4,6 +4,7 @@ date: "2025-04-01"
 cover_image: "/assets/images/music/every-moment.png"
 youtube: "https://youtu.be/khOHhvp-40k"
 youtube_music: "https://music.youtube.com/watch?v=khOHhvp-40k"
+apple_music: "https://music.apple.com/us/album/every-moment-single/1805978319"
 ---
 ## Bible Verse
 Proverbs 3:6 (ASV)

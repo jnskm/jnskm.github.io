@@ -1,0 +1,78 @@
+{
+ "meta": {
+  "task": "site-review",
+  "chunk": "08 verify-authoring-scripts",
+  "version": "V01",
+  "status": "done"
+ },
+ "verdicts": [
+  {
+   "id": "A1",
+   "is_true": "confirmed",
+   "is_true_evidence": "Matched by YouTube video ID: 76 pages, 100 songs in songs.json, 67 released. The nine named pages have no released entry. Rebuild in a clone: 107 songs, 75 released, step-by-step unmatched (no .wav with \"step by step\" in its name), 8 songs in no playlist, all themes=[]. songs.json last commit c39e918, 2026-04-23. Live weary and drawing-near pages list First Of All with no link.",
+   "impact": "visitor-visible",
+   "impact_reason": "The nine songs are missing from the playlist pages, and First Of All has no YouTube link in three playlists. Their song pages still exist.",
+   "correction": "A tenth page, be-still-rmx20250501, is also unreferenced: its video is not in songs.json (see A2)."
+  },
+  {
+   "id": "A2",
+   "is_true": "confirmed",
+   "is_true_evidence": "Live afraid and drawing-near pages: Be Still (Remix) links youtu.be/RoFy80UpDV4, the original. _music/be-still-rmx20250501.md has 3kHcGGNn7Y4. After a rebuild my-shepherd-remix-ko gets RvgXSXn_ay8; its page has EAuRYtIdosA. Cause read at build_song_library.py:419-425.",
+   "impact": "visitor-visible",
+   "impact_reason": "Visitors who select the remix get the original recording.",
+   "correction": "none"
+  },
+  {
+   "id": "A3",
+   "is_true": "confirmed",
+   "is_true_evidence": "Parsed live pages: Golden \"Psalm 24:17\" on waiting and drawing-near; Persist \"Galatians 6 9-10\" on weary, waiting and doubting. A regex over all 67 released references found only Persist malformed. Rebuild: Golden becomes Psalm 27:14, Persist unchanged.",
+   "impact": "visitor-visible",
+   "impact_reason": "A nonexistent verse and a malformed reference are shown on four playlist pages. Partly known: SESSION_HANDOFF.md open item 2.",
+   "correction": "The Persist text is now confirmed on live pages, which the reviewer had not fetched."
+  },
+  {
+   "id": "A4",
+   "is_true": "confirmed",
+   "is_true_evidence": "Ran both scripts against clones. Simple: 74 tracked files changed, 278 insertions, 1352 deletions, 269 untracked files added, 0 files in the backup folder. Full (answered y): 77 files changed, 359 insertions, 1507 deletions; backups of _config.yml, header.html and index.html only.",
+   "impact": "local-tool-only",
+   "impact_reason": "Damage occurs only if the owner runs a script again; committed files are recoverable from git until pushed.",
+   "correction": "The full script was run here and also replaces _config.yml, _includes/header.html and index.html. The simple script also adds 266 _bible_studies files and 3 _books files."
+  },
+  {
+   "id": "A5",
+   "is_true": "confirmed",
+   "is_true_evidence": "Mocked client. Null subtitle for every title: 954 subtitles before, 0 after. Null for every other title, the rest omitted: 954 to 487. Real model not called, so the actual loss is unknown.",
+   "impact": "automation-or-data",
+   "impact_reason": "Overwrites committed book data on a second run. No layout or script in the site reads the field for display; build_library.py:108 and filter_chunks.py:225 read it.",
+   "correction": "The overwrite path is confirmed; how many subtitles the real model would return as null was not measured."
+  },
+  {
+   "id": "A6",
+   "is_true": "confirmed",
+   "is_true_evidence": "Mocked HTTP with real PNG bytes: /books/ and /music/ paths fail with \"unexpected character\", file size unchanged; another path went from 16358 to 1898 bytes. The TinyPNG reference shows the resize response as Content-Type image/jpeg with a binary body. Real API not called.",
+   "impact": "local-tool-only",
+   "impact_reason": "Covers stay uncompressed, which increases page weight but does not break a page.",
+   "correction": "none"
+  },
+  {
+   "id": "A7",
+   "is_true": "confirmed",
+   "is_true_evidence": "Watcher with a mock compressor (0.7 s delay, 10% smaller each pass): 5 detections in about 14 s, and .backup held the previous pass, not the original. With the current compress_images.rb: 1 detection.",
+   "impact": "local-tool-only",
+   "impact_reason": "Has no effect on covers until A6 is fixed; then it repeats API calls and loses the original.",
+   "correction": "none"
+  },
+  {
+   "id": "A8",
+   "is_true": "confirmed",
+   "is_true_evidence": "No arguments, dummy key, /bin/bash 3.2.57: syntax error at line 86, \"No images found in\", exit 0. A nonexistent file argument gave the same output, so no compression branch runs.",
+   "impact": "local-tool-only",
+   "impact_reason": "The script compresses nothing in either mode; the Ruby version is separate.",
+   "correction": "Passing file arguments fails too, not only running with no arguments."
+  }
+ ],
+ "missed": [
+  "scripts/extract_book.py: re-extracting a book also reverts lesson_title to the merged title (162 of 174 chunks in book 09) and drops lesson_subtitle. SESSION_HANDOFF.md:92-93 says only the text is refreshed and mentions re-applying only keep/themes. Restoring the titles means re-running split_lesson_titles.py, which triggers A5.",
+  "scripts/setup_local_compression.sh: 'echo ... > .env' replaces the whole .env file. In a temporary folder, a .env with two other fake keys ended with only TINYPNG_API_KEY. It runs only when TINYPNG_API_KEY is not set in the shell. The script also tells the owner to copy scripts/pre-commit, which does not exist."
+ ]
+}

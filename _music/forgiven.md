@@ -8,7 +8,7 @@ cover_image: "/assets/images/music/forgiven.png"
 youtube: "https://youtu.be/emcpTcVba64"
 youtube_music: "https://music.youtube.com/watch?v=emcpTcVba64"
 spotify: ""
-apple_music: ""
+apple_music: "https://music.apple.com/us/album/forgiven-single/1890871026"
 amazon_music: ""
 ---
 ## Bible Verse

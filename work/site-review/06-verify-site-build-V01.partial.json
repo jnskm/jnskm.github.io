@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "task": "site-review",
+  "chunk": "06 verify-site-build",
+  "version": "V01",
+  "status": "done",
+  "finished": "2026-12-22 11:31:23 PST"
+ },
+ "verdicts": [
+  {
+   "id": "02-1",
+   "is_true": "confirmed",
+   "is_true_evidence": "songs_lite.json:33 be-still-remix and be-still both use RoFy80UpDV4; _music/be-still-rmx20250501.md uses 3kHcGGNn7Y4. YouTube oembed titles them \"Christian Songs - Be Still (inspired by Psalm 46)\" and \"Christian Songs - Be Still: RMX20250501 (inspired by Psalm 46)\". The live afraid and drawing-near pages contain \"Be Still (Remix)\".",
+   "impact": "visitor-visible",
+   "impact_reason": "A visitor who selects the remix on 2 playlists gets the original song.",
+   "correction": "none. The same wrong URL is in data/library/library.json:6433-6434, from which scripts/build_library.py writes songs_lite.json; correct it there too."
+  },
+  {
+   "id": "02-2",
+   "is_true": "confirmed",
+   "is_true_evidence": "songs_lite first-of-all has streaming {}; it is the only one of 67 entries with no links. _music/first-of-all.md has youtube id sEK3xADjW2M. The title is on the live weary, grateful and drawing-near pages.",
+   "impact": "visitor-visible",
+   "impact_reason": "The song is listed with no listening link on 3 playlists.",
+   "correction": "none. library.json:6833 is also empty."
+  },
+  {
+   "id": "02-3",
+   "is_true": "confirmed",
+   "is_true_evidence": "Fetched all 76 live song pages: \"(Add lyrics here)\" 138 times on 69 pages, inspiration placeholder 69 times on 69 pages, verse placeholder on 3 pages (the three named). Running create_music_entry with network calls mocked wrote all three placeholders. Lines 921, 927, 935, 938 match.",
+   "impact": "visitor-visible",
+   "impact_reason": "69 of 76 song pages show template text.",
+   "correction": "none. The updater also writes these placeholders (check_new_music.py:1085, 1093, 1099, 1102) when a section is missing, so a fix to the generator lines alone is incomplete."
+  },
+  {
+   "id": "02-4",
+   "is_true": "confirmed",
+   "is_true_evidence": "Compared body links with the music-links block on 76 live pages: 3 pages share 2 URLs each (the three named); 73 have no body links. The mocked generator wrote body links and front matter links for the same URLs; update_music_file_streaming_links also added a body link to a page whose list was empty.",
+   "impact": "visitor-visible",
+   "impact_reason": "3 pages show the YouTube and YouTube Music links twice; new pages will too.",
+   "correction": "none. \"De-duplicated existing pages\" is supported by the 7a62c8a commit subject and diff (it changed 7 song pages)."
+  },
+  {
+   "id": "02-5",
+   "is_true": "confirmed",
+   "is_true_evidence": "Live main element of /podcasts/ and /videos/ has 0 words. header.html:14 links to /podcasts. _videos contains only _template.md.",
+   "impact": "visitor-visible",
+   "impact_reason": "A main menu link opens a page with no content.",
+   "correction": "none"
+  },
+  {
+   "id": "02-6",
+   "is_true": "confirmed",
+   "is_true_evidence": "Live requests returned 404 for the image and for both nylon URLs. Requesting 206 distinct root-relative targets from 128 pages gave 205 with 200 and 1 with 404 (the image); the 2 nylon links are relative. \"Test Image Embed\" is one of 10 feed entries.",
+   "impact": "visitor-visible",
+   "impact_reason": "One missing image and two broken links on old blog posts.",
+   "correction": "none. The two target pages exist at /synthetic/materials/blog/2023/01/06/nylon-diamine.html and nylon-diamine-alkyl-halide.html."
+  },
+  {
+   "id": "02-7",
+   "is_true": "confirmed",
+   "is_true_evidence": "Inbound-link count over 128 live pages gives the same 14 pages. A crawl from / (including moments.json URLs) reaches 108 of 128 pages.",
+   "impact": "visitor-visible",
+   "impact_reason": "Visitors cannot browse to these pages. Whether that is intended was not established; the 3 book posts are in the feed.",
+   "correction": "14 pages have no inbound link, but 20 cannot be reached from the homepage: the other 6 are 4 Bible studies and 2 devotionals, linked only from the unlinked index pages."
+  },
+  {
+   "id": "02-8",
+   "is_true": "confirmed",
+   "is_true_evidence": "Live 200 for /bin/serve, /docs/MUSIC-AUTOMATION.md, /docs/MUSIC-AUTOMATION.html, /videos.json, /Gemfile, /Gemfile.lock. SESSION_HANDOFF.md lists only bin/serve.",
+   "impact": "none",
+   "impact_reason": "No page links to these files and the repository is public.",
+   "correction": "none"
+  }
+ ],
+ "missed": [
+  "scripts/check_new_music.py:1114-1136: the daily updater discards the Listen On text it builds. It changes `content`, then writes the file from `body_content`, which was copied earlier. Run offline on a copy of _music with mocked links, update_all_existing_files reported 70 files updated and 0 files differed. The log is wrong, and link lookups run for those pages on each run. Repairing only this bug would put duplicate links (02-4) on those pages.",
+  "The live site has an HTML page that the local build does not produce: /docs/MUSIC-AUTOMATION.html, titled \"Music Automation System | JNSKM\", in the site layout. The claim of 128 pages is correct for the local build only. The reviewer listed the URL in 02-8 but did not count it as a page."
+ ]
+}

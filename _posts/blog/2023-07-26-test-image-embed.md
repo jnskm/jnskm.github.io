@@ -1,4 +1,5 @@
 ---
+published: false  # test post; its image does not exist
 layout: post
 title: "Test Image Embed"
 date: 2023-07-26

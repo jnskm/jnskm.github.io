@@ -8,7 +8,7 @@ cover_image: "/assets/images/music/three-days.png"
 youtube: "https://youtu.be/RslmDgrluQU"
 youtube_music: "https://music.youtube.com/watch?v=RslmDgrluQU"
 spotify: ""
-apple_music: ""
+apple_music: "https://music.apple.com/us/album/three-days-single/1891003531"
 amazon_music: ""
 ---
 ## Bible Verse

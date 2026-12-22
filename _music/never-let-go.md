@@ -3,6 +3,7 @@ title: "Never Let Go"
 date: 2025-03-10
 cover_image: "/assets/images/music/never-let-go.png"
 youtube: "https://youtu.be/Iv7oJZzlJRo"
+youtube_music: "https://music.youtube.com/watch?v=Iv7oJZzlJRo"
 ---
 ## Bible Verse
 Psalm 37:23-24 (ASV)

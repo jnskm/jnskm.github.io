@@ -86,6 +86,12 @@ exclude:
   - .env.local
   - CONTENT_GUIDE.md
   - MIGRATION_GUIDE.md
+  - CLAUDE.md
+  - bin/
+  - docs/
+  - videos.json
+  - Gemfile
+  - Gemfile.lock
   - site-steward/
   # Task work records (work/PROGRESS.md and chunk files): kept in git, not published.
   - work/

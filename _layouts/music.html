@@ -23,7 +23,32 @@ layout: default
     {% endif %}
     
     <div class="post-content">
+      {% if jekyll.environment == "development" %}
       {{ content }}
+      {% else %}
+      {%- comment -%}
+        Public build: leave out a section that holds only template text such as
+        "(Add lyrics here)", and print only the heading of "Listen On", because the
+        links under it come from the front matter below. The headings stay in the
+        source files; the local inline editor needs them.
+      {%- endcomment -%}
+      {%- assign parts = content | split: "<h2" -%}
+      {{ parts[0] }}
+      {%- for part in parts offset: 1 -%}
+        {%- assign halves = part | split: "</h2>" -%}
+        {%- assign heading = halves[0] | split: ">" | last | strip -%}
+        {%- assign text = halves[1] | strip_html
+              | remove: "(Add Bible verse here)"
+              | remove: "(Add inspiration and background for this song)"
+              | remove: "(Add lyrics here)" | remove: "(Add streaming links here)"
+              | remove: "[Verse 1]" | remove: "[Chorus]" | strip -%}
+        {%- if heading == "Listen On" -%}
+          <h2{{ halves[0] }}</h2>
+        {%- elsif text != "" or part contains "<img" or part contains "<iframe" -%}
+          <h2{{ part }}
+        {%- endif -%}
+      {%- endfor -%}
+      {% endif %}
     </div>
 
     <div class="music-links">
