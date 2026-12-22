@@ -1,5 +1,17 @@
 # Session Handoff — JNSKM site
 
+## 2026-12-22 update: code review, site fixes and import job published
+
+Full handoff: `work/site-fixes/17-handoff-V01.md`. Task index: `work/PROGRESS.md`.
+
+- `main` at `12ffedb` is live. 0 Dependabot alerts are open.
+- **Owner action:** replace the two Spotify secrets in GitHub; Spotify rejects the current values.
+- Unanswered: playlist links on the Music page, themes of 9 songs, whether to fix the local tools next.
+- Do not run the `scripts/migrate_to_github_io*` scripts: they overwrite current files with old copies.
+- Resolved from the 2026-12-01 list: Liquid escaping in `check_new_music.py`; `bin/` is no longer published.
+
+---
+
 ## 2026-12-01 update: Dependabot alerts 6-11 fixed (addressable 2.9.1)
 
 Full handoff: `work/dependabot-addressable/15-handoff-V02.md`. Task index: `work/PROGRESS.md`.

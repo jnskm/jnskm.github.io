@@ -13,6 +13,7 @@ import job; automate streaming links as much as possible.
 | 14 | fixes from chunks 11 and 12 | done | commit `site-fixes 14` |
 | 15 | merge, push, live check | done | `main` b7a75c3 pushed 2026-12-22; 129 live files match the tested build; 25 of 25 Dependabot alerts fixed |
 | 16 | import job run 51181358538 | done | created `_music/exactly-as-you-are.md` (12ffedb); Apple lookup works from GitHub Actions; Spotify lookup failed with HTTP 400 (login rejected) |
+| 17 | handoff | done | `site-fixes/17-handoff-V01.md` |
 | 13 | local tools (HE-7, A4 to A8) | not started | |
 
 ## Task: streaming-links
@@ -79,4 +80,4 @@ Branch: `task/addressable-2-10-0` (from `main` at `82ebd2e`). Goal: close Depend
 
 | # | Chunk | Status | Output |
 |---|---|---|---|
-| 01 | lockfile-bump | done; merge and push wait for the user | `addressable-2-10-0/01-lockfile-bump-V01.md` |
+| 01 | lockfile-bump | done; merged and pushed 2026-12-22, alerts 12-25 fixed | `addressable-2-10-0/01-lockfile-bump-V01.md` |
