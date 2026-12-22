@@ -128,6 +128,47 @@ def trim_leading_fragment(text: str) -> str:
     return text
 
 
+def join_page_breaks(paras: list[str], page) -> list[str]:
+    """Remove this chunk's page number from the start of a paragraph. When the
+    paragraph before it stops mid-sentence, the page break split one paragraph in
+    two, so join them."""
+    out = []
+    for t in paras:
+        m = re.match(rf"{re.escape(str(page))}\s+(?=\S)", t) if page and out else None
+        if m and t[m.end():].split()[0].lower().strip(".,;:") not in _UNIT_AFTER:
+            t = t[m.end():]
+            if not re.search(r"[.!?:…][”\"’')]*$", out[-1]):
+                out[-1] += " " + t
+                continue
+        out.append(t)
+    return out
+
+
+def trim_trailing_fragment(paras: list[str]) -> list[str]:
+    """If a passage stops mid-sentence because the chunk ended there, end it at the
+    last complete sentence instead. Left unchanged if no sentence is complete."""
+    # A closing citation ("— John 6:9") is a complete ending too.
+    if not paras or re.search(r"([.!?…”\"’')\]]|\d+:\d+(?:[-–]\d+)?)$", paras[-1]):
+        return paras
+    ends = list(re.finditer(r"[.!?…][”\"’')]*(?=\s)", paras[-1]))
+    if ends:
+        return paras[:-1] + [paras[-1][:ends[-1].end()]]
+    return paras[:-1] or paras
+
+
+# A chunk that opens with only the citation of a verse ("— Psalm 34:18"): the verse
+# itself is the last paragraph of the chunk before it.
+_BARE_CITE = re.compile(r"\s*[—–-]\s*[1-3]?\s?[A-Z][A-Za-z ]+\d+:\d+(?:[-–]\d+)?\s*(?:\n|$)")
+
+
+def restore_cited_verse(text: str, previous: str) -> str:
+    """Put the quoted verse back in front of its citation."""
+    last = re.split(r"\n\s*\n", (previous or "").strip())[-1].strip()
+    if _BARE_CITE.match(text) and re.fullmatch(r"“[^“”]+”", last):
+        return f"{last} {text.lstrip()}"
+    return text
+
+
 def clean_passage(text: str, page=None) -> str:
     """Clean a passage while preserving its paragraph breaks (blank lines between
     paragraphs, as the book has them). Within each paragraph, collapse whitespace;
@@ -162,8 +203,10 @@ def clean_passage(text: str, page=None) -> str:
     if not paras:
         return ""
 
-    # End of passage: trailing page number.
+    # End of passage: trailing page number, then an unfinished last sentence.
+    paras = join_page_breaks(paras, page)
     paras[-1] = re.sub(r"\s+\d+$", "", paras[-1]).strip()
+    paras = trim_trailing_fragment(paras)
 
     out = []
     for t in paras:
@@ -220,6 +263,7 @@ def main():
     songs = {s["slug"]: s for s in lib["songs"]}
     books = lib["books"]
     excerpts = lib["excerpts"]  # library stores only kept excerpts
+    text_by_id = {e["id"]: e["text"] for e in excerpts}
 
     missing = [k for k in CHIP_ORDER if k not in feelings]
     if missing:
@@ -232,7 +276,9 @@ def main():
         pid = e["id"]
         if pid not in passage_pool:
             book = books.get(e["book_id"], {})
-            raw = overrides[pid] if pid in overrides else e["text"]
+            stem, num = pid.rsplit("-", 1)
+            before = text_by_id.get(f"{stem}-{int(num) - 1:0{len(num)}d}", "")
+            raw = overrides[pid] if pid in overrides else restore_cited_verse(e["text"], before)
             text = clean_passage(raw, e.get("page"))
             passage = {
                 "segments": split_scripture(text),
