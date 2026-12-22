@@ -3,6 +3,7 @@ title: "Yours"
 date: 2025-03-24
 cover_image: "/assets/images/music/yours.png"
 youtube: "https://youtu.be/adjEab-Ykbk"
+youtube_music: "https://music.youtube.com/watch?v=adjEab-Ykbk"
 ---
 ## Bible Verse
 Ephesians 2:8 (ASV)

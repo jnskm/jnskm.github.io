@@ -8,7 +8,7 @@ cover_image: "/assets/images/music/king-of-kings.png"
 youtube: "https://youtu.be/XkdWtzgIE3o"
 youtube_music: "https://music.youtube.com/watch?v=XkdWtzgIE3o"
 spotify: ""
-apple_music: ""
+apple_music: "https://music.apple.com/us/album/king-of-kings-single/1889149941"
 amazon_music: ""
 ---
 ## Bible Verse

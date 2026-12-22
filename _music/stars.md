@@ -3,6 +3,8 @@ title: "Stars"
 date: 2025-04-05
 cover_image: "/assets/images/music/stars.png"
 youtube: "https://youtu.be/AZA5db2NhJw"
+youtube_music: "https://music.youtube.com/watch?v=AZA5db2NhJw"
+apple_music: "https://music.apple.com/us/album/stars-single/1806865231"
 ---
 ## Bible Verse
 Amos 5:8 (ASV)

@@ -3,6 +3,8 @@ title: "Full Of Mercy"
 date: 2025-06-17
 cover_image: "/assets/images/music/full-of-mercy.png"
 youtube: "https://youtu.be/utsJ9MbvtTk"
+youtube_music: "https://music.youtube.com/watch?v=utsJ9MbvtTk"
+apple_music: "https://music.apple.com/us/album/full-of-mercy-single/1820816103"
 ---
 ## Bible Verse
 Ephesians 2:4-5 (ASV)

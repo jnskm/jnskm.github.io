@@ -3,6 +3,8 @@ title: "Steadiness"
 date: 2025-04-17
 cover_image: "/assets/images/music/steadiness.png"
 youtube: "https://youtu.be/mCdgwQcPRdQ"
+youtube_music: "https://music.youtube.com/watch?v=mCdgwQcPRdQ"
+apple_music: "https://music.apple.com/us/album/steadiness-single/1809297870"
 ---
 ## Bible Verse
 Psalm 112:7 (ASV)

@@ -3,6 +3,8 @@ title: "Still You See Me"
 date: 2025-11-13
 cover_image: "/assets/images/music/christian-songs-still-you-see-me-inspired-by-phili.png"
 youtube: "https://youtu.be/MtaVMnbZSsg"
+youtube_music: "https://music.youtube.com/watch?v=MtaVMnbZSsg"
+apple_music: "https://music.apple.com/us/album/still-you-see-me-single/1851692145"
 ---
 ## Bible Verse
 Philippians 1:6 (ASV)

@@ -4,6 +4,8 @@ date: 2025-10-16
 cover_image: "/assets/images/music/hidden.png"
 youtube: "https://youtu.be/i3ljv2atp24"
 spotify: "https://open.spotify.com/album/4BJh2NMsv0p2TiE4u4406h?si=iJfoISvvRDiXLTL2VJm7nw"
+youtube_music: "https://music.youtube.com/watch?v=i3ljv2atp24"
+apple_music: "https://music.apple.com/us/album/hidden-single/1847222656"
 ---
 ## Bible Verse
 Isaiah 45:15 (ASV)

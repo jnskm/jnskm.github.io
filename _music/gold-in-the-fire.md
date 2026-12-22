@@ -4,6 +4,8 @@ date: 2025-09-02
 cover_image: "/assets/images/music/gold-in-the-fire.png"
 youtube: "https://youtu.be/l1e3gGY1ymE"
 spotify: "https://open.spotify.com/album/4o3RqTHSlhq0XjLR1uCYAe?si=9eCHoO1xTU2OgiZoLoCxsg"
+youtube_music: "https://music.youtube.com/watch?v=l1e3gGY1ymE"
+apple_music: "https://music.apple.com/us/album/gold-in-the-fire-single/1837771207"
 ---
 ## Bible Verse
 Zechariah 13:9 (ASV)

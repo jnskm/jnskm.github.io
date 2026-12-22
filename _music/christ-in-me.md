@@ -5,6 +5,7 @@ cover_image: "/assets/images/music/christ-in-me.png"
 youtube: "https://youtu.be/-hnP6vu772M"
 spotify: "https://open.spotify.com/album/1iFMzBA3RW42jhZWA3hftR?si=zbPBEOJIRqWAUdQpr3ZGeQ"
 youtube_music: "https://music.youtube.com/watch?v=-hnP6vu772M"
+apple_music: "https://music.apple.com/us/album/christ-in-me-single/1842192115"
 ---
 ## Bible Verse
 Galatians 2:20 (ASV)

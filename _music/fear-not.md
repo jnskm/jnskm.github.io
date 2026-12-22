@@ -3,6 +3,8 @@ title: "Fear Not"
 date: 2025-02-25
 cover_image: "/assets/images/music/fear-not.png"
 youtube: "https://youtu.be/oMuCZPgZG4I"
+youtube_music: "https://music.youtube.com/watch?v=oMuCZPgZG4I"
+apple_music: "https://music.apple.com/us/album/fear-not-single/1802770921"
 ---
 ## Bible Verse
 Isaiah 41:10 (ASV)

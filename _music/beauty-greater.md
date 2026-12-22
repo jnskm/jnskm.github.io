@@ -4,6 +4,7 @@ date: "2026-01-14"
 cover_image: "/assets/images/music/beauty-greater.png"
 youtube: "https://youtu.be/UjOND3ru0Xk"
 youtube_music: "https://music.youtube.com/watch?v=UjOND3ru0Xk"
+apple_music: "https://music.apple.com/us/album/beauty-greater-single/1869285537"
 ---
 ## Bible Verse
 Ecclesiastes 3:11

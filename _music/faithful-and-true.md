@@ -5,6 +5,7 @@ cover_image: "/assets/images/music/faithful-and-true.png"
 youtube: "https://youtu.be/KvYy7KVgKIE"
 spotify: "https://open.spotify.com/album/3MkVPQPRZnUj1tkbWYvRLc?si=N5t6ABQIQQ-2W_nsTJDtJw"
 youtube_music: "https://music.youtube.com/watch?v=KvYy7KVgKIE"
+apple_music: "https://music.apple.com/us/album/faithful-and-true-single/1844116340"
 ---
 ## Bible Verse
 John 8:31-32 (ASV)
