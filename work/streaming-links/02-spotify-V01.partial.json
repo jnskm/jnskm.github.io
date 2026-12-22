@@ -1,0 +1,416 @@
+{
+ "meta": {
+  "task": "streaming-links",
+  "chunk": "02 spotify",
+  "version": "V01",
+  "status": "done",
+  "started": "2026-12-22 11:40:18 PST",
+  "finished": "2026-12-22 11:42:19 PST",
+  "record": "work/streaming-links/02-spotify-V01.md"
+ },
+ "usable_unattended": "yes-with-credentials",
+ "songs_tested": 19,
+ "songs_matched": 19,
+ "exact_case_matches": 13,
+ "results": [
+  {
+   "file": "_music/a-place-for-me.md",
+   "site_title": "A Place For Me",
+   "url": "https://open.spotify.com/album/6epcfaqfwrWaNqWB5soNmh",
+   "status": 200,
+   "oembed_title": "A Place For Me",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/beloved.md",
+   "site_title": "Beloved",
+   "url": "https://open.spotify.com/album/5wmXFPG5Hcy2FyaA7ykv4G",
+   "status": 200,
+   "oembed_title": "Beloved",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/christ-in-me.md",
+   "site_title": "Christ In Me",
+   "url": "https://open.spotify.com/album/1iFMzBA3RW42jhZWA3hftR",
+   "status": 200,
+   "oembed_title": "Christ in Me",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/come-and-rest.md",
+   "site_title": "Come And Rest",
+   "url": "https://open.spotify.com/album/1I85yh2eaiHudUGf52ZUZ4",
+   "status": 200,
+   "oembed_title": "Come And Rest",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/dance-sing-celebrate.md",
+   "site_title": "Dance, Sing, Celebrate",
+   "url": "https://open.spotify.com/album/5lLrtbXj5Nj8fafKTEzXm0",
+   "status": 200,
+   "oembed_title": "Dance, Sing, Celebrate",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/faithful-and-true.md",
+   "site_title": "Faithful And True",
+   "url": "https://open.spotify.com/album/3MkVPQPRZnUj1tkbWYvRLc",
+   "status": 200,
+   "oembed_title": "Faithful and True",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/forever.md",
+   "site_title": "Forever",
+   "url": "https://open.spotify.com/album/7pMzAp1sIz3UblWJkzFdT3",
+   "status": 200,
+   "oembed_title": "Forever",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/gold-in-the-fire.md",
+   "site_title": "Gold In The Fire",
+   "url": "https://open.spotify.com/album/4o3RqTHSlhq0XjLR1uCYAe",
+   "status": 200,
+   "oembed_title": "Gold in the Fire",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/hidden.md",
+   "site_title": "Hidden",
+   "url": "https://open.spotify.com/album/4BJh2NMsv0p2TiE4u4406h",
+   "status": 200,
+   "oembed_title": "Hidden",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/home.md",
+   "site_title": "Home",
+   "url": "https://open.spotify.com/album/5oe5XjejunkW5HvakRs838",
+   "status": 200,
+   "oembed_title": "Home",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/more-of-you.md",
+   "site_title": "More Of You",
+   "url": "https://open.spotify.com/album/3eAjok7enQ8tYVEi7BsxCH",
+   "status": 200,
+   "oembed_title": "More of You",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/one-more-step.md",
+   "site_title": "One More Step",
+   "url": "https://open.spotify.com/album/04s6k1J66TesmhUNklI44C",
+   "status": 200,
+   "oembed_title": "One More Step",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/persist.md",
+   "site_title": "Persist",
+   "url": "https://open.spotify.com/album/0BGLmmFbVeN1s9Fx09j3PN",
+   "status": 200,
+   "oembed_title": "Persist",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/rest-in-me.md",
+   "site_title": "Rest In Me",
+   "url": "https://open.spotify.com/album/1JFMH4bYAeDxCS5mSKupZt",
+   "status": 200,
+   "oembed_title": "Rest in Me",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/shine.md",
+   "site_title": "Shine",
+   "url": "https://open.spotify.com/album/6qLJw7uQc8RCova4fPGuQT",
+   "status": 200,
+   "oembed_title": "Shine",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/strength-in-weakness.md",
+   "site_title": "Strength In Weakness",
+   "url": "https://open.spotify.com/album/1ZBTfUqVsGySjn8FVj2ICd",
+   "status": 200,
+   "oembed_title": "Strength in Weakness",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/thank-you-Jesus.md",
+   "site_title": "Thank You, Jesus",
+   "url": "https://open.spotify.com/album/3sH1cMFa6Hy4ATWx8vJSvU",
+   "status": 200,
+   "oembed_title": "Thank You, Jesus",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/trust-first.md",
+   "site_title": "Trust First",
+   "url": "https://open.spotify.com/album/1kplUwEYMu9ulsVlPm0M9o",
+   "status": 200,
+   "oembed_title": "Trust First",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  },
+  {
+   "file": "_music/you-know-me.md",
+   "site_title": "You Know Me",
+   "url": "https://open.spotify.com/album/76Uwkw9kHKwUKTmEfQhGoR",
+   "status": 200,
+   "oembed_title": "You Know Me",
+   "keys": [
+    "height",
+    "html",
+    "iframe_url",
+    "provider_name",
+    "provider_url",
+    "thumbnail_height",
+    "thumbnail_url",
+    "thumbnail_width",
+    "title",
+    "type",
+    "version",
+    "width"
+   ]
+  }
+ ]
+}

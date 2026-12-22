@@ -1,5 +1,24 @@
 # Work progress
 
+## Task: site-fixes
+
+Branch: `task/site-fixes` (from `task/site-review`). Decisions 2026-12-22: visitor-facing fixes first, then the
+import job; automate streaming links as much as possible.
+
+| # | Chunk | Status | Output |
+|---|---|---|---|
+| 01-10 | fixes (one commit each) | done | `site-fixes/00-fixes-record-V01.md` |
+| 11 | review-import-job (workflow agent) | running | `site-fixes/11-review-import-job-V01.md` |
+| 12 | review-public-site (workflow agent) | running | `site-fixes/12-review-public-site-V01.md` |
+| 13 | local tools (HE-7, A4 to A8) | not started | |
+
+## Task: streaming-links
+
+| # | Chunk | Status | Output |
+|---|---|---|---|
+| 01-03 | sources: apple, spotify, amazon-and-aggregators (workflow `wf_231736db-1bb`) | done | `streaming-links/01-` to `03-*-V01.md` |
+| 04 | verify-sources (workflow agent) | running | `streaming-links/04-verify-sources-V01.md` |
+
 ## Task: site-review
 
 Branch: `task/site-review` (from `main` at `82ebd2e`). Started 2026-12-22.
