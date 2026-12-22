@@ -30,3 +30,11 @@ Chunks 03-09 ran in workflow `wf_2127d054-214` (11:28:46-11:38, 569 s, 7 agents,
 Decisions (2026-12-01): merge to main and push — user chose yes; `.env` — user chose untrack and ignore (chunk 12; key revocation is the user's step). Still open: local Ruby < 3.2; Liquid escaping in `check_new_music.py`.
 
 Result (2026-12-01 12:35): main pushed at 35ebcfc; Dependabot alerts 6-11 fixed; Pages build 46738947089 succeeded; work/ and .env return 404 on jnskm.com. Chunk 14 and this line are committed after the push and go out with the next push of main.
+
+## Task: addressable-2-10-0
+
+Branch: `task/addressable-2-10-0` (from `main` at `82ebd2e`). Goal: close Dependabot alerts 12-25.
+
+| # | Chunk | Status | Output |
+|---|---|---|---|
+| 01 | lockfile-bump | done; merge and push wait for the user | `addressable-2-10-0/01-lockfile-bump-V01.md` |
