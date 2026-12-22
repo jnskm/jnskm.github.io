@@ -1,0 +1,104 @@
+{
+ "findings": [
+  {
+   "id": "HE-1",
+   "file": "scripts/build_moments.py",
+   "line": 171,
+   "defect": "20 of the 331 homepage passages display a book page number in the middle of a sentence, with a paragraph break before the number. In all 20 the number equals the page field of that excerpt. strip_matched_pageno() (line 97) runs on one paragraph at a time and requires a word before the number, so a page number that opens a paragraph is not removed. SESSION_HANDOFF.md says the 2-digit case is handled; 18 of these 20 are 2-digit.",
+   "evidence": "Script over moments.json and library.json printed '20 20', all with number == page and all at a paragraph start. Example 04-on-business-063: 'He could have' / '42 dominated any space he entered'. 07-torn-but-still-loved-021: 'everything reliable in our life' / '15 disappears'. Affected per feeling: ashamed 10/90, weary 6/106, hopeful 6/106, lonely 3/86, grateful 3/23, others 0. Live moments.json has the same sha256 prefix (74d9d524c4f12a77) as the committed file.",
+   "reproduced": true,
+   "who_is_affected": "Homepage visitors who are shown one of the 20 passages (about 1 in 9 taps on ashamed)",
+   "happening_now": "yes",
+   "suggested_fix": "In clean_passage(), when a paragraph after the first starts with this excerpt's own page number followed by a lowercase word, remove the number and join the paragraph to the previous one. Then rebuild moments.json. Not prototyped."
+  },
+  {
+   "id": "HE-2",
+   "file": "assets/js/stay-a-moment.js",
+   "line": 162,
+   "defect": "If the visitor presses Back while the data is still loading, the chips return, and then the result replaces them when the fetch completes. pick() calls showResult() in finally without checking that the pick is still current. The history entry has already been popped, so the next Back leaves the homepage.",
+   "evidence": "DOM stub with a delayed fetch: 'back while loading prompt=true result=false', then 'fetch completes prompt=false loading=false result=true'.",
+   "reproduced": true,
+   "who_is_affected": "Visitors on slow connections who press Back during the first load (moments.json is 307 KB uncompressed)",
+   "happening_now": "unknown",
+   "suggested_fix": "Keep a request counter; increment it in pick() and in the popstate handler, and skip rendering and showResult() when the counter has changed."
+  },
+  {
+   "id": "HE-3",
+   "file": "assets/js/stay-a-moment.js",
+   "line": 180,
+   "defect": "Browser Forward after Back does not restore the result. The popstate handler ignores event.state and always shows the chips, although pushState stores {sam: key}.",
+   "evidence": "DOM stub: popstate with state {sam:'weary'} gives 'prompt=true loading=false result=false'.",
+   "reproduced": true,
+   "who_is_affected": "Visitors who press Forward after Back; low impact because they can tap a chip again",
+   "happening_now": "yes",
+   "suggested_fix": "In the popstate handler, call pick(event.state.sam) when event.state.sam is set, otherwise showPrompt()."
+  },
+  {
+   "id": "HE-4",
+   "file": "scripts/build_moments.py",
+   "line": 74,
+   "defect": "4 passages open with a citation whose verse text is missing, for example a first paragraph that contains only an em dash and \"Matthew 11:28-29\". _LEADING_CITE requires whitespace after the reference, and here the reference is the whole paragraph, so it does not match.",
+   "evidence": "Script listed 06-paws-and-reflect-059, 07-torn-but-still-loved-049, 07-torn-but-still-loved-090, 07-torn-but-still-loved-100 with a first segment starting with an em dash and a reference.",
+   "reproduced": true,
+   "who_is_affected": "Homepage visitors shown one of these 4 passages",
+   "happening_now": "yes",
+   "suggested_fix": "Drop a first paragraph that consists only of a citation, or restore the preceding verse with an excerpt_overrides entry. The next sentence often refers to the verse (\"This invitation from Jesus\"), so restoring it reads better."
+  },
+  {
+   "id": "HE-5",
+   "file": "assets/data/moments.json",
+   "line": 1,
+   "defect": "KNOWN (SESSION_HANDOFF.md open item 5): passages that end mid-sentence. 9 passages have a final text segment without closing punctuation.",
+   "evidence": "Script printed 'end not terminal 9', for example 08-not-just-pedigree-part-2-087 ends 'When she declined to participate in a ceremony' and 05-without-a-place-not-without-a-shepherd-038 ends 'He said:'.",
+   "reproduced": true,
+   "who_is_affected": "Homepage visitors shown one of these 9 passages",
+   "happening_now": "yes",
+   "suggested_fix": "Trim the last paragraph to its last complete sentence in clean_passage(), or add 9 excerpt_overrides entries."
+  },
+  {
+   "id": "HE-6",
+   "file": "_music/be-still.md",
+   "line": 15,
+   "defect": "7 of the 8 songs linked from the homepage result open a page that shows template text: \"(Add inspiration and background for this song)\" once and \"(Add lyrics here)\" twice. Only a-place-for-me has none. The handoff lists Bible-verse placeholders, not these.",
+   "evidence": "Public GET of the 8 live song pages; tag-stripped text of /music/be-still/ contains the placeholder lines. 64 of 76 song files (template excluded) contain \"(Add lyrics here)\".",
+   "reproduced": true,
+   "who_is_affected": "Visitors who follow the song link",
+   "happening_now": "yes",
+   "suggested_fix": "Fill in the 7 linked songs first; or have the layout omit sections that still contain placeholder text."
+  },
+  {
+   "id": "HE-7",
+   "file": "scripts/edit_server.py",
+   "line": 121,
+   "defect": "The local edit server accepts writes from any web origin. do_POST does not check Origin, Host or Content-Type; ALLOWED_ORIGINS only controls a response header. A text/plain POST needs no CORS preflight, so another website open in the browser could change an existing _music file while bin/serve is running. Such a change could then be committed and published.",
+   "evidence": "Clone, port 4177: POST with Origin https://evil.example, Host evil.example, Content-Type text/plain returned 200 {\"ok\": true} and be-still.md contained the sent text. Sent with Python, not from a browser; a browser's local-network permission prompt may block it.",
+   "reproduced": true,
+   "who_is_affected": "The site owner, only while bin/serve is running",
+   "happening_now": "unknown",
+   "suggested_fix": "In do_POST, return 403 unless Origin is in ALLOWED_ORIGINS and Host is 127.0.0.1:4001, and require Content-Type application/json."
+  }
+ ],
+ "works": [
+  "All 8 chips match the 8 moments.json entries (script compared the sets).",
+  "All 520 passage references resolve; 331 unique ids, 331 in the pool, 0 unused.",
+  "Rebuilding moments.json in the clone gives a byte-identical file (cmp).",
+  "The 8 song links and 9 book links in moments.json return HTTP 200 on jnskm.com.",
+  "Live moments.json and stay-a-moment.js match the committed files (first 16 hex digits of sha256).",
+  "Chip click renders a result for all 8 feelings and Back returns to the chips (node DOM stub).",
+  "Fetch rejection, an HTML 404 body, a missing song and an unknown feeling each show an error message; a later tap after a failed fetch works.",
+  "HTML in every inserted text and link field tested is escaped; no raw img tag reached the output.",
+  "edit_server.py HOST is 127.0.0.1; 6 traversal or malformed slugs returned 404.",
+  "Saving an unchanged section keeps all text outside it identical in all 77 _music files x 4 sections. The section itself can change in blank lines only (Inspiration 76 files, Listen On 77, Bible Verse 2), so the whole file is not always byte-identical.",
+  "inline-edit.js is not referenced on the live /music/be-still/ page (0 matches); the file itself is served (200) but its line 15 returns on any host other than localhost or 127.0.0.1 (read, not executed)."
+ ],
+ "not_checked": [
+  "Homepage in a real browser: layout, CSS rendering, back-forward cache.",
+  "inline-edit.js executed in a DOM; its host check was read only.",
+  "Cross-origin write from a real browser.",
+  "bin/serve was read, not run, because it uses ports 4000 and 4001. Its publication on jnskm.com is a known item (HTTP 200 confirmed).",
+  "Passages were checked by pattern, not read in full; wording errors without a pattern are not counted.",
+  "External links (Bible Gateway, streaming).",
+  "Fixes were not prototyped."
+ ],
+ "dropped_count": 1
+}

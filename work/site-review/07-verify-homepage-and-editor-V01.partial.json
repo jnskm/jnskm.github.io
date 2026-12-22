@@ -1,0 +1,57 @@
+{
+ "verdicts": [
+  {
+   "id": "HE-1",
+   "is_true": "confirmed",
+   "impact": "visitor-visible",
+   "is_true_evidence": "20 passages, 18 two-digit and 2 one-digit; all numbers open a paragraph and equal the page field.",
+   "correction": "none"
+  },
+  {
+   "id": "HE-2",
+   "is_true": "confirmed",
+   "impact": "visitor-visible",
+   "is_true_evidence": "Own DOM stub: after Back during loading, the result replaces the chips at history position 0.",
+   "correction": "none"
+  },
+  {
+   "id": "HE-3",
+   "is_true": "confirmed",
+   "impact": "visitor-visible",
+   "is_true_evidence": "Own DOM stub: Forward leaves the prompt visible at history position 1.",
+   "correction": "none"
+  },
+  {
+   "id": "HE-4",
+   "is_true": "confirmed",
+   "impact": "visitor-visible",
+   "is_true_evidence": "Same 4 ids; the source chunks in library.json also begin with the citation.",
+   "correction": "none"
+  },
+  {
+   "id": "HE-5",
+   "is_true": "confirmed",
+   "impact": "visitor-visible",
+   "is_true_evidence": "9 passages; already listed as handoff open item 5.",
+   "correction": "none"
+  },
+  {
+   "id": "HE-6",
+   "is_true": "confirmed",
+   "impact": "visitor-visible",
+   "is_true_evidence": "7 of 8 live pages show 1 inspiration and 2 lyrics placeholders.",
+   "correction": "69 of 76 song files contain '(Add lyrics here)', not 64."
+  },
+  {
+   "id": "HE-7",
+   "is_true": "confirmed",
+   "impact": "local-tool-only",
+   "is_true_evidence": "Clone, port 4283: cross-origin text/plain POST returned 200 and changed persist.md. Not sent from a browser.",
+   "correction": "none"
+  }
+ ],
+ "missed": [
+  "stay-a-moment.js:162: a slow first request can overwrite a later pick (Psalm 100 replaced by Psalm 46).",
+  "edit_server.py:49,59: content containing a heading line is cut off on the next read; the remainder stays in the file after re-editing."
+ ]
+}

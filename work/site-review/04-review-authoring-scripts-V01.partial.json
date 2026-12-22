@@ -1,0 +1,111 @@
+{
+ "findings": [
+  {
+   "id": "A1",
+   "file": "data/library/songs.json",
+   "line": 1,
+   "defect": "songs.json was last committed 2026-04-23. Nine song pages in _music are missing from the released set, so they are absent from library.json, _data/songs_lite.json and every playlist page: 99-and-one, forgiven, he-knows-your-name, king-of-kings, my-shepherd, my-shepherd-rmx-ko-20250414, step-by-step, the-new-has-come, three-days. first-of-all is listed in three playlists with no link, although _music/first-of-all.md has a YouTube URL.",
+   "evidence": "Compared _music slugs with songs.json: 67 released. Re-running build_song_library.py in a clone gave 107 songs, 75 released (step-by-step still unmatched). After rebuild, build_playlists.py printed 'Songs in no playlist (8)', all with themes=[].",
+   "reproduced": true,
+   "who_is_affected": "Visitors to the playlist pages",
+   "happening_now": "yes",
+   "suggested_fix": "Run build_song_library.py, build_scripture_library.py, tag_song_themes.py (paid API; it replaces the themes of all released songs), build_playlists.py, build_library.py, then review the diff. Check step-by-step by hand."
+  },
+  {
+   "id": "A2",
+   "file": "scripts/build_song_library.py",
+   "line": 419,
+   "defect": "A remix gets the original song's links. Line 419 tries the base slug before the '-rmx' fallback on lines 420-425, so the fallback is skipped whenever the original has a page. 'Be Still (Remix)' links to the original recording. After a rebuild, 'My Shepherd' remix/Korean would get the original's link too.",
+   "evidence": "Live /music/playlist/drawing-near/: both 'Be Still' and 'Be Still (Remix)' link to youtu.be/RoFy80UpDV4. _music/be-still-rmx20250501.md has youtu.be/3kHcGGNn7Y4. Rebuild: my-shepherd-remix-ko gets RvgXSXn_ay8; its page has EAuRYtIdosA.",
+   "reproduced": true,
+   "who_is_affected": "Visitors to the 'afraid' and 'drawing-near' playlists",
+   "happening_now": "yes",
+   "suggested_fix": "For remixes, search '<base>-rmx*' (including the ko form) before falling back to the base slug; then rebuild."
+  },
+  {
+   "id": "A3",
+   "file": "data/library/songs.json",
+   "line": 1,
+   "defect": "Known in part (SESSION_HANDOFF open item 2). Playlist pages show invalid references: Golden 'Psalm 24:17' (Psalm 24 has 10 verses) and Persist 'Galatians 6 9-10' (no colon). Golden's own song page shows Psalm 27:14.",
+   "evidence": "Live drawing-near page: 'Golden inspired by Psalm 24:17'. _data/songs_lite.json: persist = 'Galatians 6 9-10'. build_library.py warns 'Psalm 24:17' has no ASV text. A rebuild changes Golden to Psalm 27:14 because the .wav was renamed; Persist does not change.",
+   "reproduced": true,
+   "who_is_affected": "Visitors to the waiting, drawing-near, weary and doubting playlists",
+   "happening_now": "yes",
+   "suggested_fix": "Rebuild fixes Golden. For Persist, rename the .wav or make the parser handle 'Galatians 6_9-10' with a space separator."
+  },
+  {
+   "id": "A4",
+   "file": "scripts/migrate_to_github_io_simple.sh",
+   "line": 28,
+   "defect": "Re-running either migration script overwrites current songs, layouts and scripts with older copies from ~/Documents/Code/jnskm.com, which still exists. The simple version asks for no confirmation, and it creates a backup folder (line 22) but never writes to it. The full version asks y/n and backs up only _config.yml, header and index.",
+   "evidence": "Ran the simple script with TARGET_DIR changed to a throwaway clone: '74 files changed, 278 insertions(+), 1352 deletions(-)', including _layouts/music.html and _music/a-place-for-me.md; backup folder had 0 files. Full script: read only.",
+   "reproduced": true,
+   "who_is_affected": "The owner, if the script is run again; git can restore committed files",
+   "happening_now": "no",
+   "suggested_fix": "Remove both scripts, or exit at the top with a message that the migration is finished."
+  },
+  {
+   "id": "A5",
+   "file": "scripts/split_lesson_titles.py",
+   "line": 153,
+   "defect": "A second run can erase saved lesson subtitles. The script sends titles that are already split; when the model returns subtitle null for a short title, line 153 overwrites the saved subtitle with null.",
+   "evidence": "With a mocked client returning subtitle null: 954 chunks with a subtitle before, 0 after. The mock follows the prompt rule for titles without a subtitle; the real model was not called.",
+   "reproduced": true,
+   "who_is_affected": "Committed book data, if the script is run again (for example for a tenth book)",
+   "happening_now": "no",
+   "suggested_fix": "Skip chunks that already have a lesson_subtitle key."
+  },
+  {
+   "id": "A6",
+   "file": "scripts/compress_images.rb",
+   "line": 76,
+   "defect": "Compressing any book or album cover fails. TinyPNG returns the resized image bytes from the resize POST, but line 76 parses the response as JSON, raises, and the rescue returns false. The file is unchanged and the command exits normally.",
+   "evidence": "Mocked HTTP with a binary 200 response: books/a.jpg gave 'Error: unexpected character', size unchanged; an image outside /books/ and /music/ was compressed. The TinyPNG reference shows 'Content-Type: image/jpeg ... [binary]' for this request. Real API not called.",
+   "reproduced": true,
+   "who_is_affected": "The owner when adding covers; larger images then reach visitors",
+   "happening_now": "unknown",
+   "suggested_fix": "Write the resize response body to the file instead of parsing it. Fix A7 in the same change."
+  },
+  {
+   "id": "A7",
+   "file": "scripts/watch_images.rb",
+   "line": 69,
+   "defect": "The watcher re-compresses its own output repeatedly. Line 69 stores the modification time from before compression, so the rewritten file counts as modified. Each pass also overwrites the .backup file, so the original image is lost. A6 currently prevents this for covers, because no file is written.",
+   "evidence": "Watcher with a mock compressor that removes one byte per pass: one 17-byte file was detected 6 times in 13 seconds; the .backup ended at 12 bytes.",
+   "reproduced": true,
+   "who_is_affected": "The owner, once A6 is fixed",
+   "happening_now": "no",
+   "suggested_fix": "Store File.mtime(image_path) after compression, and do not overwrite an existing .backup."
+  },
+  {
+   "id": "A8",
+   "file": "scripts/compress_images.sh",
+   "line": 86,
+   "defect": "Syntax error: '2>/dev/null' inside an array assignment. Running the script with no arguments, as README.md:96 instructs, compresses nothing.",
+   "evidence": "bash -n: 'line 86: syntax error near unexpected token `2''. A run with a dummy key and one nonexistent file argument printed the same syntax error, then 'No images found in', exit 0.",
+   "reproduced": true,
+   "who_is_affected": "The owner when using the shell version",
+   "happening_now": "yes",
+   "suggested_fix": "Remove '2>/dev/null' and use 'shopt -s nullglob', or delete the script and keep the Ruby version."
+  }
+ ],
+ "works": [
+  "All scripts/*.py and site-steward .py files parse (ast.parse); both Ruby scripts pass ruby -c; every .sh except compress_images.sh passes bash -n",
+  "build_library.py and build_playlists.py, run twice in a clone: the only difference from the committed files is the built_at line in library.json",
+  "build_song_library.py run twice gives the same md5 (its output differs from the committed file, see A1)",
+  "normalize_lyrics.py --all and populate_bible_verse.py --all, two runs each on a clone: no file changed; populate reports 3 songs without a scripture_ref",
+  "extract_book.py on 09-the-third-strand: 174 chunks, same ids and text as committed. It removes keep/themes, as SESSION_HANDOFF.md describes",
+  "All 10 source PDFs, all 10 cover images, the .wav folder and the three prompt files exist",
+  "claude-sonnet-4-6 and claude-opus-4-8 are listed as Active on Anthropic's model deprecations page",
+  "site-steward test suite: 2 passed in 0.50s (Python 3.14 venv). The CLI --help starts, and a review of https://jnskm.com completed with 2 issues, score 4.9/5"
+ ],
+ "not_checked": [
+  "Real calls to Anthropic, TinyPNG and bible-api.com; build_scripture_library.py was read but not run",
+  "filter_chunks.py and tag_song_themes.py with a mocked client; draft_inspiration.py beyond --all --list",
+  "extract_book.py on the other nine books",
+  "Verse filling and lyric capitalization on a song that needs a change: no current song triggered a write",
+  "migrate_to_github_io.sh was read, not run; setup_local_compression.sh had a syntax check only",
+  "site-steward screenshots (Playwright) and whether its 2 reported issues are correct"
+ ],
+ "dropped_count": 2
+}

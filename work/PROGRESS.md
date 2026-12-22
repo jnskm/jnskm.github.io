@@ -9,14 +9,16 @@ user; site code is not changed by the review.
 | # | Chunk | Status | Output |
 |---|---|---|---|
 | 00 | overlay (007 overlay, `_config.yml` exclude, `.gitignore`) | done | `CLAUDE.md`, `.claude/memory/` |
-| 01 | review-music-automation (workflow agent) | running | `site-review/01-review-music-automation-V01.md` |
-| 02 | review-site-build (workflow agent) | running | `site-review/02-review-site-build-V01.md` |
-| 03 | review-homepage-and-editor (workflow agent) | running | `site-review/03-review-homepage-and-editor-V01.md` |
-| 04 | review-authoring-scripts (workflow agent) | running | `site-review/04-review-authoring-scripts-V01.md` |
-| 05-08 | verify 01-04 (workflow agents) | not started | `site-review/05-` to `08-verify-*-V01.md` |
-| 09 | completeness-check (workflow agent) | not started | `site-review/09-completeness-check-V01.md` |
+| 01 | review-music-automation (workflow agent) | done | `site-review/01-review-music-automation-V01.md` |
+| 02 | review-site-build (workflow agent) | done | `site-review/02-review-site-build-V01.md` |
+| 03 | review-homepage-and-editor (workflow agent) | done | `site-review/03-review-homepage-and-editor-V01.md` |
+| 04 | review-authoring-scripts (workflow agent) | done | `site-review/04-review-authoring-scripts-V01.md` |
+| 05-08 | verify 01-04 (workflow agents) | done | `site-review/05-` to `08-verify-*-V01.md` |
+| 09 | completeness-check (workflow agent) | done | `site-review/09-completeness-check-V01.md` |
 | 10 | live-browser-check (main session) | done (11:26-11:28) | `site-review/10-live-browser-check-V01.md` |
-| 11 | summary | not started | `site-review/11-summary-V01.md` |
+| 11 | summary | done | `site-review/11-summary-V01.md` |
+
+Chunks 01-09 ran in workflow `wf_d1afb100-d92` (755 s). Agent index: `site-review/agents-V01.md`. Fixes wait for the user's decision.
 
 ## Task: dependabot-addressable
 

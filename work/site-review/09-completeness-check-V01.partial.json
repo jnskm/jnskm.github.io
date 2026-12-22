@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "task": "site-review",
+  "chunk": "09 completeness-check",
+  "version": "V01",
+  "status": "done",
+  "started": "2026-12-22 11:35:04 PST",
+  "finished": "2026-12-22 11:37:47 PST"
+ },
+ "gaps": [
+  "Before this check, filter_chunks.py, tag_song_themes.py and draft_inspiration.py had not been run with a model reply (04 Not checked). Closed by check 3, mocked only.",
+  "Before this check, inline-edit.js had not been executed and the HE-7 cross-origin write had not been sent from a browser (03, 07). Closed by check 2 for Chrome 159.",
+  "MUS-6 was 'happening now: unknown'. Check 1 found no current case among the 71 song pages whose video duration was read.",
+  "No review names these tracked files individually: assets/css/custom.css, _layouts/.gemini/settings.json, the 4 published _bible_studies pages, MIGRATION_GUIDE.md, .gitignore, the 2 scripts/__pycache__ .pyc files, .DS_Store, .vscode/settings.json, .claude/launch.json, the 3 prompt files (existence checked only), site-steward/tests. The rendered pages, stylesheet and fonts were covered only through page, link and asset checks.",
+  "Not run by any review: bin/serve, setup_local_compression.sh in full, fetch_streaming_urls.py main(), extract_book.py on 9 of 10 books, site-steward screenshots.",
+  "CONTENT_GUIDE.md, MIGRATION_GUIDE.md and docs/MUSIC-AUTOMATION.md were not compared with the current code. Book passages were checked by pattern, not read.",
+  "Safari/WebKit was not tested. Jekyll 3.10 rendering of invalid front matter (MUS-4) was not tested; 05 used Jekyll 4.4.1.",
+  "No finding lacks a verdict: all 31 (MUS 8, 02 8, HE 7, A 8) are recorded as confirmed. The 'missed defects' in 05-08 were each found by one agent and not checked by a second. Still undetermined: whether the 14 unlinked pages are intended (02-7), how many subtitles the real model would erase (A5), when Odesli stopped (MUS-3), and the cause of the 2026-05-27 failed run."
+ ],
+ "checks": [
+  "1. Shorts used as songs (MUS-6): 76 song files, 75 with a YouTube ID (come-and-rest has only a Spotify link). Duration read for 71; shortest 152 s; 4 not read. The /shorts/ address returned 200 for my-shepherd (178 s) and my-shepherd-rmx-ko-20250414 (172 s), so YouTube may treat them as Shorts, but they are not short clips.",
+  "2a. HE-7 in Chrome 159 (headless), from https://example.com to the real edit server handler on port 4279 in the clone: blocked by default ('Permission was denied ... loopback address space'), file unchanged. With the local-network-access permission granted, the POST succeeded and be-still.md changed. The defect is therefore limited in Chrome to sites given that permission; other browsers not tested.",
+  "2b. inline-edit.js in Chrome: 4 Edit buttons, section loaded, save reported 'Saved', and the text was written to be-still.md in the clone. Works. The page was live HTML with the script added, and port 4001 requests were forwarded to 4279; bin/serve was not run.",
+  "2c. HE-2 on the live site with moments.json held: after Back the chips show; when the data arrives the result replaces them. Confirmed in a real browser. A first attempt was inconclusive because its delay blocked the test driver; the second held the request.",
+  "3a. tag_song_themes.py (mock): full and fenced replies work; a reply with text after the closing fence, or a truncated one, raises JSONDecodeError and leaves songs.json unchanged; a reply covering half the songs sets the other 33 songs' themes to [] (67 to 34) with only a printed warning.",
+  "3b. filter_chunks.py (mock): a truncated reply leaves the book file unchanged; 5 omitted chunks are set to keep=false with filter_missing=true (line 140). A later complete run sets keep=true but never removes filter_missing. No other script reads that field, so there is no visible effect.",
+  "3c. draft_inspiration.py (mock): --all makes 0 calls because no current song is eligible; a fixture song produced one draft file and the song file was unchanged. Works."
+ ],
+ "contradictions": [
+  "HE-6 (03) says 64 of 76 song files contain '(Add lyrics here)'; 01, 02, 05, 06, 07 and 10 say 69. 69 is correct per the later counts.",
+  "04 'VERDICT UP FRONT' says the deterministic builders reproduce the committed output. Its own A1 says build_song_library.py output differs (100 to 107 songs), and 08 says build_scripture_library.py changes scripture.json (+14 -3). The statement holds only for build_library.py, build_playlists.py and build_moments.py.",
+  "04 lists extract_book.py on book 09 as working except keep/themes; 08 found lesson_title also reverts in 162 of 174 chunks.",
+  "Fix location for the remix and First Of All links: 02/06 say correct the songs data source, 06 naming data/library/library.json. build_library.py reads songs.json and writes library.json, so an edit to library.json is overwritten by the next build. The fix belongs in build_song_library.py:419 and songs.json, as 04 A2 says.",
+  "02-7 counts 14 unlinked pages, 06 counts 20 unreachable. Both hold: 14 have no inbound link, 6 more are linked only from those.",
+  "04 A1 lists nine songs missing from the released set, 02 lists 10 song pages without a songs_lite entry. Consistent: the tenth is be-still-rmx20250501, stored under another slug with the wrong video (A2).",
+  "01 calls MUS-3 the reason three recent songs lack links; 05 says this is not shown for the-new-has-come (added 2026-08-17).",
+  "Proposed fixes interact: removing empty sections from the song files (MUS-2) would remove the headings inline-edit.js needs for its Edit buttons, and edit_server.py returns 404 for a missing section. Hiding them in _layouts/music.html outside development avoids that. From reading the code, not tested.",
+  "Duplicate findings to merge when reporting: 02-1 = A2; 02-2 is part of A1; 02-3 = MUS-2 = HE-6; MUS-8 = 06 missed defect 1."
+ ]
+}
