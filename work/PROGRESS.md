@@ -17,7 +17,7 @@ import job; automate streaming links as much as possible.
 | # | Chunk | Status | Output |
 |---|---|---|---|
 | 01-03 | sources: apple, spotify, amazon-and-aggregators (workflow `wf_231736db-1bb`) | done | `streaming-links/01-` to `03-*-V01.md` |
-| 04 | verify-sources (workflow agent) | running | `streaming-links/04-verify-sources-V01.md` |
+| 04 | verify-sources (workflow agent) | done; no claim refuted | `streaming-links/04-verify-sources-V01.md` |
 
 ## Task: site-review
 
