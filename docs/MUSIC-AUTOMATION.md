@@ -148,19 +148,9 @@ lyrics: |
 
 ## Customization
 
-### Filtering Videos
+### Choosing Videos
 
-The script tries to detect music videos vs. other content. Edit `scripts/check_new_music.py` to customize:
-
-```python
-# Keywords that indicate a video IS music
-MUSIC_KEYWORDS = ['official', 'audio', 'music', ...]
-
-# Keywords that indicate a video is NOT music
-NON_MUSIC_KEYWORDS = ['vlog', 'tutorial', ...]
-```
-
-If your channel is music-only, you can simplify by changing `is_music_video()` to always return `True`.
+Every public video in the playlist becomes a song page. When several videos have the same title, only the longest is used. Private videos are skipped until they are public.
 
 ### Schedule
 
@@ -193,14 +183,11 @@ Make sure you've completed the setup steps above. The API key must be added as a
 
 The YouTube Data API has a daily quota (10,000 units). Each playlist fetch uses about 1-2 units per 50 videos. Normal usage (once daily) won't hit this limit, but if you run it many times manually, you might temporarily hit the quota.
 
-### Re-processing videos
+### Importing a video again
 
-To re-process all videos (e.g., after fixing a bug):
-
-1. Delete `.music-tracker.json`
-2. Run the workflow manually
-
-This will create entries for ALL videos in the playlist (not limited to 15 like RSS feeds).
+1. Delete the song page in `_music/`, if there is one
+2. Remove the video ID from `.music-tracker.json`
+3. Run the workflow manually
 
 ## Technical Notes
 

@@ -44,7 +44,7 @@ layout: default
               | remove: "[Verse 1]" | remove: "[Chorus]" | strip -%}
         {%- if heading == "Listen On" -%}
           <h2{{ halves[0] }}</h2>
-        {%- elsif text != "" -%}
+        {%- elsif text != "" or part contains "<img" or part contains "<iframe" -%}
           <h2{{ part }}
         {%- endif -%}
       {%- endfor -%}

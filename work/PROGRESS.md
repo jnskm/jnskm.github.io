@@ -8,8 +8,9 @@ import job; automate streaming links as much as possible.
 | # | Chunk | Status | Output |
 |---|---|---|---|
 | 01-10 | fixes (one commit each) | done | `site-fixes/00-fixes-record-V01.md` |
-| 11 | review-import-job (workflow agent) | running | `site-fixes/11-review-import-job-V01.md` |
-| 12 | review-public-site (workflow agent) | running | `site-fixes/12-review-public-site-V01.md` |
+| 11 | review-import-job (workflow agent) | done; no blocking defect | `site-fixes/11-review-import-job-V01.md` |
+| 12 | review-public-site (workflow agent) | done; no blocking defect | `site-fixes/12-review-public-site-V01.md` |
+| 14 | fixes from chunks 11 and 12 | done | commit `site-fixes 14` |
 | 13 | local tools (HE-7, A4 to A8) | not started | |
 
 ## Task: streaming-links

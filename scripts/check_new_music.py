@@ -415,7 +415,7 @@ def create_music_entry(video: dict) -> Path:
     display_title = clean_title(video['title'])
 
     # Generate a slug for the filename (use cleaned title)
-    slug = slugify(display_title, max_length=50)
+    slug = slugify(display_title, max_length=50) or video['video_id'].lower()
 
     # Parse the published date
     pub_date = datetime.now()

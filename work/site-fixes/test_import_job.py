@@ -48,4 +48,8 @@ os.environ.update(SPOTIFY_CLIENT_ID="i", SPOTIFY_CLIENT_SECRET="s"); seq = iter(
 sl.get_json = lambda *a, **k: next(seq); ok("Spotify: all pages read, duplicate titles and albums left out", sl.spotify_links() == {"rest": "u1", "rest in me": "u2"})
 sh = re.search(r'git commit -m .*', (R / ".github/workflows/check-new-music.yml").read_text()).group(0).replace("git commit -m", "printf %s")
 ok("a title is not run as shell code", "$(echo X)" in subprocess.run(["bash", "-c", sh], env={"TITLES": '`id` $(echo X) "q"'}, capture_output=True, text=True).stdout)
+U = "https://m/1"; f = '---\ntitle: "S"\n# part ---\nyoutube: "x"\n---\nbody\n---\nmore\n'
+ok("set_link: '---' in a comment and in the body", sl.set_link(f, "spotify", U) == f.replace('"x"\n', f'"x"\nspotify: "{U}"\n'))
+ok("set_link: page without front matter is unchanged", sl.set_link("youtube: x\n", "spotify", U) == "youtube: x\n")
+d, code, tr, *_ = run([vid(A, "🎵🎵")]); ok("emoji-only title gets a file name", (d / "_music" / f"{A.lower()}.md").exists())
 print("failures:", fails); sys.exit(bool(fails))

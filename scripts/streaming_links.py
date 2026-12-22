@@ -41,6 +41,8 @@ def unique(pairs):
 def apple_links():
     q = urlencode({"id": APPLE_ARTIST, "entity": "album", "limit": 200, "country": "us"})
     rows = get_json(f"https://itunes.apple.com/lookup?{q}")["results"]
+    if len(rows) >= 200:
+        print("::warning::apple_music: the 200-result limit is reached; some singles may be missing")
     return unique((re.sub(r" - Single$", "", a["collectionName"]), a["collectionViewUrl"].split("?")[0])
                   for a in rows if a.get("wrapperType") == "collection"
                   and a.get("artistId") == APPLE_ARTIST and a.get("trackCount") == 1)
@@ -63,14 +65,17 @@ def spotify_links():
 
 def set_link(text, field, url):
     """Write `field: "url"` in the front matter if the field is empty or absent."""
-    head, front, body = text.split("---\n", 2)
+    parts = re.match(r"(---[ \t]*\n)(.*?\n)(---[ \t]*(?:\n.*)?)\Z", text, re.S)
+    if not parts:  # no front matter
+        return text
+    head, front, body = parts.groups()
     line = f'{field}: "{url}"'
     current = re.search(rf"^{field}:[ \t]*(.*)$", front, re.M)
     if not current:
         front += line + "\n"
     elif current.group(1).strip() in ("", '""', "''"):
         front = front[:current.start()] + line + front[current.end():]
-    return "---\n".join((head, front, body))
+    return head + front + body
 
 
 def fill_links(dry_run=False):
