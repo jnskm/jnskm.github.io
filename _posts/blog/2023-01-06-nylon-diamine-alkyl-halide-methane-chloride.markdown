@@ -8,9 +8,9 @@ Background:
 
 Nylon is made through a process called polymerization, which involves the linking together of many small molecules called monomers to form long chains of polymer. The monomers used to make nylon are called diamines and dicarboxylic acids.
 
-A <a href="2023-01-06-nylon-diamine.markdown">diamine</a> is a type of organic compound that contains two amino groups (-NH2) bonded to a single carbon atom. Diamines are used as monomers in the production of nylon and other polyamides. They can be synthesized from a variety of starting materials, including alkyl halides, alkyl sulfates, and aryl halides.
+A <a href="/synthetic/materials/blog/2023/01/06/nylon-diamine.html">diamine</a> is a type of organic compound that contains two amino groups (-NH2) bonded to a single carbon atom. Diamines are used as monomers in the production of nylon and other polyamides. They can be synthesized from a variety of starting materials, including alkyl halides, alkyl sulfates, and aryl halides.
 
-An <a href="2023-01-06-nylon-diamine-alkyl-halide">alkyl halide</a> is an organic compound that contains a halogen atom bonded to an alkyl group (a chain of carbon atoms bonded to one another). Alkyl halides are classified based on the size of the alkyl group and the type of halogen atom present. Some common alkyl halides include <a href="#methane-chloride">methane chloride</a> (chloromethane), ethyl chloride (chloroethane), and t-butyl chloride (chlorotert-butane).
+An <a href="/synthetic/materials/blog/2023/01/06/nylon-diamine-alkyl-halide.html">alkyl halide</a> is an organic compound that contains a halogen atom bonded to an alkyl group (a chain of carbon atoms bonded to one another). Alkyl halides are classified based on the size of the alkyl group and the type of halogen atom present. Some common alkyl halides include <a href="#methane-chloride">methane chloride</a> (chloromethane), ethyl chloride (chloroethane), and t-butyl chloride (chlorotert-butane).
 
 <h2 id="methane-chloride">What is methane chloride?</h2>
 
