@@ -89,7 +89,7 @@ def compress_image(image_path, resize_width: nil, resize_height: nil)
       image_response = http.request(download_request)
     end
     
-    if image_response.code == '200'
+    if image_response.code == '200' && !image_response.body.to_s.empty?
       # Back up the original under a name that is free or already holds the same bytes
       backup_path = "#{image_path}.backup"
       number = 1
@@ -140,17 +140,20 @@ end
 # Main execution
 if ARGV.length > 0
   # Compress specific file(s) provided as arguments
+  all_compressed = true
   ARGV.each do |file_path|
     # Determine if this is a book or album cover based on path
     if file_path.include?('/books/')
-      compress_image(file_path, resize_width: 300, resize_height: 450)
+      ok = compress_image(file_path, resize_width: 300, resize_height: 450)
     elsif file_path.include?('/music/')
-      compress_image(file_path, resize_width: 300, resize_height: 300)  # Square 1:1 aspect ratio
+      ok = compress_image(file_path, resize_width: 300, resize_height: 300)  # Square 1:1 aspect ratio
     else
       # No resize for other images
-      compress_image(file_path)
+      ok = compress_image(file_path)
     end
+    all_compressed &&= ok
   end
+  exit(all_compressed ? 0 : 1)  # the pre-commit hook stages an image only after exit status 0
 else
   # Compress all images in assets/images/books/ and assets/images/music/
   books_dir = File.join(__dir__, '..', 'assets', 'images', 'books')

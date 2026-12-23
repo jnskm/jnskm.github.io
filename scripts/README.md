@@ -40,7 +40,7 @@ nohup ruby scripts/watch_images.rb > /dev/null 2>&1 &
 ```
 
 **How it works:**
-- Watches the `assets/images/books/` directory
+- Watches `assets/images/books/` (covers resized to 300x450) and `assets/images/music/` (300x300)
 - Automatically compresses images when they're added or modified
 - Runs continuously until you stop it (Ctrl+C)
 
@@ -78,7 +78,7 @@ If you prefer to compress images manually (or the automatic methods aren't runni
 ### Ruby Script (Recommended)
 
 ```bash
-# Compress all images in assets/images/books/
+# Compress all images in assets/images/books/ (300x450) and assets/images/music/ (300x300)
 ruby scripts/compress_images.rb
 
 # Compress specific image(s)

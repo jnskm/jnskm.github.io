@@ -13,8 +13,9 @@ WATCH_DIRS = [
 ]
 COMPRESS_SCRIPT = File.join(__dir__, 'compress_images.rb')
 
-# Track processed files to avoid re-processing
-processed_files = {}
+# Modification time of each image when it was last compressed, or when the watcher started
+processed_files = WATCH_DIRS.flat_map { |dir| Dir.glob(File.join(dir, '*.{jpg,jpeg,png,webp}')) }
+                            .to_h { |path| [path, File.mtime(path)] }
 
 puts "Watching for new/modified images in:"
 WATCH_DIRS.each { |dir| puts "  - #{dir}" }
@@ -60,16 +61,13 @@ loop do
         mtime = File.mtime(image_path)
         file_key = image_path
         
-        # Process if new file or modified since last check
-        if !processed_files[file_key] || processed_files[file_key] < mtime
-          # First sight of a file: only if saved in the last 5 seconds. Later saves: always.
-          if processed_files[file_key] || (Time.now - mtime) < 5
-            puts "[#{Time.now.strftime('%H:%M:%S')}] Detected: #{File.basename(image_path)}"
-            compress_single_image(image_path, COMPRESS_SCRIPT)
-            # compress_images.rb keeps the mtime, so only a new save differs from this value
-            processed_files[file_key] = mtime
-            puts ""
-          end
+        # Process a new file, or one saved since it was last compressed
+        if processed_files[file_key] != mtime
+          puts "[#{Time.now.strftime('%H:%M:%S')}] Detected: #{File.basename(image_path)}"
+          compress_single_image(image_path, COMPRESS_SCRIPT)
+          # compress_images.rb keeps the mtime, so only a new save differs from this value
+          processed_files[file_key] = mtime
+          puts ""
         end
       end
     end

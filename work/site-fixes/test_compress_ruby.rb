@@ -8,7 +8,7 @@ if ENV['MOCK_LOG'] # loaded with -r into the script processes: no network is use
       File.write(ENV['RESAVE'], 'NEWER') if ENV['RESAVE'] && !File.exist?(ENV['RESAVE'] + '.once') && File.write(ENV['RESAVE'] + '.once', '')
       return reply.new('201', { output: { url: 'https://api.tinify.com/output/x' } }.to_json) if req.path == '/shrink'
       return reply.new(ENV.fetch('RESIZE_CODE', '200'), 'RESIZED') if req.method == 'POST'
-      reply.new('200', 'SMALL')
+      reply.new('200', ENV['EMPTY'] ? '' : 'SMALL')
     end
   end)
 end
@@ -33,6 +33,8 @@ Dir.mktmpdir do |t|
   check("each original kept once: #{saved}", saved == %w[ORIG1 ORIG2 ORIG3])
   File.write(img, 'ORIG4'); File.chmod(0o640, img); before = File.stat(img); run.(img)
   check('mode and mtime are kept', [File.stat(img).mode, File.stat(img).mtime] == [before.mode, before.mtime])
+  File.write(img, 'ORIG5'); env['EMPTY'] = '1'
+  check('empty reply: image kept, exit status 1', run.(img, '500') == false && File.read(img) == 'ORIG5'); env.delete('EMPTY')
   b = "#{books}/b.jpg"; env['RESAVE'] = b
   File.write(b, 'FIRST'); run.(b)
   check('save during compression is kept', File.read(b) == 'NEWER')
@@ -47,6 +49,9 @@ Dir.mktmpdir do |t|
     end
     File.delete("#{b}.once"); File.write(b, 'FIRST'); sleep 8
     check('watcher compresses a save made during compression', File.read(b) == 'SMALL' && Dir["#{b}*.backup"].any? { |f| File.read(f) == 'NEWER' })
+    many = (1..3).map { |n| "#{books}/m#{n}.jpg" }
+    many.each { |f| File.write(f, 'MANY'); File.utime(Time.now - 60, Time.now - 60, f) }; sleep 6
+    check('watcher compresses new files with an older mtime', many.all? { |f| File.read(f) == 'SMALL' })
   ensure
     Process.kill('TERM', pid); Process.wait(pid)
   end

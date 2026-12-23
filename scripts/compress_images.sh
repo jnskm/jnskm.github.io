@@ -47,16 +47,17 @@ compress_image() {
     if [ -n "$output_url" ]; then
       # Download compressed image
       tmp="${image_path}.new.backup"
-      download_code=$(curl -s -w '%{http_code}' --user "api:$TINYPNG_API_KEY" "$output_url" -o "$tmp")
-      if [ "$download_code" != 200 ] || [ ! -s "$tmp" ]; then
+      # curl also fails when the connection ends before the whole image has arrived
+      if ! download_code=$(curl -s -w '%{http_code}' --user "api:$TINYPNG_API_KEY" "$output_url" -o "$tmp") ||
+        [ "$download_code" != 200 ] || [ ! -s "$tmp" ]; then
         echo "  ✗ Error: download failed; image not changed"
         rm -f "$tmp"; return 1
       fi
+      chmod "$(stat -f%Lp "$image_path" 2>/dev/null || stat -c%a "$image_path")" "$tmp"
       if ! cmp -s "$image_path" "$backup_path"; then
         echo "  ✗ The image was saved again during compression; not replaced"
         rm -f "$tmp"; return 1
       fi
-      chmod "$(stat -f%Lp "$image_path" 2>/dev/null || stat -c%a "$image_path")" "$tmp"
       mv "$tmp" "$image_path" || { echo "  ✗ Error: could not replace the image"; rm -f "$tmp"; return 1; }
       
       # Calculate savings

@@ -24,7 +24,7 @@ if [ -z "$TINYPNG_API_KEY" ]; then
   # Put the key line last in .env and keep all other lines. "export" passes the key to Ruby.
   touch .env && new_env=$(mktemp) || exit 1
   trap 'rm -f "$new_env"' EXIT
-  awk '!/^[[:space:]]*(export[[:space:]]+)?TINYPNG_API_KEY=/' .env > "$new_env" &&
+  LC_ALL=C awk '!/^[[:space:]]*(export[[:space:]]+)?TINYPNG_API_KEY=/' .env > "$new_env" &&
     echo "export TINYPNG_API_KEY=$api_key" >> "$new_env" &&
     cat "$new_env" > .env || { echo "Error: could not update .env"; exit 1; }
   echo ""
