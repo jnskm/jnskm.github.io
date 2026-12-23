@@ -8,7 +8,7 @@ cat > "$T/bin/curl" <<'MOCK'
 #!/bin/bash
 o=; w=; while [ $# -gt 0 ]; do case $1 in -o) o=$2; shift;; -w) w=1; shift;; esac; shift; done
 if [ -z "$o" ]; then [ "$MODE" = shrinkfail ] && { printf 'no\n401'; exit; }; printf '{"url":"http://mock/o"}\n201'; exit; fi
-c=200; b=small; [ "$MODE" = dlfail ] && { c=500; b=ERR; }
+c=200; b=small; [ "$MODE" = resave ] && echo newer > "$IMG"; [ "$MODE" = dlfail ] && { c=500; b=ERR; }
 echo $b > "$o"; [ -z "$w" ] || printf $c
 MOCK
 chmod +x "$T/bin/curl"; export PATH="$T/bin:$PATH" TINYPNG_API_KEY=dummy
@@ -23,13 +23,16 @@ run shrinkfail "$img"; check failed-shrink-keeps-backup '[ "$(cat "$img.backup")
 echo older > "$img.backup"; run ok "$img"
 check file-argument-replaces-image '[ $rc = 0 ] && [ "$(cat "$img")" = small ]'
 check backup-not-overwritten '[ "$(cat "$img.backup")" = older ] && [ "$(cat "$img.2.backup")" = original ]'
+echo original > "$img"; export IMG="$img"; run resave "$img"; check save-during-compression-kept '[ $rc != 0 ] && [ "$(cat "$img")" = newer ]'
 echo original > "$img"; run ok; check no-argument-run '[ "$(cat "$img")" = small ]'
 cd "$T/s" || exit 1
 printf 'A=1\nexport TINYPNG_API_KEY=old\n\nB=2\n' > .env
-printf 'A=1\nexport TINYPNG_API_KEY=new&key\n\nB=2\n' > want
-out=$(echo 'new&key' | env -u TINYPNG_API_KEY /bin/bash "$src/setup_local_compression.sh")
+printf 'A=1\n\nB=2\nexport TINYPNG_API_KEY=newkey\n' > want
+out=$(echo 'newkey' | env -u TINYPNG_API_KEY /bin/bash "$src/setup_local_compression.sh")
 check env-other-lines-kept 'cmp -s .env want'
 check no-hook-no-claim '[[ $out != *scripts/pre-commit* && $out != *"automatically"* ]]'
+echo 'bad key$' | env -u TINYPNG_API_KEY /bin/bash "$src/setup_local_compression.sh" >/dev/null
+check bad-key-changes-nothing 'cmp -s .env want'
 touch .git/hooks/pre-commit; chmod +x .git/hooks/pre-commit
 out=$(/bin/bash "$src/setup_local_compression.sh"); check hook-claim '[[ $out == *"automatically compressed"* ]]'
 check readme-no-env-overwrite '! grep -Eq "(^|[^>])>[[:space:]]*\.env" "$src/README.md"'

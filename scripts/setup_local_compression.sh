@@ -16,11 +16,17 @@ if [ -z "$TINYPNG_API_KEY" ]; then
     exit 1
   fi
   
-  # Add to .env file
+  if [[ "$api_key" =~ [^A-Za-z0-9_-] ]]; then
+    echo "Error: the key may contain only letters, digits, - and _"
+    exit 1
+  fi
+  
+  # Put the key line last in .env and keep all other lines. "export" passes the key to Ruby.
   touch .env && new_env=$(mktemp) || exit 1
-  KEY="$api_key" awk '/^[[:space:]]*(export[[:space:]]+)?TINYPNG_API_KEY=/ { $0 = substr($0, 1, index($0, "=")) ENVIRON["KEY"]; found = 1 } { print }
-    END { if (!found) print "TINYPNG_API_KEY=" ENVIRON["KEY"] }' .env > "$new_env" && cat "$new_env" > .env || exit 1
-  rm -f "$new_env"
+  trap 'rm -f "$new_env"' EXIT
+  awk '!/^[[:space:]]*(export[[:space:]]+)?TINYPNG_API_KEY=/' .env > "$new_env" &&
+    echo "export TINYPNG_API_KEY=$api_key" >> "$new_env" &&
+    cat "$new_env" > .env || { echo "Error: could not update .env"; exit 1; }
   echo ""
   echo "✅ API key saved to .env file"
   echo ""

@@ -10,7 +10,7 @@ You have two options for automatic compression on your local machine:
 Automatically compresses images when you commit them to git.
 
 **Setup:**
-1. The pre-commit hook is already installed at `.git/hooks/pre-commit`
+1. The hook is `.git/hooks/pre-commit`. It is not in git, so a new clone does not have it
 2. Just set your API key: `export TINYPNG_API_KEY='your-api-key'`
 3. That's it! Images will be compressed automatically when you commit.
 
@@ -67,7 +67,7 @@ kill <process-id>
    
    Or add it to a `.env` file in the project root:
    ```bash
-   printf '\nTINYPNG_API_KEY=your-api-key-here\n' >> .env
+   printf '\nexport TINYPNG_API_KEY=your-api-key-here\n' >> .env
    source .env
    ```
 
