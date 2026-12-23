@@ -11,7 +11,8 @@ python3 scripts/edit_server.py &
 EDIT_PID=$!
 JEKYLL_PID=
 # A saved process id can be reused after its process ends; signal only our own running jobs.
-running() { [ -n "$1" ] && jobs -pr | grep -qx "$1"; }
+# Not grep -q: it can exit before jobs has written everything, and pipefail then reports a failure.
+running() { [ -n "$1" ] && jobs -pr | grep -x "$1" >/dev/null; }
 stop_all() {
   trap '' INT TERM HUP QUIT
   if running "$EDIT_PID"; then kill "$EDIT_PID" 2>/dev/null || true; fi

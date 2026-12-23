@@ -39,9 +39,10 @@ Dir.mktmpdir do |t|
   File.write(b, 'FIRST'); run.(b)
   check('save during compression is kept', File.read(b) == 'NEWER')
   File.delete(b) # .once stays, so the a.jpg phase below has no simulated second save
-  File.delete(img); File.write(log, '')
+  File.delete(img); File.write(log, ''); File.symlink('missing', "#{books}/broken.jpg")
   pid = spawn(env.merge('RESIZE_CODE' => '500'), RbConfig.ruby, "#{t}/scripts/watch_images.rb", out: File::NULL)
   begin
+    sleep 1; File.delete("#{books}/broken.jpg") # the watcher must have started despite the broken link
     [1, 2].each do |n|
       sleep 1; File.write(img, "SAVE#{n}"); sleep 8
       count = File.read(log).scan('/shrink').size

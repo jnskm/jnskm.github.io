@@ -15,6 +15,7 @@ COMPRESS_SCRIPT = File.join(__dir__, 'compress_images.rb')
 
 # Modification time of each image when it was last compressed, or when the watcher started
 processed_files = WATCH_DIRS.flat_map { |dir| Dir.glob(File.join(dir, '*.{jpg,jpeg,png,webp}')) }
+                            .select { |path| File.exist?(path) } # a broken link has no mtime
                             .to_h { |path| [path, File.mtime(path)] }
 
 puts "Watching for new/modified images in:"
