@@ -96,12 +96,17 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
 
+    def _bad_host(self) -> bool:  # DNS rebinding sends another Host name
+        return self.headers.get("Host") not in {f"127.0.0.1:{PORT}", f"localhost:{PORT}"}
+
     def do_OPTIONS(self):
         self.send_response(204)
         self._cors()
         self.end_headers()
 
     def do_GET(self):
+        if self._bad_host():
+            return self._json(403, {"error": "forbidden"})
         parsed = urlparse(self.path)
         if parsed.path != "/api/section":
             return self._json(404, {"error": "not found"})
@@ -119,6 +124,10 @@ class Handler(BaseHTTPRequestHandler):
         self._json(200, {"content": content})
 
     def do_POST(self):
+        if self._bad_host() or self.headers.get("Origin") not in ALLOWED_ORIGINS:
+            return self._json(403, {"error": "forbidden"})
+        if self.headers.get_content_type() != "application/json":
+            return self._json(415, {"error": "Content-Type must be application/json"})
         if urlparse(self.path).path != "/api/section":
             return self._json(404, {"error": "not found"})
         try:
@@ -126,6 +135,8 @@ class Handler(BaseHTTPRequestHandler):
             data = json.loads(self.rfile.read(length).decode("utf-8"))
         except (ValueError, json.JSONDecodeError):
             return self._json(400, {"error": "bad JSON"})
+        if not isinstance(data, dict):
+            return self._json(400, {"error": "JSON body must be an object"})
         slug = data.get("slug", "")
         section = data.get("section", "")
         content = data.get("content", "")

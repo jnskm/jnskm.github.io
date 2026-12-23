@@ -9,6 +9,12 @@ cd "$(dirname "$0")/.."
 # pages by writing _music/*.md). Stops automatically when this script exits.
 python3 scripts/edit_server.py &
 EDIT_PID=$!
-trap 'kill "$EDIT_PID" 2>/dev/null || true' EXIT
+JEKYLL_PID=
+trap 'kill "$EDIT_PID" $JEKYLL_PID 2>/dev/null || true; wait' EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM HUP
 
-exec ruby -S bundle exec jekyll serve --host 127.0.0.1 --port 4000 --watch --livereload "$@"
+# Not exec: exec discards the traps, which left the writer running.
+ruby -S bundle exec jekyll serve --host 127.0.0.1 --port 4000 --watch --livereload "$@" &
+JEKYLL_PID=$!
+wait "$JEKYLL_PID"
