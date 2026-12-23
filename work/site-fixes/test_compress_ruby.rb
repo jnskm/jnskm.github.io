@@ -5,6 +5,7 @@ if ENV['MOCK_LOG'] # loaded with -r into the script processes: no network is use
     def request(req)
       File.write(ENV['MOCK_LOG'], "#{req.method} #{req.path}\n", mode: 'a')
       reply = Struct.new(:code, :body)
+      File.write(ENV['RESAVE'], 'NEWER') if ENV['RESAVE'] && !File.exist?(ENV['RESAVE'] + '.once') && File.write(ENV['RESAVE'] + '.once', '')
       return reply.new('201', { output: { url: 'https://api.tinify.com/output/x' } }.to_json) if req.path == '/shrink'
       return reply.new(ENV.fetch('RESIZE_CODE', '200'), 'RESIZED') if req.method == 'POST'
       reply.new('200', 'SMALL')
@@ -30,6 +31,12 @@ Dir.mktmpdir do |t|
   File.write(img, 'ORIG3'); run.(img, '500'); File.write(img, 'ORIG1'); run.(img, '500')
   saved = Dir["#{img}*.backup"].map { |f| File.read(f) }.sort
   check("each original kept once: #{saved}", saved == %w[ORIG1 ORIG2 ORIG3])
+  File.write(img, 'ORIG4'); File.chmod(0o640, img); before = File.stat(img); run.(img)
+  check('mode and mtime are kept', [File.stat(img).mode, File.stat(img).mtime] == [before.mode, before.mtime])
+  b = "#{books}/b.jpg"; env['RESAVE'] = b
+  File.write(b, 'FIRST'); run.(b)
+  check('save during compression is kept', File.read(b) == 'NEWER')
+  File.delete(b) # .once stays, so the a.jpg phase below has no simulated second save
   File.delete(img); File.write(log, '')
   pid = spawn(env.merge('RESIZE_CODE' => '500'), RbConfig.ruby, "#{t}/scripts/watch_images.rb", out: File::NULL)
   begin
@@ -38,6 +45,8 @@ Dir.mktmpdir do |t|
       count = File.read(log).scan('/shrink').size
       check("watcher: #{n} save(s), #{count} compression(s)", count == n)
     end
+    File.delete("#{b}.once"); File.write(b, 'FIRST'); sleep 8
+    check('watcher compresses a save made during compression', File.read(b) == 'SMALL' && Dir["#{b}*.backup"].any? { |f| File.read(f) == 'NEWER' })
   ensure
     Process.kill('TERM', pid); Process.wait(pid)
   end

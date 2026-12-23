@@ -62,12 +62,12 @@ loop do
         
         # Process if new file or modified since last check
         if !processed_files[file_key] || processed_files[file_key] < mtime
-          # Only process if modified in the last 5 seconds (to catch new saves)
-          if (Time.now - mtime) < 5
+          # First sight of a file: only if saved in the last 5 seconds. Later saves: always.
+          if processed_files[file_key] || (Time.now - mtime) < 5
             puts "[#{Time.now.strftime('%H:%M:%S')}] Detected: #{File.basename(image_path)}"
             compress_single_image(image_path, COMPRESS_SCRIPT)
-            # Record the mtime after compression, so the script's own write is not detected
-            processed_files[file_key] = File.mtime(image_path)
+            # compress_images.rb keeps the mtime, so only a new save differs from this value
+            processed_files[file_key] = mtime
             puts ""
           end
         end

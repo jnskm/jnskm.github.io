@@ -53,7 +53,7 @@ def compress_image(image_path, resize_width: nil, resize_height: nil)
     result = JSON.parse(response.body)
     output_url = result['output']['url']
     
-    resized = nil
+    image_response = nil
     
     # Apply resize if requested (for book/album covers)
     if resize_width && resize_height
@@ -75,32 +75,42 @@ def compress_image(image_path, resize_width: nil, resize_height: nil)
       
       resize_response = resize_http.request(resize_request)
       if resize_response.code == '200'
-        resized = resize_response  # the reply body is the resized image
+        image_response = resize_response  # the reply body is the resized image
       else
         puts "  ⚠ Warning: Resize failed (#{resize_response.code}): #{resize_response.body}"
         puts "  Using compressed image without resize"
       end
     end
     
-    # Download the compressed (and optionally resized) image
-    download_response = resized
-    unless download_response
+    # Without a resized image, download the compressed one
+    unless image_response
       download_request = Net::HTTP::Get.new(URI(output_url).path)
       download_request.basic_auth('api', TINYPNG_API_KEY)
-      download_response = http.request(download_request)
+      image_response = http.request(download_request)
     end
     
-    if download_response.code == '200'
-      # Create backup of original
+    if image_response.code == '200'
+      # Back up the original under a name that is free or already holds the same bytes
       backup_path = "#{image_path}.backup"
       number = 1
-      while File.exist?(backup_path) && !FileUtils.identical?(backup_path, image_path)
+      while File.exist?(backup_path) && File.binread(backup_path) != image_data
         backup_path = "#{image_path}.#{number += 1}.backup"
       end
-      FileUtils.cp(image_path, backup_path) unless File.exist?(backup_path)
+      File.binwrite(backup_path, image_data)
       
-      # Replace original with compressed version
-      File.binwrite(image_path, download_response.body)
+      # Replace the original in one step. The new file keeps the original's mode and
+      # modification time, so watch_images.rb detects only later saves by the user.
+      original = File.stat(image_path)
+      new_path = "#{image_path}.new.backup"
+      File.binwrite(new_path, image_response.body)
+      File.chmod(original.mode, new_path)
+      File.utime(original.atime, original.mtime, new_path)
+      if File.binread(image_path) != image_data
+        FileUtils.rm(new_path)
+        puts "  ✗ The image was saved again during compression; not replaced"
+        return false
+      end
+      File.rename(new_path, image_path)
       
       # Get file sizes
       original_size = File.size(backup_path)
@@ -115,7 +125,7 @@ def compress_image(image_path, resize_width: nil, resize_height: nil)
       
       return true
     else
-      puts "  ✗ Error downloading compressed image: #{download_response.code}"
+      puts "  ✗ Error downloading compressed image: #{image_response.code}"
       return false
     end
   else

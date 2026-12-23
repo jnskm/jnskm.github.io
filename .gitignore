@@ -34,3 +34,6 @@ work/**/*.jsonl.gz
 # repository is public and the GitHub Pages build rejects links that point outside it.
 .claude/memory/team/007
 .claude/memory/proposals
+
+# Originals and temporary files kept by the image compression scripts.
+*.backup
