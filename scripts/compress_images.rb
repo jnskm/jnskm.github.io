@@ -53,6 +53,8 @@ def compress_image(image_path, resize_width: nil, resize_height: nil)
     result = JSON.parse(response.body)
     output_url = result['output']['url']
     
+    resized = nil
+    
     # Apply resize if requested (for book/album covers)
     if resize_width && resize_height
       # For resizing, we need to make a POST request to the output URL
@@ -73,7 +75,7 @@ def compress_image(image_path, resize_width: nil, resize_height: nil)
       
       resize_response = resize_http.request(resize_request)
       if resize_response.code == '200'
-        output_url = JSON.parse(resize_response.body)['output']['url']
+        resized = resize_response  # the reply body is the resized image
       else
         puts "  ⚠ Warning: Resize failed (#{resize_response.code}): #{resize_response.body}"
         puts "  Using compressed image without resize"
@@ -81,16 +83,21 @@ def compress_image(image_path, resize_width: nil, resize_height: nil)
     end
     
     # Download the compressed (and optionally resized) image
-    download_uri = URI(output_url)
-    download_request = Net::HTTP::Get.new(download_uri.path)
-    download_request.basic_auth('api', TINYPNG_API_KEY)
-    
-    download_response = http.request(download_request)
+    download_response = resized
+    unless download_response
+      download_request = Net::HTTP::Get.new(URI(output_url).path)
+      download_request.basic_auth('api', TINYPNG_API_KEY)
+      download_response = http.request(download_request)
+    end
     
     if download_response.code == '200'
       # Create backup of original
       backup_path = "#{image_path}.backup"
-      FileUtils.cp(image_path, backup_path)
+      number = 1
+      while File.exist?(backup_path) && !FileUtils.identical?(backup_path, image_path)
+        backup_path = "#{image_path}.#{number += 1}.backup"
+      end
+      FileUtils.cp(image_path, backup_path) unless File.exist?(backup_path)
       
       # Replace original with compressed version
       File.binwrite(image_path, download_response.body)

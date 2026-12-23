@@ -66,7 +66,8 @@ loop do
           if (Time.now - mtime) < 5
             puts "[#{Time.now.strftime('%H:%M:%S')}] Detected: #{File.basename(image_path)}"
             compress_single_image(image_path, COMPRESS_SCRIPT)
-            processed_files[file_key] = mtime
+            # Record the mtime after compression, so the script's own write is not detected
+            processed_files[file_key] = File.mtime(image_path)
             puts ""
           end
         end

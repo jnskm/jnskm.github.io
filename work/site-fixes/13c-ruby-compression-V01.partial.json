@@ -1,0 +1,15 @@
+{
+ "summary": "Contract 13c items 1 to 4 implemented; 24 changed lines in the two scripts, test file 45 lines. New code: 6 of 6 checks pass. cca2280: 4 fail, 2 pass. Not committed.",
+ "files_changed": [
+  "scripts/compress_images.rb",
+  "scripts/watch_images.rb",
+  "work/site-fixes/test_compress_ruby.rb"
+ ],
+ "tests_run": "new: 6/6 pass; cca2280: 4 fail, 2 pass",
+ "limits": [
+  "No call to the real TinyPNG service; the reply shapes are mocked.",
+  "A save made while the compressor is running on the same file is not handled by the watcher: the recorded mtime is read after the run. The compressor also writes over such a save if it lands before the write (this overwrite exists at cca2280).",
+  "compress_images.rb exits 0 when a file fails (unchanged), so the watcher cannot tell success from failure.",
+  "An existing backup with identical content is reused, not duplicated."
+ ]
+}
