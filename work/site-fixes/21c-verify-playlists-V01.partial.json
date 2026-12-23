@@ -1,0 +1,73 @@
+{
+  "verdict": "All claims hold for commits 81b1ff5 (18) and 42f58ef (19), with one qualification: 'released' means is_released in songs.json (76 songs). The Music page lists 77 songs; 'Exactly As You Are' is marked unreleased there and is in no playlist, before and after this change. No blocking defect. Two low-impact defects come from the change: the drawing-near description still names trust and love, and the Music page now has h2 headings without an h1.",
+  "claims": [
+    {
+      "claim": "Only the drawing-near playlist changed: 60 to 15 songs, themes trusting and loved removed",
+      "holds": true,
+      "evidence": "Compared a231afe with HEAD in all three JSON files: 7 playlists identical; drawing-near differs only in themes_include, song_slugs, song_count (60 to 15); the 15 are a subset of the 60. Manifest diff is one line. An independent recomputation of all 8 playlists from manifest and songs.json gives the same song sets."
+    },
+    {
+      "claim": "Every released song is still in at least one playlist",
+      "holds": true,
+      "evidence": "76 of 76 songs with is_released true are in 1 to 3 playlists. By the Music page's list, 76 of 77 are covered; exactly-as-you-are is the exception (is_released false, no themes)."
+    },
+    {
+      "claim": "Rerunning the three build scripts reproduces the committed files apart from timestamps",
+      "holds": true,
+      "evidence": "All three exited 0 in a clone; git diff showed one changed line, built_at in data/library/library.json."
+    },
+    {
+      "claim": "Homepage Stay a Moment data and results are unchanged",
+      "holds": true,
+      "evidence": "moments.json and index.html built from a231afe and HEAD are byte-identical, and identical to jnskm.com. Chrome: 8 feelings x 3 fixed random values gave identical result HTML in 24 of 24, with the expected song and no page errors."
+    },
+    {
+      "claim": "Built Music page links to all 8 playlist pages and the links open",
+      "holds": true,
+      "evidence": "Clicked all 8 links at 360 and 1366 px: each opened the matching page with the right h1 and song count (14, 18, 11, 11, 9, 34, 27, 15), no HTTP or script errors, no horizontal overflow."
+    },
+    {
+      "claim": "Song list is the same as on https://jnskm.com/music/",
+      "holds": true,
+      "evidence": "77 songs on each; date, URL, title and order identical."
+    },
+    {
+      "claim": "Heading order and accessible names",
+      "holds": true,
+      "evidence": "Headings are h2 Playlists, h2 Songs; no skipped level between them, but no h1 on the page. Chrome finds a list named Playlists (8 items) and a list named Songs (77 items). Every playlist link is found by its title. No duplicate ids."
+    }
+  ],
+  "defects": [
+    {
+      "location": "scripts/playlists_manifest.yml:65 (also _playlists/drawing-near.md, _data/playlists.json)",
+      "defect": "The drawing-near description reads 'Songs of surrender, trust, and love', but the playlist no longer selects by the themes trusting or loved.",
+      "is_true": "reproduced",
+      "matters": "Low. Visitors see this text; the songs are now chosen by surrendered, called, restored. Wording is the owner's decision.",
+      "introduced_by_change": true,
+      "suggested_fix": "Ask the owner whether to change the description, for example to name surrender, calling and restoration; then rerun build_playlists.py and build_library.py."
+    },
+    {
+      "location": "music.md:8",
+      "defect": "The Music page has two h2 headings and no h1.",
+      "is_true": "reproduced",
+      "matters": "Low. Screen reader users find no page-level heading. The live page has no headings at all, so the change improves navigation; the Books page also has an h2 and no h1.",
+      "introduced_by_change": true,
+      "suggested_fix": "Optional: add an h1 'Music' (visible or visually hidden) above Playlists."
+    },
+    {
+      "location": "data/library/songs.json:590",
+      "defect": "'Exactly As You Are' has a page on the site dated 2026-02-22 but is marked is_released false with no themes, so no playlist includes it.",
+      "is_true": "reproduced",
+      "matters": "Low to moderate. Visitors cannot find this song through any playlist. It was also in no playlist before the change.",
+      "introduced_by_change": false,
+      "suggested_fix": "After owner approval of themes, set is_released, streaming links and themes in songs.json, then rebuild."
+    }
+  ],
+  "not_checked": [
+    "Safari, Firefox and real screen readers (only headless Chrome's accessibility roles)",
+    "External streaming links on the playlist pages",
+    "Colour contrast, keyboard focus order and link underline colour",
+    "GitHub Pages' own build (built locally without Bundler through build.sh)",
+    "Whether the 15 songs suit the playlist theme; that is the owner's decision"
+  ]
+}

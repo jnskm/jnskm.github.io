@@ -1,0 +1,84 @@
+{
+ "verdict": "Three of the four claims hold: listed defects are corrected or named here as open, the browser editor still works, and existing subtitles are never changed. The bin/serve signal claim is false: a reused process id was signalled in a test. The listed defects are corrected except the missing socket timeout (13e, fourth defect) and part of 13h item 8 (test file layout). Separately, a lone surrogate character in a save request empties the song file; that behavior existed before these commits.",
+ "claims": [
+  {
+   "claim": "Each defect listed in 13e, 13f and 13h for these files is corrected or named as open",
+   "holds": true,
+   "evidence": "Corrected: SIGQUIT, second Ctrl-C and a Jekyll that ignores INT (committed test_edit_server.py, run by me: 8 of 8 pass; no own test); INT sent first, no SignalException backtrace with real Jekyll 4.3.4 on Ctrl-C and TERM after start; non-string slug/section and deep JSON give 400; negative or over-limit Content-Length gives 400; missing/non-string subtitle not stored; docstrings; needs_split used in both places; guide migration commands and the .env overwrite removed. Open: no socket timeout, so Content-Length larger than the body but at most 1,000,000 still blocks the thread and writes the file when the client closes; test_edit_server.py still has several statements on many lines (13h item 8)."
+  },
+  {
+   "claim": "The browser editor's requests still work, including content near 1,000,000 bytes and Korean text",
+   "holds": true,
+   "evidence": "Unmodified inline-edit.js logic (only the port changed) in headless Chrome from 127.0.0.1 and localhost: Korean, emoji, quotes and backslash saved exactly; body of exactly 1,000,000 bytes saved; 1,000,254 bytes showed 'Save failed (400).' and the file kept its length. Raw sockets: 999,999 and 1,000,000 bytes stored intact. The page was minimal HTML, not a Jekyll page. Exception: a lone surrogate, see defects."
+  },
+  {
+   "claim": "Stopping bin/serve never signals a process that it did not start",
+   "holds": false,
+   "evidence": "The writer exited at start because its port was in use. After 87 s its process id was reused by a test process that bin/serve did not start; TERM to bin/serve delivered signal 15 to that process. A trace of kill calls also shows INT, 0 and KILL sent to Jekyll's id after that process had ended."
+  },
+  {
+   "claim": "Existing subtitles are never changed",
+   "holds": true,
+   "evidence": "Copy of the 10 real book files, one key-less chunk added to each, mock reply with HACK for every title: all earlier chunks identical in 10 of 10, new chunk written in 10. Existing values null, '', 0, false, [] and Korean text unchanged. Unmodified data: no API call, no file change."
+  }
+ ],
+ "defects": [
+  {
+   "location": "bin/serve:15,18,20",
+   "defect": "stop_all signals saved process ids without checking that they are still its children. If the writer or Jekyll has already ended and the id was reused, another process of the same user is signalled.",
+   "is_true": "reproduced",
+   "matters": "Low probability, but the claim is false. The longest exposure is a writer that fails at start (port 4001 in use) while Jekyll runs for hours. The Jekyll exposure is the short time between its end and the kill calls.",
+   "introduced_by_change": true,
+   "suggested_fix": "Before each kill, check that the id is in the output of `jobs -pr`, and set JEKYLL_PID= after `wait` returns. The writer case existed before 20a; 20a added the KILL to Jekyll's id after it has ended."
+  },
+  {
+   "location": "scripts/edit_server.py:161",
+   "defect": "A POST whose content has a lone surrogate (JSON \\ud83d) empties the song file: write_text truncates the file, then encoding fails. The client gets no reply. The same code path can fail for Korean text when the locale is not UTF-8 (en_US.ISO8859-1: no reply, text not saved).",
+   "is_true": "reproduced",
+   "matters": "Medium effect, rare input: the whole song file becomes 0 bytes and uncommitted edits are lost. Whether normal typing in a browser can produce the input was not tested.",
+   "introduced_by_change": false,
+   "suggested_fix": "Encode first (new_text.encode('utf-8')), return 400 on UnicodeEncodeError, write to a temporary file and os.replace it. Pass encoding='utf-8' to read_text and write_text."
+  },
+  {
+   "location": "scripts/edit_server.py:140",
+   "defect": "No socket timeout: Content-Length 100 with a body 50 bytes shorter got no reply in 2 s, and the file was written after the client closed. Remaining part of the fourth 13e defect.",
+   "is_true": "reproduced",
+   "matters": "Low: only a client from an allowed origin and with a wrong length; browsers set the length themselves.",
+   "introduced_by_change": false,
+   "suggested_fix": "Set `timeout = 10` on Handler and return 400 when fewer than `length` bytes were read."
+  },
+  {
+   "location": "Gemfile.lock with bin/serve:30",
+   "defect": "bin/serve cannot start Jekyll with the Ruby 3.1.2 found first on this PATH: Bundler reports addressable-2.10.0 and public_suffix-7.0.5 not installed. The script then exits.",
+   "is_true": "reproduced",
+   "matters": "High for local use: the edit buttons depend on bin/serve. Tested with this session's PATH only. work/site-fixes/build.sh already records that this Ruby cannot install public_suffix 7.0.5.",
+   "introduced_by_change": false,
+   "suggested_fix": "Use a newer Ruby for bin/serve that can install the locked gems. This needs a decision by the owner."
+  },
+  {
+   "location": "scripts/split_lesson_titles.py:141-146",
+   "defect": "Two titles that differ only in dash or quote type share one lookup key, so both chunks get the last reply (tested with an em dash and an en dash).",
+   "is_true": "reproduced",
+   "matters": "Low: affects only new chunks, and needs two such titles in one run.",
+   "introduced_by_change": false,
+   "suggested_fix": "Look up the exact input first and use the normalized form only as a fallback."
+  },
+  {
+   "location": "work/site-fixes/test_edit_server.py",
+   "defect": "Several statements on one line in many places (13h item 8, second part) remain.",
+   "is_true": "read-only",
+   "matters": "Low: readability of a test file.",
+   "introduced_by_change": false,
+   "suggested_fix": "Split the lines when the file is next changed."
+  }
+ ],
+ "not_checked": [
+  "Ctrl-backslash, a second Ctrl-C and a Jekyll that does not stop were checked only with the committed tests, not with my own. HUP was only read in the code.",
+  "Real Jekyll was tested only after removing Gemfile.lock in the copy, so Jekyll 4.3.4 ran with locally installed gems.",
+  "Editing on a page built by Jekyll, livereload after a save, and browsers other than Chrome.",
+  "Ports were changed in the copies because port 4000 was not available.",
+  "The copies in jnskm.com/scripts were not run; that they still run comes from 13f.",
+  "The real Anthropic API was not called. An interrupted write of a book file was not tested.",
+  "The guide's other manual steps were not checked against the current site."
+ ]
+}
