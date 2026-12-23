@@ -5,7 +5,15 @@ permalink: /music/
 ---
 
 <div class="main-content">
-  <ul class="post-list">
+  <h2 id="playlists">Playlists</h2>
+  <ul class="post-list" aria-labelledby="playlists">
+    {% for playlist in site.data.playlists %}
+      <li><a class="post-title" href="{{ '/music/playlist/' | append: playlist.slug | append: '/' | relative_url }}">{{ playlist.title }}</a></li>
+    {% endfor %}
+  </ul>
+
+  <h2 id="songs">Songs</h2>
+  <ul class="post-list" aria-labelledby="songs">
     {% assign sorted_music = site.music | sort: "date" | reverse %}
     {% for track in sorted_music %}
       <li>

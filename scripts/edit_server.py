@@ -12,6 +12,8 @@ Jekyll's --watch rebuilds and livereload refreshes after each save.
 Hard-wired safety: binds to 127.0.0.1 only; only these body sections are
 editable; slug must be a bare kebab-case name of an existing song file. This
 is never part of the published site — it runs only next to your local server.
+Requests need a local Host; POST also needs an Origin from ALLOWED_ORIGINS and
+Content-Type application/json, so other websites cannot write files.
 """
 
 import json
@@ -23,6 +25,7 @@ from urllib.parse import urlparse, parse_qs
 REPO_ROOT = Path(__file__).parent.parent
 MUSIC_DIR = REPO_ROOT / "_music"
 HOST, PORT = "127.0.0.1", 4001
+MAX_BODY = 1_000_000  # bytes
 
 EDITABLE_SECTIONS = {"Bible Verse", "Inspiration", "Lyrics", "Listen On"}
 ALLOWED_ORIGINS = {"http://127.0.0.1:4000", "http://localhost:4000"}
@@ -80,6 +83,8 @@ def normalize_lyrics(lyrics: str) -> str:
 
 
 class Handler(BaseHTTPRequestHandler):
+    timeout = 10  # seconds; ends a request whose body is shorter than its Content-Length
+
     def _cors(self):
         origin = self.headers.get("Origin", "")
         if origin in ALLOWED_ORIGINS:
@@ -96,12 +101,17 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
 
+    def _bad_host(self) -> bool:  # DNS rebinding sends another Host name
+        return self.headers.get("Host") not in {f"127.0.0.1:{PORT}", f"localhost:{PORT}"}
+
     def do_OPTIONS(self):
         self.send_response(204)
         self._cors()
         self.end_headers()
 
     def do_GET(self):
+        if self._bad_host():
+            return self._json(403, {"error": "forbidden"})
         parsed = urlparse(self.path)
         if parsed.path != "/api/section":
             return self._json(404, {"error": "not found"})
@@ -113,36 +123,48 @@ class Handler(BaseHTTPRequestHandler):
         path = song_path(slug)
         if not path:
             return self._json(404, {"error": "unknown song"})
-        content = read_section(path.read_text(), section)
+        content = read_section(path.read_text(encoding="utf-8"), section)
         if content is None:
             return self._json(404, {"error": "section not found in file"})
         self._json(200, {"content": content})
 
     def do_POST(self):
+        if self._bad_host() or self.headers.get("Origin") not in ALLOWED_ORIGINS:
+            return self._json(403, {"error": "forbidden"})
+        if self.headers.get_content_type() != "application/json":
+            return self._json(415, {"error": "Content-Type must be application/json"})
         if urlparse(self.path).path != "/api/section":
             return self._json(404, {"error": "not found"})
         try:
             length = int(self.headers.get("Content-Length", "0"))
+            if not 0 <= length <= MAX_BODY:
+                return self._json(400, {"error": "bad Content-Length"})
             data = json.loads(self.rfile.read(length).decode("utf-8"))
-        except (ValueError, json.JSONDecodeError):
+        except (ValueError, RecursionError):
             return self._json(400, {"error": "bad JSON"})
+        if not isinstance(data, dict):
+            return self._json(400, {"error": "JSON body must be an object"})
         slug = data.get("slug", "")
         section = data.get("section", "")
         content = data.get("content", "")
+        if not all(isinstance(v, str) for v in (slug, section, content)):
+            return self._json(400, {"error": "slug, section and content must be strings"})
         if section not in EDITABLE_SECTIONS:
             return self._json(400, {"error": "section not editable"})
-        if not isinstance(content, str):
-            return self._json(400, {"error": "content must be a string"})
         # Rule: lyrics are always capitalized line-by-line, automatically on save.
         if section == "Lyrics":
             content = normalize_lyrics(content)
         path = song_path(slug)
         if not path:
             return self._json(404, {"error": "unknown song"})
-        new_text = write_section(path.read_text(), section, content)
+        new_text = write_section(path.read_text(encoding="utf-8"), section, content)
         if new_text is None:
             return self._json(404, {"error": "section not found in file"})
-        path.write_text(new_text)
+        try:
+            data = new_text.encode("utf-8")  # before opening the file, which empties it
+        except UnicodeEncodeError:
+            return self._json(400, {"error": "content has an invalid character"})
+        path.write_bytes(data)
         print(f"  saved: {section} -> _music/{slug}.md")
         self._json(200, {"ok": True})
 

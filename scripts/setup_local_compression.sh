@@ -16,8 +16,17 @@ if [ -z "$TINYPNG_API_KEY" ]; then
     exit 1
   fi
   
-  # Add to .env file
-  echo "TINYPNG_API_KEY=$api_key" > .env
+  if [[ "$api_key" =~ [^A-Za-z0-9_-] ]]; then
+    echo "Error: the key may contain only letters, digits, - and _"
+    exit 1
+  fi
+  
+  # Put the key line last in .env and keep all other lines. "export" passes the key to Ruby.
+  touch .env && new_env=$(mktemp) || exit 1
+  trap 'rm -f "$new_env"' EXIT
+  LC_ALL=C awk '!/^[[:space:]]*(export[[:space:]]+)?TINYPNG_API_KEY=/' .env > "$new_env" &&
+    echo "export TINYPNG_API_KEY=$api_key" >> "$new_env" &&
+    cat "$new_env" > .env || { echo "Error: could not update .env"; exit 1; }
   echo ""
   echo "✅ API key saved to .env file"
   echo ""
@@ -31,20 +40,14 @@ else
 fi
 
 # Check if pre-commit hook is installed
-if [ -f .git/hooks/pre-commit ]; then
+if [ -x .git/hooks/pre-commit ]; then
   echo "✅ Git pre-commit hook is installed"
   echo "   Images will be automatically compressed when you commit"
 else
-  echo "⚠️  Git pre-commit hook not found"
-  echo "   Run: cp scripts/pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit"
+  echo "⚠️  Git pre-commit hook not installed; images are not compressed on commit"
+  echo "   Compress manually: ruby scripts/compress_images.rb"
 fi
 
 echo ""
 echo "Setup complete!"
-echo ""
-echo "Automatic compression is now enabled:"
-echo "  - Images will be compressed automatically when you commit them"
-echo "  - No manual steps needed!"
-echo ""
-echo "To test, add an image to assets/images/books/ and commit it."
 

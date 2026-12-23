@@ -1,0 +1,16 @@
+{
+ "status": "done",
+ "verdict": "Contract items 1-5 are met in the runs below. 5 tests pass on the changed files; on cca2280 the same file reports failures=9, errors=1. On cca2280 the writer kept running after Ctrl-C, TERM and normal exit.",
+ "files_changed": [
+  "scripts/edit_server.py",
+  "bin/serve",
+  "work/site-fixes/test_edit_server.py"
+ ],
+ "limits": [
+  "inline-edit.js was not run in a browser; its request shape (lines 17, 79, 98-100) was reproduced with http.client.",
+  "Real Jekyll was run only in a clone with a re-resolved Gemfile.lock; Ctrl-C was sent as SIGINT to the process group, not typed in a terminal.",
+  "Stopping bin/serve now prints a Jekyll SignalException (SIGTERM) block.",
+  "bin/serve with the committed Gemfile.lock fails on this Mac: public_suffix-7.0.5 is not installed (not changed; outside scope).",
+  "Not handled, not in the contract: non-string slug or section values and a negative Content-Length."
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "meta": {"task": "site-fixes", "chunk": "13h review-clarity", "version": "V01", "status": "done", "record": "work/site-fixes/13h-review-clarity-V01.md", "verification": "by reading only"},
+  "verdict": "Eight clarity findings on the changed lines, none blocking. Nothing was run.",
+  "defects": [
+    {"location": "scripts/compress_images.rb:84-90", "defect": "Download comment and download_response describe a request that is not made after a resize", "is_true": "read-only"},
+    {"location": "scripts/setup_local_compression.sh:19-23", "defect": "Comment says add, code replaces or appends; dense awk; silent failure leaves the temporary file", "is_true": "read-only"},
+    {"location": "scripts/compress_images.sh:50-53", "defect": "Four-step && || chain reports a failed mv as a failed download; non-local variables", "is_true": "read-only"},
+    {"location": "scripts/watch_images.rb:69", "defect": "Comment omits that a save during compression is also recorded as processed", "is_true": "read-only"},
+    {"location": "scripts/split_lesson_titles.py:94,156", "defect": "Selection rule written twice", "is_true": "read-only"},
+    {"location": "scripts/split_lesson_titles.py:7-10", "defect": "Docstring says every title is split (already in 13f)", "is_true": "read-only"},
+    {"location": "scripts/edit_server.py:12-14", "defect": "Safety list omits the Host, Origin and Content-Type checks", "is_true": "read-only"},
+    {"location": "work/site-fixes/test_split_titles.py:6-7", "defect": "Interpreter option set inside a list assignment; temporary folder not removed", "is_true": "read-only"}
+  ]
+}

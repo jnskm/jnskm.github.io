@@ -10,7 +10,7 @@ You have two options for automatic compression on your local machine:
 Automatically compresses images when you commit them to git.
 
 **Setup:**
-1. The pre-commit hook is already installed at `.git/hooks/pre-commit`
+1. The hook is `.git/hooks/pre-commit`. It is not in git, so a new clone does not have it
 2. Just set your API key: `export TINYPNG_API_KEY='your-api-key'`
 3. That's it! Images will be compressed automatically when you commit.
 
@@ -40,7 +40,7 @@ nohup ruby scripts/watch_images.rb > /dev/null 2>&1 &
 ```
 
 **How it works:**
-- Watches the `assets/images/books/` directory
+- Watches `assets/images/books/` (covers resized to 300x450) and `assets/images/music/` (300x300)
 - Automatically compresses images when they're added or modified
 - Runs continuously until you stop it (Ctrl+C)
 
@@ -67,7 +67,7 @@ kill <process-id>
    
    Or add it to a `.env` file in the project root:
    ```bash
-   echo "TINYPNG_API_KEY=your-api-key-here" > .env
+   printf '\nexport TINYPNG_API_KEY=your-api-key-here\n' >> .env
    source .env
    ```
 
@@ -78,7 +78,7 @@ If you prefer to compress images manually (or the automatic methods aren't runni
 ### Ruby Script (Recommended)
 
 ```bash
-# Compress all images in assets/images/books/
+# Compress all images in assets/images/books/ (300x450) and assets/images/music/ (300x300)
 ruby scripts/compress_images.rb
 
 # Compress specific image(s)

@@ -229,74 +229,27 @@
       "description": "Songs of surrender, trust, and love — for the heart that wants more of Him.",
       "themes_include": [
         "called",
-        "loved",
         "restored",
-        "surrendered",
-        "trusting"
+        "surrendered"
       ],
       "song_slugs": [
         "christ-in-me",
         "follow-me",
+        "surrender",
         "99-and-one",
         "center",
-        "closer",
         "every-moment",
         "first-love",
+        "first-of-all",
         "guide-me",
         "more-of-you",
-        "never-alone",
-        "shine",
-        "surrender",
-        "two-fish",
-        "you-stayed",
-        "a-place-for-me",
-        "be-still",
-        "be-still-remix",
-        "beloved",
-        "beyond",
-        "blessed",
-        "breathe-my-soul",
-        "choice",
-        "done",
-        "eternal",
-        "faithful-and-true",
-        "fear-not",
-        "first-of-all",
-        "forever",
-        "gold-in-the-fire",
-        "golden",
-        "he-knows-your-name",
-        "he-will-provide",
-        "hidden",
-        "home",
-        "king-of-kings",
-        "light",
-        "more-than-sparrows",
-        "my-shepherd",
-        "my-shepherd-remix-ko",
-        "never-changes",
-        "never-let-go",
-        "no-limit-no-end",
         "only-jesus",
-        "perfect-peace",
-        "rest",
-        "rest-in-me",
-        "stars",
-        "steadiness",
-        "step-by-step",
-        "still-you-see-me",
-        "strength-in-weakness",
+        "shine",
         "take-me",
-        "thank-you-jesus",
         "the-new-has-come",
-        "the-word-made-flesh",
-        "three-days",
-        "trust-first",
-        "you-know-me",
-        "your-peace",
-        "yours"
+        "two-fish"
       ],
-      "song_count": 60,
+      "song_count": 15,
       "streaming_playlists": {}
     }
   ],
@@ -305,12 +258,10 @@
       "weary"
     ],
     "rest": [
-      "weary",
-      "drawing-near"
+      "weary"
     ],
     "rest-in-me": [
-      "weary",
-      "drawing-near"
+      "weary"
     ],
     "rest-in-the-lord": [
       "weary",
@@ -322,8 +273,7 @@
     ],
     "eternal": [
       "weary",
-      "waiting",
-      "drawing-near"
+      "waiting"
     ],
     "first-of-all": [
       "weary",
@@ -332,8 +282,7 @@
     ],
     "gold-in-the-fire": [
       "weary",
-      "waiting",
-      "drawing-near"
+      "waiting"
     ],
     "joy": [
       "weary",
@@ -357,62 +306,50 @@
     ],
     "strength-in-weakness": [
       "weary",
-      "stumbled",
-      "drawing-near"
+      "stumbled"
     ],
     "surrender": [
       "weary",
       "drawing-near"
     ],
     "be-still": [
-      "afraid",
-      "drawing-near"
+      "afraid"
     ],
     "be-still-remix": [
-      "afraid",
-      "drawing-near"
+      "afraid"
     ],
     "breathe-my-soul": [
-      "afraid",
-      "drawing-near"
+      "afraid"
     ],
     "fear-not": [
-      "afraid",
-      "drawing-near"
+      "afraid"
     ],
     "more-than-sparrows": [
-      "afraid",
-      "drawing-near"
+      "afraid"
     ],
     "forever": [
       "afraid",
-      "grateful",
-      "drawing-near"
+      "grateful"
     ],
     "he-knows-your-name": [
       "afraid",
-      "grieving",
-      "drawing-near"
+      "grieving"
     ],
     "he-will-provide": [
       "afraid",
-      "waiting",
-      "drawing-near"
+      "waiting"
     ],
     "home": [
       "afraid",
-      "grateful",
-      "drawing-near"
+      "grateful"
     ],
     "my-shepherd": [
       "afraid",
-      "grateful",
-      "drawing-near"
+      "grateful"
     ],
     "my-shepherd-remix-ko": [
       "afraid",
-      "grateful",
-      "drawing-near"
+      "grateful"
     ],
     "peace": [
       "afraid",
@@ -420,8 +357,7 @@
     ],
     "perfect-peace": [
       "afraid",
-      "grateful",
-      "drawing-near"
+      "grateful"
     ],
     "rise": [
       "afraid",
@@ -430,18 +366,15 @@
     ],
     "steadiness": [
       "afraid",
-      "grateful",
-      "drawing-near"
+      "grateful"
     ],
     "trust-first": [
       "afraid",
-      "doubting",
-      "drawing-near"
+      "doubting"
     ],
     "your-peace": [
       "afraid",
-      "grateful",
-      "drawing-near"
+      "grateful"
     ],
     "99-and-one": [
       "grieving",
@@ -452,8 +385,7 @@
       "doubting"
     ],
     "closer": [
-      "grieving",
-      "drawing-near"
+      "grieving"
     ],
     "dance": [
       "grieving",
@@ -462,46 +394,37 @@
     ],
     "hidden": [
       "grieving",
-      "doubting",
-      "drawing-near"
+      "doubting"
     ],
     "never-alone": [
-      "grieving",
-      "drawing-near"
+      "grieving"
     ],
     "never-changes": [
       "grieving",
-      "waiting",
-      "drawing-near"
+      "waiting"
     ],
     "still-you-see-me": [
       "grieving",
-      "waiting",
-      "drawing-near"
+      "waiting"
     ],
     "you-know-me": [
       "grieving",
-      "stumbled",
-      "drawing-near"
+      "stumbled"
     ],
     "you-stayed": [
-      "grieving",
-      "drawing-near"
+      "grieving"
     ],
     "beyond": [
       "doubting",
-      "waiting",
-      "drawing-near"
+      "waiting"
     ],
     "choice": [
       "doubting",
-      "waiting",
-      "drawing-near"
+      "waiting"
     ],
     "faithful-and-true": [
       "doubting",
-      "waiting",
-      "drawing-near"
+      "waiting"
     ],
     "guide-me": [
       "doubting",
@@ -509,8 +432,7 @@
     ],
     "never-let-go": [
       "doubting",
-      "waiting",
-      "drawing-near"
+      "waiting"
     ],
     "forgiven": [
       "stumbled"
@@ -519,22 +441,18 @@
       "stumbled"
     ],
     "three-days": [
-      "stumbled",
-      "drawing-near"
+      "stumbled"
     ],
     "yours": [
-      "stumbled",
-      "drawing-near"
+      "stumbled"
     ],
     "beloved": [
       "stumbled",
-      "grateful",
-      "drawing-near"
+      "grateful"
     ],
     "thank-you-jesus": [
       "stumbled",
-      "grateful",
-      "drawing-near"
+      "grateful"
     ],
     "the-new-has-come": [
       "stumbled",
@@ -542,17 +460,14 @@
       "drawing-near"
     ],
     "golden": [
-      "waiting",
-      "drawing-near"
+      "waiting"
     ],
     "step-by-step": [
-      "waiting",
-      "drawing-near"
+      "waiting"
     ],
     "a-place-for-me": [
       "waiting",
-      "grateful",
-      "drawing-near"
+      "grateful"
     ],
     "beauty-greater": [
       "waiting",
@@ -560,8 +475,7 @@
     ],
     "blessed": [
       "waiting",
-      "grateful",
-      "drawing-near"
+      "grateful"
     ],
     "dance-sing-celebrate": [
       "waiting",
@@ -569,8 +483,7 @@
     ],
     "done": [
       "waiting",
-      "grateful",
-      "drawing-near"
+      "grateful"
     ],
     "first-love": [
       "waiting",
@@ -581,18 +494,15 @@
       "grateful"
     ],
     "king-of-kings": [
-      "waiting",
-      "drawing-near"
+      "waiting"
     ],
     "light": [
       "waiting",
-      "grateful",
-      "drawing-near"
+      "grateful"
     ],
     "no-limit-no-end": [
       "waiting",
-      "grateful",
-      "drawing-near"
+      "grateful"
     ],
     "right-now": [
       "waiting",
@@ -604,8 +514,7 @@
     ],
     "stars": [
       "waiting",
-      "grateful",
-      "drawing-near"
+      "grateful"
     ],
     "the-little-things": [
       "waiting",
@@ -613,8 +522,7 @@
     ],
     "the-word-made-flesh": [
       "waiting",
-      "grateful",
-      "drawing-near"
+      "grateful"
     ],
     "two-fish": [
       "waiting",

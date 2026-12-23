@@ -2,6 +2,8 @@
 # Simple migration script to copy features from jnskm.com to jnskm.github.io
 # This preserves existing files and creates backups
 
+echo "Disabled: the migration to jnskm.github.io is finished and running this again would overwrite current files." >&2
+exit 1
 set -e
 
 SOURCE_DIR="/Users/jnskm/Documents/Code/jnskm.com"

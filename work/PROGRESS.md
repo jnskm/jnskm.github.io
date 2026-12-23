@@ -11,7 +11,20 @@ import job; automate streaming links as much as possible.
 | 11 | review-import-job (workflow agent) | done; no blocking defect | `site-fixes/11-review-import-job-V01.md` |
 | 12 | review-public-site (workflow agent) | done; no blocking defect | `site-fixes/12-review-public-site-V01.md` |
 | 14 | fixes from chunks 11 and 12 | done | commit `site-fixes 14` |
-| 13 | local tools (HE-7, A4 to A8) | not started | |
+| 15 | merge, push, live check | done | `main` b7a75c3 pushed 2026-12-22; 129 live files match the tested build; 25 of 25 Dependabot alerts fixed |
+| 16 | import job run 51181358538 | done | created `_music/exactly-as-you-are.md` (12ffedb); Apple lookup works from GitHub Actions; Spotify lookup failed with HTTP 400 (login rejected) |
+| 17 | handoff | done | `site-fixes/17-handoff-V01.md` |
+| 13 | contracts and local tools HE-7, A4 to A8 (workflow `wf_4b535da7-6f1`) | done | `site-fixes/13-contracts-V01.md`, `13a-` to `13d-*-V01.md` |
+| 13e-13h | verification and clarity review of 13a-13d (13e took about 10 minutes) | done; defects corrected in 20 | `site-fixes/13e-` to `13h-*-V01.md` |
+| 18 | shorten playlist "For drawing near to God", 60 to 15 songs (user decision 2026-12-23) | done | commit `site-fixes 18` |
+| 19 | playlist links on the Music page (user decision 2026-12-23) | done | commit `site-fixes 19` |
+| 20a-20d | corrections from 13e-13h | done | commits `site-fixes 20a` to `20d` |
+| 21a-21c | verification of 18-20 (workflow `wf_2194a51b-e17`) | done; 18 and 19 pass, defects in 20 corrected in 22 | `site-fixes/21a-` to `21c-*-V01.md` |
+| 22a-22b | corrections from 21a, 21b | done | commits `site-fixes 22a`, `22b` |
+| 23 | verification of 22 (subagent, about 6 minutes) | done; 10 of 10 corrections hold, 2 new defects corrected in 23b | `site-fixes/23-verify-last-corrections-V01.md` |
+| 23b | `bin/serve` process check; watcher start with a broken link | done; own tests only, not checked by a second agent | commit `site-fixes 23b` |
+| 24 | handoff | done | `site-fixes/24-handoff-V01.md` |
+| 25 | merge, push, live check | not started; needs the user's approval | |
 
 ## Task: streaming-links
 
@@ -77,4 +90,4 @@ Branch: `task/addressable-2-10-0` (from `main` at `82ebd2e`). Goal: close Depend
 
 | # | Chunk | Status | Output |
 |---|---|---|---|
-| 01 | lockfile-bump | done; merge and push wait for the user | `addressable-2-10-0/01-lockfile-bump-V01.md` |
+| 01 | lockfile-bump | done; merged and pushed 2026-12-22, alerts 12-25 fixed | `addressable-2-10-0/01-lockfile-bump-V01.md` |

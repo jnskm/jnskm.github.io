@@ -1,17 +1,14 @@
 # Migration Guide: jnskm.com → jnskm.github.io
 
+**The migration is finished. Do not run the migration scripts.** The two copies in this repository are disabled. The
+copies in `/Users/jnskm/Documents/Code/jnskm.com/scripts` still run and would overwrite current files in this
+repository. The text below is kept for reference.
+
 This guide will help you migrate all the new features (collections, layouts, scripts) from `jnskm.com` to `jnskm.github.io`.
 
 ## Quick Migration
 
-Run the migration script:
-
-```bash
-cd /Users/jnskm/Documents/Code/jnskm.com
-./scripts/migrate_to_github_io_simple.sh
-```
-
-Then follow the manual steps below.
+The commands were removed from this guide because they would overwrite current files.
 
 ## Manual Steps
 
@@ -132,21 +129,11 @@ If you want the home page to show all content types (like in `jnskm.com`), updat
 
 ### 5. Install Git Hook (Optional)
 
-If you want automatic image compression on commit:
-
-```bash
-cd /Users/jnskm/Documents/Code/jnskm.github.io
-cp scripts/pre-commit .git/hooks/pre-commit
-chmod +x .git/hooks/pre-commit
-```
+The hook exists only as `.git/hooks/pre-commit` on the Mac where it was installed; it is not in git.
 
 ### 6. Set Up TinyPNG API Key
 
-```bash
-export TINYPNG_API_KEY='your-api-key'
-# Or add to .env file
-echo "TINYPNG_API_KEY=your-api-key" > .env
-```
+See `scripts/README.md`.
 
 ### 7. Test Locally
 

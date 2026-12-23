@@ -1,0 +1,14 @@
+{
+ "verdict": "All four 13b items hold; one defect introduced (guide says scripts are disabled, but its commands run enabled copies in jnskm.com)",
+ "contract_items": {
+  "13b.1": true,
+  "13b.2": true,
+  "13b.3": true,
+  "13b.4": true
+ },
+ "defects": [
+  "MIGRATION_GUIDE.md:3 vs 11-14: enabled copies in jnskm.com (introduced)",
+  "split_lesson_titles.py:159: missing or non-string subtitle stored (existing)",
+  "MIGRATION_GUIDE.md step 6 overwrites .env (existing)"
+ ]
+}

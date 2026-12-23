@@ -1,0 +1,17 @@
+{
+ "summary": "Contract 13d implemented: compress_images.sh parses under bash 3.2, keeps the image on a failed download and does not overwrite a different .backup; setup keeps other .env lines and claims automatic compression only with an installed hook; README no longer overwrites .env. 35 changed lines; test passes 11/11 on the working tree.",
+ "files_changed": [
+  "scripts/compress_images.sh",
+  "scripts/setup_local_compression.sh",
+  "scripts/README.md",
+  "work/site-fixes/test_compress_shell.sh",
+  "work/site-fixes/13d-shell-compression-V01.md",
+  "work/site-fixes/13d-shell-compression-V01.partial.json"
+ ],
+ "tests_run": "/bin/bash work/site-fixes/test_compress_shell.sh: 11/11 pass on working tree; 10/11 fail on cca2280; 6/11 fail on cca2280 with only line 86 fixed. Mock curl; TinyPNG not called.",
+ "findings": [
+  ".git/hooks/pre-commit runs 'source .env' without exporting, then calls 'ruby scripts/compress_images.rb' with output discarded. Read from the hook file, not run: a key stored only in .env as TINYPNG_API_KEY=... does not reach ruby. The setup script writes that form and prints 'source .env', which also does not export. So the 'images will be automatically compressed' message is false for a .env-only key.",
+  "scripts/README.md 'Backup Files' says .backup files are ignored by git; .gitignore has no such entry (git check-ignore assets/images/books/a.jpg.backup matches nothing). Not changed.",
+  "scripts/README.md Option 1 says the pre-commit hook 'is already installed'; hooks are not in git, so a clone does not have it. Not changed."
+ ]
+}

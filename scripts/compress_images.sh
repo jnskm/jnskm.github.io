@@ -9,7 +9,7 @@ if [ -z "$TINYPNG_API_KEY" ]; then
 fi
 
 compress_image() {
-  local image_path="$1"
+  local image_path="$1" n=1 tmp download_code
   
   if [ ! -f "$image_path" ]; then
     echo "Error: File not found: $image_path"
@@ -26,7 +26,10 @@ compress_image() {
   
   # Create backup
   backup_path="${image_path}.backup"
-  cp "$image_path" "$backup_path"
+  while [ -e "$backup_path" ] && ! cmp -s "$image_path" "$backup_path"; do
+    n=$((n + 1)); backup_path="${image_path}.${n}.backup"
+  done
+  cp "$image_path" "$backup_path" || return 1
   
   # Compress using TinyPNG API
   response=$(curl -s -w "\n%{http_code}" \
@@ -43,7 +46,19 @@ compress_image() {
     
     if [ -n "$output_url" ]; then
       # Download compressed image
-      curl -s --user "api:$TINYPNG_API_KEY" "$output_url" -o "$image_path"
+      tmp="${image_path}.new.backup"
+      # curl also fails when the connection ends before the whole image has arrived
+      if ! download_code=$(curl -s -w '%{http_code}' --user "api:$TINYPNG_API_KEY" "$output_url" -o "$tmp") ||
+        [ "$download_code" != 200 ] || [ ! -s "$tmp" ]; then
+        echo "  ✗ Error: download failed; image not changed"
+        rm -f "$tmp"; return 1
+      fi
+      chmod "$(stat -f%Lp "$image_path" 2>/dev/null || stat -c%a "$image_path")" "$tmp"
+      if ! cmp -s "$image_path" "$backup_path"; then
+        echo "  ✗ The image was saved again during compression; not replaced"
+        rm -f "$tmp"; return 1
+      fi
+      mv "$tmp" "$image_path" || { echo "  ✗ Error: could not replace the image"; rm -f "$tmp"; return 1; }
       
       # Calculate savings
       original_size=$(stat -f%z "$backup_path" 2>/dev/null || stat -c%s "$backup_path" 2>/dev/null)
@@ -56,13 +71,11 @@ compress_image() {
       return 0
     else
       echo "  ✗ Error: Could not extract output URL from response"
-      mv "$backup_path" "$image_path"
       return 1
     fi
   else
     echo "  ✗ Error compressing image: HTTP $http_code"
     echo "  Response: $body"
-    mv "$backup_path" "$image_path"
     return 1
   fi
 }
@@ -83,7 +96,8 @@ else
     exit 1
   fi
   
-  image_files=("$books_dir"/*.{jpg,jpeg,png,webp} 2>/dev/null)
+  shopt -s nullglob
+  image_files=("$books_dir"/*.{jpg,jpeg,png,webp})
   
   if [ ${#image_files[@]} -eq 0 ] || [ ! -f "${image_files[0]}" ]; then
     echo "No images found in $books_dir"

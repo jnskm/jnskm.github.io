@@ -2,6 +2,8 @@
 # Script to migrate all new features from jnskm.com to jnskm.github.io
 # This will copy collections, layouts, pages, scripts, and configurations
 
+echo "Disabled: the migration to jnskm.github.io is finished and running this again would overwrite current files." >&2
+exit 1
 set -e  # Exit on error
 
 SOURCE_DIR="/Users/jnskm/Documents/Code/jnskm.com"

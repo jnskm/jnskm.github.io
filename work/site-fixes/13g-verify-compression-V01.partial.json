@@ -1,0 +1,146 @@
+{
+ "meta": {
+  "task": "site-fixes",
+  "chunk": "13g verify compression",
+  "version": "V01",
+  "status": "done",
+  "created": "2026-12-23 11:38:08 PST",
+  "finished": "2026-12-23 11:42:57 PST",
+  "record": "work/site-fixes/13g-verify-compression-V01.md"
+ },
+ "verdict": "7 of 8 contract items hold. 13c.4 holds for saves made after compression ends and does not hold for a save made while the compressor runs. 9 defects were reproduced: 5 introduced or made reachable by the change, 4 older or outside it. The TinyPNG reference confirms that the resize reply is the image itself. Andon-cord: 13c.4 is not met as written; correct the watcher and compressor, or have the Director narrow the contract to exclude saves during compression.",
+ "contract_items": [
+  {
+   "item": "13c.1 resize reply body is written; no JSON parse, no second download; no-resize download unchanged",
+   "holds": true,
+   "evidence": "Public reference (GET, HTTP 200): POST /output/... returns HTTP 200, Content-Type image/jpeg, [binary]. Mock test: written bytes ffd80052530d0a6f726967 equal the reply (NUL and CRLF kept); log shows only POST /shrink and POST /output/zz9. A path without /books/ or /music/ wrote the downloaded bytes."
+  },
+  {
+   "item": "13c.2 failed resize keeps the compressed image without resize",
+   "holds": true,
+   "evidence": "Resize 422: the image became the downloaded bytes and the backup held the original. Resize 422 plus download 503: image unchanged."
+  },
+  {
+   "item": "13c.3 an existing .backup is never overwritten with different content; further originals get a distinct name ending in .backup",
+   "holds": true,
+   "evidence": "Three runs on \"My Book (v2) é.jpg\" left .backup (first original), .2.backup and .3.backup."
+  },
+  {
+   "item": "13c.4 watcher handles each save once, ignores its own output, handles a later save",
+   "holds": false,
+   "evidence": "Holds for saves made after compression ends: one save gave 1 compression, and a later save by rename gave 1 more. Does not hold for a save made while the compressor runs: 1 compression for 2 saves in both timings tested (during the request, and after the image write but before the watcher reads the mtime)."
+  },
+  {
+   "item": "13d.1 compress_images.sh parses and runs under /bin/bash 3.2 with and without arguments, reports an empty folder",
+   "holds": true,
+   "evidence": "bash -n passes; empty folder prints \"No images found\", rc 0; runs with and without an argument on \"two  words & $x.jpg\" returned 0. The cca2280 script has a syntax error at line 86."
+  },
+  {
+   "item": "13d.2 failed download never replaces the image; an existing different .backup is not overwritten",
+   "holds": true,
+   "evidence": "HTTP 500 with a body, connection cut after partial data (curl exit 18), and an empty 200 reply: image unchanged, no .download file left. Existing .backup OLDER kept; NEWIMG saved as .2.backup."
+  },
+  {
+   "item": "13d.3 setup keeps other .env lines, replaces only the key line, no scripts/pre-commit copy advice, claims automatic compression only with the hook installed",
+   "holds": true,
+   "evidence": "Other keys, a commented key line, MY_TINYPNG_API_KEY, the export prefix, a last line without newline and mode 600 were kept. Key a\\b&c/d|e$f\"g%h=i\\n#j was stored literally. Without an executable hook there is no claim. The claim made with the hook installed can still be false; see defects."
+  },
+  {
+   "item": "13d.4 README contains no command that overwrites .env",
+   "holds": true,
+   "evidence": "grep for .env in scripts/README.md: the only write is printf ... >> .env at line 70."
+  }
+ ],
+ "defects": [
+  {
+   "location": "scripts/watch_images.rb:68-70",
+   "defect": "A save that lands after the compressor writes the image and before the watcher reads its mtime is recorded as processed, so it is not compressed until the next save.",
+   "is_true": "reproduced",
+   "matters": "Low to moderate: the window is short (compressor process exit) and the image content is kept, but it stays uncompressed with no message.",
+   "evidence": "Mock wrote E2 50 ms after the image write: new code 1 compression and after.jpg = E2 (uncompressed); cca2280 watcher 2 compressions.",
+   "introduced_by_change": true,
+   "suggested_fix": "Have the compressor report the mtime or hash of what it wrote, and record that value instead of the mtime read after exit."
+  },
+  {
+   "location": "scripts/compress_images.rb:36,93-103",
+   "defect": "A save made during the API request is overwritten on disk by the compressed older image. The newer save remains only in the .backup file, and the watcher does not handle it.",
+   "is_true": "reproduced",
+   "matters": "Moderate: the site image is the older version while the script reports success. It needs a second save within the request time.",
+   "evidence": "Input D1, D2 saved during the request: during.jpg = ffd80052530d0a4431 (contains D1), during.jpg.backup = D2, 1 compression. At cca2280 the live file stayed D2, because its resize path always failed at the JSON parse. The code order is older; for book and music images the overwrite is reachable only since the resize fix.",
+   "introduced_by_change": true,
+   "suggested_fix": "Before writing, compare the file with image_data; if it differs, do not write and let the watcher process it again. Write the backup from image_data."
+  },
+  {
+   "location": "scripts/compress_images.sh:33-53",
+   "defect": "A save made during the API request is overwritten and is not in any backup, because the backup is taken before the request.",
+   "is_true": "reproduced",
+   "matters": "Low to moderate: the newer save is lost, but this script is run by hand and has no watcher.",
+   "evidence": "FIRST, then SAVED-MEANWHILE written during the request: sd.png = tiny, sd.png.backup = FIRST. By reading, cca2280 had the same order, but that script did not parse.",
+   "introduced_by_change": false,
+   "suggested_fix": "Before mv, check cmp -s \"$image_path\" \"$backup_path\"; if they differ, keep the image and return 1."
+  },
+  {
+   "location": "scripts/setup_local_compression.sh:37-39 with .git/hooks/pre-commit:10-15,38",
+   "defect": "With the key only in .env, setup says images are compressed on commit, but the hook does not export the key, so Ruby exits 1 and the image is committed uncompressed without a warning.",
+   "is_true": "reproduced",
+   "matters": "Moderate: this is the normal result of running the setup script. \"source .env\" followed by the Ruby script fails for the same reason.",
+   "evidence": "Real hook in a scratch repository: committed content IMGDATA, 0 requests. With the key exported: compressed and re-staged. After source .env, Ruby printed \"TINYPNG_API_KEY environment variable is not set\".",
+   "introduced_by_change": false,
+   "suggested_fix": "Write \"export TINYPNG_API_KEY=...\" in setup and README, or use set -a around source in the hook (the hook is outside the contract and not in git)."
+  },
+  {
+   "location": "scripts/README.md:113 and .gitignore",
+   "defect": "README says .backup files are ignored by git; they are not. Repeated compression now adds .2.backup, .3.backup and so on, so more untracked files can be committed to this public repository.",
+   "is_true": "reproduced",
+   "matters": "Low to moderate: git add on the image folder would publish the originals. No .backup file is tracked now.",
+   "evidence": "git check-ignore on x.jpg.backup: not ignored. Three Ruby runs created three backups. The false README line is older; the extra files are required by contracts 13c.3 and 13d.2.",
+   "introduced_by_change": false,
+   "suggested_fix": "Add *.backup and *.backup.download to .gitignore."
+  },
+  {
+   "location": "scripts/compress_images.sh:27-33",
+   "defect": "When the shrink request fails, a .backup copy of the unchanged image remains.",
+   "is_true": "reproduced",
+   "matters": "Low: one extra file per failed image; a retry reuses it.",
+   "evidence": "HTTP 401 and network error: image and .backup both keep-this. By reading, cca2280 moved the backup back over the image.",
+   "introduced_by_change": true,
+   "suggested_fix": "Remove the backup on failure when this run created it."
+  },
+  {
+   "location": "scripts/compress_images.sh:52",
+   "defect": "If the image path is a symbolic link, mv replaces the link with a regular file and leaves the target uncompressed. The image also gets default permissions.",
+   "is_true": "reproduced",
+   "matters": "Does not matter at present: assets/images has 0 tracked symbolic links.",
+   "evidence": "ln.png became a regular file, mode 644; target (mode 600) still TARGET.",
+   "introduced_by_change": true,
+   "suggested_fix": "Use cat \"$tmp\" > \"$image_path\" && rm -f \"$tmp\"."
+  },
+  {
+   "location": "scripts/watch_images.rb:70",
+   "defect": "If the image is deleted during compression, File.mtime raises; the watcher prints an error and waits 5 seconds.",
+   "is_true": "reproduced",
+   "matters": "Low: the watcher continues, but the wait equals the 5-second detection limit, so another save in that time could be missed (inferred, not tested).",
+   "evidence": "Output: Error: No such file or directory @ rb_file_s_mtime.",
+   "introduced_by_change": true,
+   "suggested_fix": "Record the mtime only if the file exists."
+  },
+  {
+   "location": "scripts/setup_local_compression.sh:20-22",
+   "defect": "A key with shell special characters is stored literally without quotes, so source .env fails or gives another value.",
+   "is_true": "reproduced",
+   "matters": "Probably does not matter: the keys shown in the TinyPNG reference are alphanumeric.",
+   "evidence": "source .env printed: unexpected EOF while looking for matching quote; the key was empty. By reading, cca2280 also wrote it unquoted.",
+   "introduced_by_change": false,
+   "suggested_fix": "Write the value in single quotes with escaping, or reject unexpected characters."
+  }
+ ],
+ "not_checked": [
+  "The real TinyPNG service was not called; only the reply format in the public reference was checked.",
+  "compress_images.sh does not find the URL when the JSON has a space after \"url\": (the reference prints it that way). Reproduced with a mock; whether the service sends that form is unknown. The extraction line is unchanged from cca2280.",
+  "Webp and png decoding: mock bodies were short byte strings, not real images.",
+  "Two compressors running on the same file at the same time.",
+  "Linux and bash versions other than the macOS /bin/bash.",
+  "Failure of the disk during a write.",
+  "The implementers' test files were not run or reviewed."
+ ]
+}

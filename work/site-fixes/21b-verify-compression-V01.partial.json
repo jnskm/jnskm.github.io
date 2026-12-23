@@ -1,0 +1,134 @@
+{
+ "verdict": "Not ready as committed. 20d broke contract 13d.2: compress_images.sh now installs a partly downloaded image and reports success when the connection drops after a 200 status. The original stays in .backup. The other defects from 13g that these commits target are corrected in the cases tested, except that a save in the short gap between the last comparison and the rename is lost. The watcher skips files first seen more than 5 seconds after their save, for example when several covers are saved together. With a key written by the setup script, the hook now runs and commits book covers at 300x450 and music covers at 300x300. Andon-cord: pulled for 13d.2 until the curl exit status is checked again.",
+ "claims": [
+  {
+   "claim": "No original image is lost in repeated runs",
+   "holds": true,
+   "evidence": "Ruby: 4 runs, original restored, 5th run. Shell: 3 runs. The first original stayed in .backup; later inputs went to .2/.3/.4.backup."
+  },
+  {
+   "claim": "No original image is lost when requests fail",
+   "holds": true,
+   "evidence": "Ruby: 401, connection reset, HTML reply, invalid JSON, resize timeout, resize 500 with download 404 or timeout: image unchanged. Shell: network error, 429, 403, empty reply: image unchanged. Where a bad body replaced the image (Ruby empty 200 reply, shell cut download) the original was in .backup; see defects."
+  },
+  {
+   "claim": "No image is lost with spaces and special characters in names",
+   "holds": true,
+   "evidence": "Names \"Mom's  (new) é & $x.PNG\" (Ruby) and \"it's a  $b (2) é.png\" (shell) in every test. The hook skips names with spaces; see defects."
+  },
+  {
+   "claim": "No original image is lost when a run is interrupted",
+   "holds": true,
+   "evidence": "SIGKILL during the backup write, during the .new.backup write, before the rename (Ruby) and during the download (shell): image intact; the next run kept the full original in a backup. Power loss was not tested."
+  },
+  {
+   "claim": "No image is lost when saved during compression",
+   "holds": false,
+   "evidence": "Saves during the shrink request (both scripts) and during the download (shell) were kept. A save forced between the last comparison and the rename was overwritten and is in no backup, in both scripts. The gap is short."
+  },
+  {
+   "claim": "The watcher compresses each save once, and also a save made during compression",
+   "holds": false,
+   "evidence": "One file: 1 save gave 1 compression; a save plus a save during its request brought the total to 3, as required. Five files saved together with 3 s per request: 2 of 5 compressed, 3 never compressed and no message."
+  },
+  {
+   "claim": "All other .env lines are kept",
+   "holds": true,
+   "evidence": "cmp with an independently built expected file: CRLF, quotes, a two-line value, UTF-8, a commented key, MY_TINYPNG_API_KEY, blank line, last line without newline; mode 600 kept; symbolic link kept. With a Latin-1 byte awk fails, .env is unchanged and the key is not saved."
+  },
+  {
+   "claim": ".gitignore's *.backup rule hides no tracked file",
+   "holds": true,
+   "evidence": "git ls-files -ci -x '*.backup': 0. No .backup path in any branch or remote ref. After hook runs, git add -A staged no backup."
+  },
+  {
+   "claim": "Installed hook with a key written by setup: images are compressed and re-staged",
+   "holds": true,
+   "evidence": "Clone at ec5d20c, mocked API. Requests: cover 300x450 for books (source 1000x1499), cover 300x300 for music (source 1080x1080), no resize elsewhere. Committed sizes: 300x450, 300x300, 800x700 unchanged. 'zz sp.png' was committed at 1080x1080 with no request; an uppercase .PNG was also skipped. With the pre-20d line without export: 0 requests."
+  }
+ ],
+ "defects": [
+  {
+   "location": "scripts/compress_images.sh:50-54",
+   "defect": "The exit status of the download curl is no longer checked. A connection cut after status 200 leaves a partial file, which replaces the image and is reported as compressed.",
+   "is_true": "reproduced",
+   "matters": "Yes, moderate: a broken image can be published after a success message; violates contract 13d.2. The original is in .backup. The parent commit returns 1 and keeps the image in the same test.",
+   "introduced_by_change": true,
+   "suggested_fix": "Use: if ! download_code=$(curl ...) || [ \"$download_code\" != 200 ] || [ ! -s \"$tmp\" ]; then ... Add a test with curl exit 18 and code 200."
+  },
+  {
+   "location": "scripts/watch_images.rb:64-66",
+   "defect": "A file first seen more than 5 seconds after its save is never compressed. This occurs when other files are compressed first; it also applies to an existing file that the watcher has not yet processed.",
+   "is_true": "reproduced",
+   "matters": "Yes, moderate: copying several covers at once leaves some uncompressed without a message. No data is lost. The watcher before 20c gave the same result (2 of 5).",
+   "introduced_by_change": false,
+   "suggested_fix": "Record the mtime of all files at start-up, then compress every file that is new or has a different mtime, without the 5-second limit."
+  },
+  {
+   "location": ".git/hooks/pre-commit:38 with scripts/compress_images.rb:144-148, enabled by setup_local_compression.sh:28",
+   "defect": "With the exported key the hook now works, so every added or changed book cover is committed at 300x450 and every music cover at 300x300, cropped if the ratio differs.",
+   "is_true": "reproduced",
+   "matters": "Needs the user's decision before setup is run: tracked music covers are 720 to 3240 px wide and book covers 1000 or 2400 px, so new covers would be much smaller. The sizes are older; before 20d a key from setup produced 0 requests. The full-size original remains only in a local ignored .backup.",
+   "introduced_by_change": true,
+   "suggested_fix": "Ask the user for the wanted cover sizes, or remove the resize; state the sizes in the README and in the setup output."
+  },
+  {
+   "location": ".git/hooks/pre-commit:38-43 and scripts/compress_images.rb:143-153",
+   "defect": "The Ruby script exits 0 when compression fails, so the hook runs git add on the working file and prints a success count. Unstaged edits to that image are then committed.",
+   "is_true": "reproduced",
+   "matters": "Yes, low to moderate: with HTTP 429, staged content STAGED and working content UNSTAGED, the commit contained UNSTAGED and the hook printed 'Compressed 1 image(s)'. The code is older; the exported key makes it reachable after setup.",
+   "introduced_by_change": false,
+   "suggested_fix": "Exit 1 from compress_images.rb if any file fails. In the hook, skip images whose working file differs from the staged version."
+  },
+  {
+   "location": ".git/hooks/pre-commit:24,35",
+   "defect": "The hook splits names at spaces and matches only lowercase extensions, so 'zz sp.png' and 'zz-UP.PNG' are committed uncompressed without a message.",
+   "is_true": "reproduced",
+   "matters": "Low: no tracked cover name has a space or an uppercase extension. The hook is not in git.",
+   "introduced_by_change": false,
+   "suggested_fix": "Read names with git diff --cached --name-only -z and a while read -d '' loop; use grep -i."
+  },
+  {
+   "location": "scripts/compress_images.rb:108-113 and scripts/compress_images.sh:55-60",
+   "defect": "A save between the last comparison and the rename is overwritten and is in no backup.",
+   "is_true": "reproduced",
+   "matters": "Low: the save must fall in the gap, which is a few file operations in Ruby and the start of stat, chmod and mv in the shell script. The result is permanent loss of that save. Forced in the test by a mock.",
+   "introduced_by_change": false,
+   "suggested_fix": "In the shell script, run chmod before cmp. To close the gap, rename the current image to a backup name first, compare it, then install the new file."
+  },
+  {
+   "location": "scripts/compress_images.rb:92-105",
+   "defect": "An empty body with status 200 replaces the image with a 0-byte file and prints '100.0% reduction'.",
+   "is_true": "reproduced",
+   "matters": "Low: it needs an unusual server reply, and the original is in .backup.",
+   "introduced_by_change": false,
+   "suggested_fix": "Require a non-empty body before replacing the image."
+  },
+  {
+   "location": "scripts/setup_local_compression.sh:27",
+   "defect": "macOS awk stops on a byte that is not valid UTF-8, so setup cannot save the key.",
+   "is_true": "reproduced",
+   "matters": "Low: .env is unchanged and an error is shown. Whether the real .env has such bytes was not checked.",
+   "introduced_by_change": false,
+   "suggested_fix": "Run awk with LC_ALL=C."
+  },
+  {
+   "location": "scripts/README.md:43,81",
+   "defect": "README names only assets/images/books/, but the watcher and the Ruby script also process assets/images/music/. It does not state the resize.",
+   "is_true": "read-only",
+   "matters": "Low: a reader does not learn that music covers are compressed and resized.",
+   "introduced_by_change": false,
+   "suggested_fix": "Name both folders and the output sizes."
+  }
+ ],
+ "not_checked": [
+  "The real TinyPNG service; the mock 'cover' resize used sips and scaled without cropping.",
+  "The contents of the real .env, and whether its key line has export.",
+  "Power loss, a full disk, and an interruption while setup writes .env.",
+  "The length in milliseconds of the gap between comparison and rename.",
+  "Whether the pages need covers larger than 300 px at their display size.",
+  "Files moved into a watched folder with an old modification time (by reading, first sight applies the same 5-second limit).",
+  "Linux and real-image decoding of the Ruby/shell mock output outside the hook test.",
+  "The existing work/site-fixes/test_* files were read, not run."
+ ]
+}

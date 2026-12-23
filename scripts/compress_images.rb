@@ -53,6 +53,8 @@ def compress_image(image_path, resize_width: nil, resize_height: nil)
     result = JSON.parse(response.body)
     output_url = result['output']['url']
     
+    image_response = nil
+    
     # Apply resize if requested (for book/album covers)
     if resize_width && resize_height
       # For resizing, we need to make a POST request to the output URL
@@ -73,27 +75,42 @@ def compress_image(image_path, resize_width: nil, resize_height: nil)
       
       resize_response = resize_http.request(resize_request)
       if resize_response.code == '200'
-        output_url = JSON.parse(resize_response.body)['output']['url']
+        image_response = resize_response  # the reply body is the resized image
       else
         puts "  ⚠ Warning: Resize failed (#{resize_response.code}): #{resize_response.body}"
         puts "  Using compressed image without resize"
       end
     end
     
-    # Download the compressed (and optionally resized) image
-    download_uri = URI(output_url)
-    download_request = Net::HTTP::Get.new(download_uri.path)
-    download_request.basic_auth('api', TINYPNG_API_KEY)
+    # Without a resized image, download the compressed one
+    unless image_response
+      download_request = Net::HTTP::Get.new(URI(output_url).path)
+      download_request.basic_auth('api', TINYPNG_API_KEY)
+      image_response = http.request(download_request)
+    end
     
-    download_response = http.request(download_request)
-    
-    if download_response.code == '200'
-      # Create backup of original
+    if image_response.code == '200' && !image_response.body.to_s.empty?
+      # Back up the original under a name that is free or already holds the same bytes
       backup_path = "#{image_path}.backup"
-      FileUtils.cp(image_path, backup_path)
+      number = 1
+      while File.exist?(backup_path) && File.binread(backup_path) != image_data
+        backup_path = "#{image_path}.#{number += 1}.backup"
+      end
+      File.binwrite(backup_path, image_data)
       
-      # Replace original with compressed version
-      File.binwrite(image_path, download_response.body)
+      # Replace the original in one step. The new file keeps the original's mode and
+      # modification time, so watch_images.rb detects only later saves by the user.
+      original = File.stat(image_path)
+      new_path = "#{image_path}.new.backup"
+      File.binwrite(new_path, image_response.body)
+      File.chmod(original.mode, new_path)
+      File.utime(original.atime, original.mtime, new_path)
+      if File.binread(image_path) != image_data
+        FileUtils.rm(new_path)
+        puts "  ✗ The image was saved again during compression; not replaced"
+        return false
+      end
+      File.rename(new_path, image_path)
       
       # Get file sizes
       original_size = File.size(backup_path)
@@ -108,7 +125,7 @@ def compress_image(image_path, resize_width: nil, resize_height: nil)
       
       return true
     else
-      puts "  ✗ Error downloading compressed image: #{download_response.code}"
+      puts "  ✗ Error downloading compressed image: #{image_response.code}"
       return false
     end
   else
@@ -123,17 +140,20 @@ end
 # Main execution
 if ARGV.length > 0
   # Compress specific file(s) provided as arguments
+  all_compressed = true
   ARGV.each do |file_path|
     # Determine if this is a book or album cover based on path
     if file_path.include?('/books/')
-      compress_image(file_path, resize_width: 300, resize_height: 450)
+      ok = compress_image(file_path, resize_width: 300, resize_height: 450)
     elsif file_path.include?('/music/')
-      compress_image(file_path, resize_width: 300, resize_height: 300)  # Square 1:1 aspect ratio
+      ok = compress_image(file_path, resize_width: 300, resize_height: 300)  # Square 1:1 aspect ratio
     else
       # No resize for other images
-      compress_image(file_path)
+      ok = compress_image(file_path)
     end
+    all_compressed &&= ok
   end
+  exit(all_compressed ? 0 : 1)  # the pre-commit hook stages an image only after exit status 0
 else
   # Compress all images in assets/images/books/ and assets/images/music/
   books_dir = File.join(__dir__, '..', 'assets', 'images', 'books')

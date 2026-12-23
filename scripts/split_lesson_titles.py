@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Split merged lesson titles into {title, subtitle} using Claude Haiku 4.5.
+Split merged lesson titles into {title, subtitle} using Claude.
 
 The extract_book.py script groups a lesson's heading lines into one
 paragraph (e.g. "Faithful in the Shade Learning to Stay Close"). This
-script asks Haiku to cleanly split every unique lesson title found
-across all book JSONs into title + subtitle, then rewrites the book
-JSONs in place with `lesson_title` (short) and `lesson_subtitle` (the
-descriptive second line) fields.
+script asks the model in MODEL to split the titles of chunks that have no
+`lesson_subtitle` key yet, then writes `lesson_title` (short) and
+`lesson_subtitle` (the descriptive second line, or null) to those chunks.
+Chunks that already have the key are never changed.
 
 Usage:
     python3 scripts/split_lesson_titles.py
@@ -81,26 +81,31 @@ def _extract_json_array(raw: str) -> str:
     return raw
 
 
+def needs_split(chunk: dict) -> bool:
+    return bool(chunk.get("lesson_title")) and "lesson_subtitle" not in chunk
+
+
 def main():
     load_env()
-    api_key = os.environ.get("ANTHROPIC_API_KEY")
-    if not api_key:
-        print("ERROR: ANTHROPIC_API_KEY not found", file=sys.stderr)
-        sys.exit(1)
-
-    # Collect all unique lesson titles across all book JSONs
+    # Collect unique titles of chunks that have no lesson_subtitle key yet
     unique_titles: set[str] = set()
     book_files = sorted(LIBRARY_DIR.glob("*.json"))
     for p in book_files:
         with open(p) as f:
             data = json.load(f)
         for c in data["chunks"]:
-            t = c.get("lesson_title")
-            if t:
-                unique_titles.add(t)
+            if needs_split(c):
+                unique_titles.add(c["lesson_title"])
+    if not unique_titles:
+        print("No lesson titles need splitting.")
+        return
+    api_key = os.environ.get("ANTHROPIC_API_KEY")
+    if not api_key:
+        print("ERROR: ANTHROPIC_API_KEY not found", file=sys.stderr)
+        sys.exit(1)
 
     titles = sorted(unique_titles)
-    print(f"Splitting {len(titles)} unique lesson titles with Haiku ...")
+    print(f"Splitting {len(titles)} unique lesson titles with {MODEL} ...")
 
     user_msg = "Split these titles:\n\n" + "\n".join(f"- {t}" for t in titles)
 
@@ -133,7 +138,12 @@ def main():
             .strip()
         )
 
-    by_input = {normalize(s["input"]): s for s in splits}
+    by_input = {
+        normalize(s["input"]): s for s in splits
+        if isinstance(s, dict) and isinstance(s.get("input"), str)
+        and isinstance(s.get("title"), str) and s["title"].strip()
+        and "subtitle" in s and isinstance(s["subtitle"], (str, type(None)))
+    }
     missing = [t for t in titles if normalize(t) not in by_input]
     if missing:
         print(f"WARNING: {len(missing)} titles missing from response:")
@@ -146,14 +156,14 @@ def main():
             data = json.load(f)
         updated = 0
         for c in data["chunks"]:
-            t = c.get("lesson_title")
-            if t and normalize(t) in by_input:
-                split = by_input[normalize(t)]
+            if needs_split(c) and normalize(c["lesson_title"]) in by_input:
+                split = by_input[normalize(c["lesson_title"])]
                 c["lesson_title"] = split["title"]
-                c["lesson_subtitle"] = split.get("subtitle")
+                c["lesson_subtitle"] = split["subtitle"]
                 updated += 1
-        with open(p, "w") as f:
-            json.dump(data, f, indent=2, ensure_ascii=False)
+        if updated:
+            with open(p, "w") as f:
+                json.dump(data, f, indent=2, ensure_ascii=False)
         print(f"  {data['book_id']}: updated {updated} chunks")
 
     usage = response.usage
