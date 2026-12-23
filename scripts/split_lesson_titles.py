@@ -83,12 +83,7 @@ def _extract_json_array(raw: str) -> str:
 
 def main():
     load_env()
-    api_key = os.environ.get("ANTHROPIC_API_KEY")
-    if not api_key:
-        print("ERROR: ANTHROPIC_API_KEY not found", file=sys.stderr)
-        sys.exit(1)
-
-    # Collect all unique lesson titles across all book JSONs
+    # Collect unique titles of chunks that have no lesson_subtitle key yet
     unique_titles: set[str] = set()
     book_files = sorted(LIBRARY_DIR.glob("*.json"))
     for p in book_files:
@@ -96,8 +91,15 @@ def main():
             data = json.load(f)
         for c in data["chunks"]:
             t = c.get("lesson_title")
-            if t:
+            if t and "lesson_subtitle" not in c:
                 unique_titles.add(t)
+    if not unique_titles:
+        print("No lesson titles need splitting.")
+        return
+    api_key = os.environ.get("ANTHROPIC_API_KEY")
+    if not api_key:
+        print("ERROR: ANTHROPIC_API_KEY not found", file=sys.stderr)
+        sys.exit(1)
 
     titles = sorted(unique_titles)
     print(f"Splitting {len(titles)} unique lesson titles with Haiku ...")
@@ -133,7 +135,11 @@ def main():
             .strip()
         )
 
-    by_input = {normalize(s["input"]): s for s in splits}
+    by_input = {
+        normalize(s["input"]): s for s in splits
+        if isinstance(s, dict) and isinstance(s.get("input"), str)
+        and isinstance(s.get("title"), str) and s["title"].strip()
+    }
     missing = [t for t in titles if normalize(t) not in by_input]
     if missing:
         print(f"WARNING: {len(missing)} titles missing from response:")
@@ -147,13 +153,14 @@ def main():
         updated = 0
         for c in data["chunks"]:
             t = c.get("lesson_title")
-            if t and normalize(t) in by_input:
+            if t and "lesson_subtitle" not in c and normalize(t) in by_input:
                 split = by_input[normalize(t)]
                 c["lesson_title"] = split["title"]
                 c["lesson_subtitle"] = split.get("subtitle")
                 updated += 1
-        with open(p, "w") as f:
-            json.dump(data, f, indent=2, ensure_ascii=False)
+        if updated:
+            with open(p, "w") as f:
+                json.dump(data, f, indent=2, ensure_ascii=False)
         print(f"  {data['book_id']}: updated {updated} chunks")
 
     usage = response.usage

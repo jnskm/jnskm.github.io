@@ -1,0 +1,1 @@
+{"status":"done","contract":"13b","items_met":[1,2,3,4],"files_changed":["scripts/migrate_to_github_io.sh","scripts/migrate_to_github_io_simple.sh","MIGRATION_GUIDE.md","scripts/split_lesson_titles.py","work/site-fixes/test_split_titles.py"],"test":"passes on working tree, fails on cca2280","independent_review":false}

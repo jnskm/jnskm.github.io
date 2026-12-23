@@ -1,5 +1,7 @@
 # Migration Guide: jnskm.com → jnskm.github.io
 
+**The migration is finished and both migration scripts are disabled.** The text below is kept for reference.
+
 This guide will help you migrate all the new features (collections, layouts, scripts) from `jnskm.com` to `jnskm.github.io`.
 
 ## Quick Migration
