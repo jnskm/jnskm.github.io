@@ -14,7 +14,16 @@ import job; automate streaming links as much as possible.
 | 15 | merge, push, live check | done | `main` b7a75c3 pushed 2026-12-22; 129 live files match the tested build; 25 of 25 Dependabot alerts fixed |
 | 16 | import job run 51181358538 | done | created `_music/exactly-as-you-are.md` (12ffedb); Apple lookup works from GitHub Actions; Spotify lookup failed with HTTP 400 (login rejected) |
 | 17 | handoff | done | `site-fixes/17-handoff-V01.md` |
-| 13 | local tools (HE-7, A4 to A8) | not started | |
+| 13 | contracts and local tools HE-7, A4 to A8 (workflow `wf_4b535da7-6f1`) | done | `site-fixes/13-contracts-V01.md`, `13a-` to `13d-*-V01.md` |
+| 13e-13h | verification and clarity review of 13a-13d (13e took about 10 minutes) | done; defects corrected in 20 | `site-fixes/13e-` to `13h-*-V01.md` |
+| 18 | shorten playlist "For drawing near to God", 60 to 15 songs (user decision 2026-12-23) | done | commit `site-fixes 18` |
+| 19 | playlist links on the Music page (user decision 2026-12-23) | done | commit `site-fixes 19` |
+| 20a-20d | corrections from 13e-13h | done | commits `site-fixes 20a` to `20d` |
+| 21a-21c | verification of 18-20 (workflow `wf_2194a51b-e17`) | done; 18 and 19 pass, defects in 20 corrected in 22 | `site-fixes/21a-` to `21c-*-V01.md` |
+| 22a-22b | corrections from 21a, 21b | done | commits `site-fixes 22a`, `22b` |
+| 23 | verification of 22 (subagent) | running | `site-fixes/23-verify-last-corrections-V01.md` |
+| 24 | handoff | done | `site-fixes/24-handoff-V01.md` |
+| 25 | merge, push, live check | not started; needs the user's approval | |
 
 ## Task: streaming-links
 

@@ -1,5 +1,15 @@
 # Session Handoff — JNSKM site
 
+## 2026-12-23 update: playlist links and local tool fixes, not yet published
+
+Full handoff: `work/site-fixes/24-handoff-V01.md`. Task index: `work/PROGRESS.md`.
+
+- Branch `task/site-fixes` holds the work; a push to `main` needs the user's approval.
+- The user confirmed the themes of the 9 songs. The Music page links to the 8 playlists.
+- Six questions for the user are listed in the full handoff.
+
+---
+
 ## 2026-12-22 update: code review, site fixes and import job published
 
 Full handoff: `work/site-fixes/17-handoff-V01.md`. Task index: `work/PROGRESS.md`.
