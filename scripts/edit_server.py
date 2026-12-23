@@ -12,6 +12,8 @@ Jekyll's --watch rebuilds and livereload refreshes after each save.
 Hard-wired safety: binds to 127.0.0.1 only; only these body sections are
 editable; slug must be a bare kebab-case name of an existing song file. This
 is never part of the published site — it runs only next to your local server.
+Requests need a local Host; POST also needs an Origin from ALLOWED_ORIGINS and
+Content-Type application/json, so other websites cannot write files.
 """
 
 import json
@@ -23,6 +25,7 @@ from urllib.parse import urlparse, parse_qs
 REPO_ROOT = Path(__file__).parent.parent
 MUSIC_DIR = REPO_ROOT / "_music"
 HOST, PORT = "127.0.0.1", 4001
+MAX_BODY = 1_000_000  # bytes
 
 EDITABLE_SECTIONS = {"Bible Verse", "Inspiration", "Lyrics", "Listen On"}
 ALLOWED_ORIGINS = {"http://127.0.0.1:4000", "http://localhost:4000"}
@@ -132,18 +135,20 @@ class Handler(BaseHTTPRequestHandler):
             return self._json(404, {"error": "not found"})
         try:
             length = int(self.headers.get("Content-Length", "0"))
+            if not 0 <= length <= MAX_BODY:
+                return self._json(400, {"error": "bad Content-Length"})
             data = json.loads(self.rfile.read(length).decode("utf-8"))
-        except (ValueError, json.JSONDecodeError):
+        except (ValueError, RecursionError):
             return self._json(400, {"error": "bad JSON"})
         if not isinstance(data, dict):
             return self._json(400, {"error": "JSON body must be an object"})
         slug = data.get("slug", "")
         section = data.get("section", "")
         content = data.get("content", "")
+        if not all(isinstance(v, str) for v in (slug, section, content)):
+            return self._json(400, {"error": "slug, section and content must be strings"})
         if section not in EDITABLE_SECTIONS:
             return self._json(400, {"error": "section not editable"})
-        if not isinstance(content, str):
-            return self._json(400, {"error": "content must be a string"})
         # Rule: lyrics are always capitalized line-by-line, automatically on save.
         if section == "Lyrics":
             content = normalize_lyrics(content)

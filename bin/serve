@@ -10,8 +10,20 @@ cd "$(dirname "$0")/.."
 python3 scripts/edit_server.py &
 EDIT_PID=$!
 JEKYLL_PID=
-trap 'kill "$EDIT_PID" $JEKYLL_PID 2>/dev/null || true; wait' EXIT
+stop_all() {
+  trap '' INT TERM HUP QUIT
+  kill "$EDIT_PID" 2>/dev/null || true
+  if [ -n "$JEKYLL_PID" ]; then
+    # INT is Jekyll's normal stop signal; KILL if it is still running after 5 seconds.
+    kill -INT "$JEKYLL_PID" 2>/dev/null || true
+    for _ in {1..50}; do kill -0 "$JEKYLL_PID" 2>/dev/null || break; sleep 0.1; done
+    kill -KILL "$JEKYLL_PID" 2>/dev/null || true
+  fi
+  wait
+}
+trap stop_all EXIT
 trap 'exit 130' INT
+trap 'exit 131' QUIT
 trap 'exit 143' TERM HUP
 
 # Not exec: exec discards the traps, which left the writer running.
