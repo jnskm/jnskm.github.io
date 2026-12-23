@@ -24,7 +24,7 @@ import job; automate streaming links as much as possible.
 | 23 | verification of 22 (subagent, about 6 minutes) | done; 10 of 10 corrections hold, 2 new defects corrected in 23b | `site-fixes/23-verify-last-corrections-V01.md` |
 | 23b | `bin/serve` process check; watcher start with a broken link | done; own tests only, not checked by a second agent | commit `site-fixes 23b` |
 | 24 | handoff | done | `site-fixes/24-handoff-V01.md` |
-| 25 | merge, push, live check | not started; needs the user's approval | |
+| 25 | merge, push, live check (user approved 2026-12-23) | done | `main` 46d84d0 pushed; 130 live files match the build; Music page has 8 playlist links; drawing-near lists 15 songs; 0 open Dependabot alerts |
 
 ## Task: streaming-links
 
