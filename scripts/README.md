@@ -67,7 +67,7 @@ kill <process-id>
    
    Or add it to a `.env` file in the project root:
    ```bash
-   echo "TINYPNG_API_KEY=your-api-key-here" > .env
+   printf '\nTINYPNG_API_KEY=your-api-key-here\n' >> .env
    source .env
    ```
 

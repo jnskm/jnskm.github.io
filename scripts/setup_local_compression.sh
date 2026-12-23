@@ -17,7 +17,10 @@ if [ -z "$TINYPNG_API_KEY" ]; then
   fi
   
   # Add to .env file
-  echo "TINYPNG_API_KEY=$api_key" > .env
+  touch .env && new_env=$(mktemp) || exit 1
+  KEY="$api_key" awk '/^[[:space:]]*(export[[:space:]]+)?TINYPNG_API_KEY=/ { $0 = substr($0, 1, index($0, "=")) ENVIRON["KEY"]; found = 1 } { print }
+    END { if (!found) print "TINYPNG_API_KEY=" ENVIRON["KEY"] }' .env > "$new_env" && cat "$new_env" > .env || exit 1
+  rm -f "$new_env"
   echo ""
   echo "✅ API key saved to .env file"
   echo ""
@@ -31,20 +34,14 @@ else
 fi
 
 # Check if pre-commit hook is installed
-if [ -f .git/hooks/pre-commit ]; then
+if [ -x .git/hooks/pre-commit ]; then
   echo "✅ Git pre-commit hook is installed"
   echo "   Images will be automatically compressed when you commit"
 else
-  echo "⚠️  Git pre-commit hook not found"
-  echo "   Run: cp scripts/pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit"
+  echo "⚠️  Git pre-commit hook not installed; images are not compressed on commit"
+  echo "   Compress manually: ruby scripts/compress_images.rb"
 fi
 
 echo ""
 echo "Setup complete!"
-echo ""
-echo "Automatic compression is now enabled:"
-echo "  - Images will be compressed automatically when you commit them"
-echo "  - No manual steps needed!"
-echo ""
-echo "To test, add an image to assets/images/books/ and commit it."
 

@@ -26,7 +26,11 @@ compress_image() {
   
   # Create backup
   backup_path="${image_path}.backup"
-  cp "$image_path" "$backup_path"
+  n=1
+  while [ -e "$backup_path" ] && ! cmp -s "$image_path" "$backup_path"; do
+    n=$((n + 1)); backup_path="${image_path}.${n}.backup"
+  done
+  cp "$image_path" "$backup_path" || return 1
   
   # Compress using TinyPNG API
   response=$(curl -s -w "\n%{http_code}" \
@@ -43,7 +47,10 @@ compress_image() {
     
     if [ -n "$output_url" ]; then
       # Download compressed image
-      curl -s --user "api:$TINYPNG_API_KEY" "$output_url" -o "$image_path"
+      tmp="${backup_path}.download"
+      code=$(curl -s -w '%{http_code}' --user "api:$TINYPNG_API_KEY" "$output_url" -o "$tmp") &&
+        [ "$code" = 200 ] && [ -s "$tmp" ] && mv "$tmp" "$image_path" ||
+        { echo "  ✗ Error: download failed; image not changed"; rm -f "$tmp"; return 1; }
       
       # Calculate savings
       original_size=$(stat -f%z "$backup_path" 2>/dev/null || stat -c%s "$backup_path" 2>/dev/null)
@@ -56,13 +63,11 @@ compress_image() {
       return 0
     else
       echo "  ✗ Error: Could not extract output URL from response"
-      mv "$backup_path" "$image_path"
       return 1
     fi
   else
     echo "  ✗ Error compressing image: HTTP $http_code"
     echo "  Response: $body"
-    mv "$backup_path" "$image_path"
     return 1
   fi
 }
@@ -83,7 +88,8 @@ else
     exit 1
   fi
   
-  image_files=("$books_dir"/*.{jpg,jpeg,png,webp} 2>/dev/null)
+  shopt -s nullglob
+  image_files=("$books_dir"/*.{jpg,jpeg,png,webp})
   
   if [ ${#image_files[@]} -eq 0 ] || [ ! -f "${image_files[0]}" ]; then
     echo "No images found in $books_dir"
