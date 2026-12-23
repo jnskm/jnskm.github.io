@@ -38,7 +38,8 @@ signal.signal(signal.SIGINT, stop); open("{d}/jpid", "w").write(str(os.getpid())
         for want, kw in [(403, {"Origin": None}), (403, {"Origin": "http://evil.example"}), (403, {"Host": evil}),
                          (403, {"method": "GET", "Host": evil}), (415, {"Content-Type": "text/plain"}),
                          (415, {"Content-Type": None}), (400, {"body": "[1]"}), (400, {"body": '{"slug": 1, "section": "Lyrics"}'}),
-                         (400, {"body": '{"slug": "a", "section": []}'}), (400, {"body": "[" * 100000}), (400, {"Content-Length": "-1"}), (400, {"Content-Length": "9999999"})]:
+                         (400, {"body": '{"slug": "a", "section": []}'}), (400, {"body": "[" * 100000}),
+                         (400, {"body": '{"slug": "a", "section": "Lyrics", "content": "\\ud83d"}'}), (400, {"Content-Length": "-1"}), (400, {"Content-Length": "9999999"})]:
             with self.subTest(**kw):
                 self.assertEqual((self.req(**kw), self.song.read_text()), (want, "## Lyrics\nold\n"))
     def test_allowed(self):
@@ -56,6 +57,13 @@ signal.signal(signal.SIGINT, stop); open("{d}/jpid", "w").write(str(os.getpid())
         def twice(): os.killpg(self.p.pid, signal.SIGINT); time.sleep(0.4); os.killpg(self.p.pid, signal.SIGINT)
         self.stopped("20", twice, "1.5")
     def test_hung_child_is_killed(self): self.stopped("60", lambda: self.p.terminate(), "60")
+    def test_ended_writer_is_not_signalled(self):
+        with socket.socket() as s:  # port in use: the writer ends at start
+            s.bind(("127.0.0.1", self.port)); s.listen()
+            serve = self.d / "bin/serve"; log = self.d / "kills"
+            serve.write_text(serve.read_text().replace("stop_all() {", f'kill() {{ echo "$@" >> "{log}"; builtin kill "$@"; }}\nstop_all() {{', 1))
+            self.start(); time.sleep(1); self.p.terminate(); self.p.wait(9)
+        self.assertEqual(log.read_text().split(), ["-INT", (self.d / "jpid").read_text()])
     def test_term(self): self.stopped("20", lambda: self.p.terminate())
     def test_normal_exit(self): self.stopped("1", lambda: None)
 unittest.main()

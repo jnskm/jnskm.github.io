@@ -10,14 +10,16 @@ cd "$(dirname "$0")/.."
 python3 scripts/edit_server.py &
 EDIT_PID=$!
 JEKYLL_PID=
+# A saved process id can be reused after its process ends; signal only our own running jobs.
+running() { [ -n "$1" ] && jobs -pr | grep -qx "$1"; }
 stop_all() {
   trap '' INT TERM HUP QUIT
-  kill "$EDIT_PID" 2>/dev/null || true
-  if [ -n "$JEKYLL_PID" ]; then
+  if running "$EDIT_PID"; then kill "$EDIT_PID" 2>/dev/null || true; fi
+  if running "$JEKYLL_PID"; then
     # INT is Jekyll's normal stop signal; KILL if it is still running after 5 seconds.
     kill -INT "$JEKYLL_PID" 2>/dev/null || true
-    for _ in {1..50}; do kill -0 "$JEKYLL_PID" 2>/dev/null || break; sleep 0.1; done
-    kill -KILL "$JEKYLL_PID" 2>/dev/null || true
+    for _ in {1..50}; do running "$JEKYLL_PID" || break; sleep 0.1; done
+    if running "$JEKYLL_PID"; then kill -KILL "$JEKYLL_PID" 2>/dev/null || true; fi
   fi
   wait
 }

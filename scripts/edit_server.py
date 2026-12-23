@@ -83,6 +83,8 @@ def normalize_lyrics(lyrics: str) -> str:
 
 
 class Handler(BaseHTTPRequestHandler):
+    timeout = 10  # seconds; ends a request whose body is shorter than its Content-Length
+
     def _cors(self):
         origin = self.headers.get("Origin", "")
         if origin in ALLOWED_ORIGINS:
@@ -121,7 +123,7 @@ class Handler(BaseHTTPRequestHandler):
         path = song_path(slug)
         if not path:
             return self._json(404, {"error": "unknown song"})
-        content = read_section(path.read_text(), section)
+        content = read_section(path.read_text(encoding="utf-8"), section)
         if content is None:
             return self._json(404, {"error": "section not found in file"})
         self._json(200, {"content": content})
@@ -155,10 +157,14 @@ class Handler(BaseHTTPRequestHandler):
         path = song_path(slug)
         if not path:
             return self._json(404, {"error": "unknown song"})
-        new_text = write_section(path.read_text(), section, content)
+        new_text = write_section(path.read_text(encoding="utf-8"), section, content)
         if new_text is None:
             return self._json(404, {"error": "section not found in file"})
-        path.write_text(new_text)
+        try:
+            data = new_text.encode("utf-8")  # before opening the file, which empties it
+        except UnicodeEncodeError:
+            return self._json(400, {"error": "content has an invalid character"})
+        path.write_bytes(data)
         print(f"  saved: {section} -> _music/{slug}.md")
         self._json(200, {"ok": True})
 
