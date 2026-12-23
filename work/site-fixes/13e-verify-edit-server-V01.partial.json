@@ -1,0 +1,76 @@
+{
+ "verdict": "Contract items 1-5 hold, with item 5 limited to the exits it names. Two low-severity bin/serve cases outside the contract leave processes: Ctrl-backslash, and a second Ctrl-C while Jekyll is still stopping. Real Jekyll was not run by this verifier.",
+ "contract_items": [
+  {
+   "item": "1. POST with missing or disallowed Origin gets 403 and changes no file",
+   "holds": true,
+   "evidence": "Raw sockets: missing, null, empty and 7 other origin variants all 403, file same. Headless Chrome 159: fetch, no-cors, beacon and sandboxed iframe from evil.test and from 127.0.0.1 on another port changed no file; the cca2280 control was changed by the text/plain, no-cors, beacon and iframe requests."
+  },
+  {
+   "item": "2. GET or POST with another Host gets 403",
+   "holds": true,
+   "evidence": "8 Host variants and no Host: 403 for GET and POST. Chrome page at http://rebind.test:4711 mapped to 127.0.0.1: GET and POST 403; the cca2280 control returned the section and wrote the file."
+  },
+  {
+   "item": "3. Non-JSON media type gets 415; non-object JSON gets 400",
+   "holds": true,
+   "evidence": "9 non-JSON types, including missing, empty and 'text/plain; application/json': 415. Bodies [], null, a string, a number: 400. application/json with charset or in upper case: 200."
+  },
+  {
+   "item": "4. inline-edit.js requests from 127.0.0.1:4000 and localhost:4000 still work",
+   "holds": true,
+   "evidence": "The real inline-edit.js in headless Chrome, on ports 4710/4711: Edit loaded and Save wrote Bible Verse and Lyrics from both host names. The page was a minimal HTML page, not a Jekyll page."
+  },
+  {
+   "item": "5. Neither writer nor Jekyll remains after Ctrl-C, TERM or normal exit",
+   "holds": true,
+   "evidence": "bin/serve started from interactive zsh in a pty, with a stub ruby: typed Ctrl-C rc 130, TERM rc 143, HUP rc 143, exit 0, exit 7: 0 processes remained. cca2280 left the writer in every one of those cases except TERM to the whole group. A second Ctrl-C during a slow stop is reported as a defect."
+  }
+ ],
+ "defects": [
+  {
+   "location": "bin/serve:13-15",
+   "defect": "Ctrl-backslash (SIGQUIT) ends the script and leaves both the writer and the Jekyll stub running.",
+   "is_true": "reproduced",
+   "matters": "Low. It is an unusual way to stop the server and is not named in the contract. The next start then finds the ports in use.",
+   "evidence": "new: rc=131, remaining 2, writer port open. cca2280: rc=131, only the writer remained. Background children of a non-interactive bash ignore SIGQUIT.",
+   "introduced_by_change": true,
+   "suggested_fix": "Add: trap 'exit 131' QUIT. The leftover writer existed before; the leftover Jekyll is new."
+  },
+  {
+   "location": "bin/serve:13",
+   "defect": "A second Ctrl-C while Jekyll is still stopping interrupts the wait in the EXIT trap; the script returns before Jekyll has ended.",
+   "is_true": "reproduced",
+   "matters": "Low. TERM was already sent, so a process that honors TERM ends by itself. One that never ends would remain.",
+   "evidence": "Stub needing 1 s to stop, second Ctrl-C after 0.3 s: rc=130, stub still running 0.4 s later. Whether real Jekyll stops slowly enough to show this was not tested.",
+   "introduced_by_change": true,
+   "suggested_fix": "Ignore INT and TERM at the start of the EXIT trap (trap '' INT TERM), with a time limit followed by KILL."
+  },
+  {
+   "location": "bin/serve:13",
+   "defect": "Stopping with Ctrl-C prints a Jekyll SignalException (SIGTERM) backtrace.",
+   "is_true": "read-only",
+   "matters": "Low. Output only; it can look like a crash.",
+   "evidence": "Seen in the implementer's real-Jekyll logs 13a-ctrl-c.log and 13a-term.log. Jekyll serve.rb traps INT for a normal shutdown and does not trap TERM there.",
+   "introduced_by_change": true,
+   "suggested_fix": "Send INT to Jekyll first and TERM only if it is still running after a short time."
+  },
+  {
+   "location": "scripts/edit_server.py:134-150",
+   "defect": "From an allowed origin, a non-string slug or section, or deeply nested JSON, raises an exception and closes the connection with no reply. Content-Length -1 or larger than the body blocks the thread until the client closes, then writes the file if the JSON is valid.",
+   "is_true": "reproduced",
+   "matters": "Low. Requests with a disallowed Origin or Host are rejected before the body is read (length -1 with an evil origin: 403).",
+   "evidence": "TypeError and RecursionError in stderr, no response; same on cca2280.",
+   "introduced_by_change": false,
+   "suggested_fix": "Return 400 unless slug and section are strings and 0 <= length <= a set limit; add a socket timeout."
+  }
+ ],
+ "not_checked": [
+  "Real Jekyll start and stop; only the implementer's logs were read.",
+  "Closing the terminal window: my test was invalid because closing the pty blocked until the stub ended by itself. HUP sent to the script was tested.",
+  "Editing on a page built by Jekyll, and livereload after a save.",
+  "Browsers other than Chrome 159. The rebinding check ran with Chrome's local-network-access checks disabled, because those checks blocked the cca2280 control too; name resolution was simulated with host-resolver-rules.",
+  "bash versions other than /bin/bash; no other bash was found on PATH.",
+  "Whether the background Jekyll's changed stdin affects interactive debugging."
+ ]
+}
