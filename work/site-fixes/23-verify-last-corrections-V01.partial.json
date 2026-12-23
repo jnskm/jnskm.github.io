@@ -1,0 +1,102 @@
+{
+ "meta": {
+  "task": "site-fixes",
+  "chunk": "23-verify-last-corrections",
+  "version": "V01",
+  "status": "done",
+  "started": "2026-12-23 12:02:46 PST",
+  "finished": "2026-12-23 12:08:43 PST",
+  "record": "/Users/jnskm/Documents/Code/jnskm.github.io/work/site-fixes/23-verify-last-corrections-V01.md"
+ },
+ "verdict": "All ten targeted defects are corrected. The commits introduced two defects. N1 (bin/serve:14): the new running() check sometimes returns false for a running writer, and bin/serve then hangs on stop and ignores Ctrl-C and TERM; a one-line correction is recommended before closing. N2 (watch_images.rb:17-18): a broken symbolic link in a cover folder now ends the watcher at start; low effect. Andon-cord: not pulled, because N1 can be corrected by revision.",
+ "targeted": [
+  {
+   "id": "21a-1",
+   "defect": "bin/serve signals saved process ids that can be reused",
+   "corrected": true,
+   "evidence": "Every kill call logged: 7270188 signalled ended ids (writer_dead, ctrl_c, jekyll_exits); cb16ff3 signalled only live children in the same 5 cases. Actual id reuse was not repeated. The correction introduced N1."
+  },
+  {
+   "id": "21a-2",
+   "defect": "lone surrogate empties the song file; non-UTF-8 locale",
+   "corrected": true,
+   "evidence": "7270188: no reply, file 0 bytes. cb16ff3: 400, file unchanged. Korean text and emoji saved and read under en_US.ISO8859-1."
+  },
+  {
+   "id": "21a-3",
+   "defect": "no socket timeout",
+   "corrected": true,
+   "evidence": "Short body: connection closed after 10.0 s, file unchanged. A body sent in 3 parts over 12 s was saved. The missing 400 reply is the accepted open item."
+  },
+  {
+   "id": "21b-1",
+   "defect": "shell: partial download replaces the image",
+   "corrected": true,
+   "evidence": "curl exit 18 and 56 with status 200: before rc 0 and PART installed; after rc 1, original kept, no temporary file left."
+  },
+  {
+   "id": "21b-2",
+   "defect": "watcher skips files first seen after 5 s",
+   "corrected": true,
+   "evidence": "5 files saved together plus one moved in with an old mtime, 1.5 s per request: before 2 of 6 compressed, after 6 of 6 with exactly 6 requests. A save during compression was compressed next. The correction introduced N2."
+  },
+  {
+   "id": "21b-4",
+   "defect": "Ruby exits 0 on failure, so the hook stages the working file",
+   "corrected": true,
+   "evidence": "Installed hook with HTTP 429: before UNSTAGED was committed; after STAGED was committed. A mixed run (good, missing, good) exits 1 and still processes the third file. On success the hook commits the compressed file."
+  },
+  {
+   "id": "21b-6",
+   "defect": "chmod before cmp in the shell script",
+   "corrected": true,
+   "evidence": "Read in the diff; mode 640 kept in the run. The remaining gap is the accepted open item."
+  },
+  {
+   "id": "21b-7",
+   "defect": "Ruby: empty 200 body replaces the image",
+   "corrected": true,
+   "evidence": "Empty and nil bodies: before 0-byte image and rc 0; after image kept and rc 1."
+  },
+  {
+   "id": "21b-8",
+   "defect": "setup fails on a non-UTF-8 byte",
+   "corrected": true,
+   "evidence": "Latin-1 byte, LC_ALL=en_US.UTF-8: before rc 1; after .env equals the expected bytes. CRLF and last line without newline kept."
+  },
+  {
+   "id": "21b-9",
+   "defect": "README omits the music folder and sizes",
+   "corrected": true,
+   "evidence": "Read: lines 43 and 81 match the code. The shell-script section still correctly names only books."
+  }
+ ],
+ "new_defects": [
+  {
+   "id": "N1",
+   "where": "bin/serve:14",
+   "true": true,
+   "introduced_by": "f96a8bb (22a)",
+   "matters": "Moderate effect, low frequency: about 0.1% to 0.2% of stops in the timing test. When it occurs, bin/serve does not return, ignores Ctrl-C and TERM, and the writer keeps port 4001 until SIGKILL. Should be corrected before this work is closed; the change is one line.",
+   "what": "`jobs -pr | grep -qx` runs under `set -o pipefail`. grep -q can exit at the first matching line while jobs is still writing the second; jobs then ends with SIGPIPE (141) and running() returns false for a process that is running. Measured in the writer position only: 18 of 12,000 calls had status '141 0' (14 and 4 of 6,000 in two loops run at the same time); 0 of 12,000 in the Jekyll position. An earlier loop had 3 false results in 6,000 calls. When the writer check is false, the writer is not signalled and the final `wait` does not return, with INT and TERM ignored. This effect was shown by forcing one false result in the real script; it was not observed in an unforced stop.",
+   "fix": "running() { [ -n \"$1\" ] && jobs -pr | grep -x \"$1\" >/dev/null; }   (0 false results in 24,000 calls)"
+  },
+  {
+   "id": "N2",
+   "where": "scripts/watch_images.rb:17-18",
+   "true": true,
+   "introduced_by": "cb16ff3 (22b)",
+   "matters": "Low: neither cover folder contains a symbolic link now, and the watcher shows the error if it runs in a terminal. With the nohup command from the README, which discards output, there is no message.",
+   "what": "The start-up File.mtime calls are outside the loop's rescue. A broken symbolic link in a cover folder (or, by reading, a file deleted between glob and mtime) ends the watcher with Errno::ENOENT. The previous version logged the error, stayed running and compressed the other file in the same test.",
+   "fix": "Use .select { |path| File.exist?(path) } before .to_h, or rescue ENOENT per file."
+  }
+ ],
+ "not_checked": [
+  "The real TinyPNG service, real images and the real .env.",
+  "Actual process id reuse with the new bin/serve; real Jekyll; Ctrl-C from a real terminal; bash versions other than /bin/bash 3.2.57 (the only bash on this PATH).",
+  "An unforced hang of bin/serve; the rate comes from a loop of the same function, run while other tests were running.",
+  "Saving from a real browser after 22a (sockets only); Python versions other than 3.11.3.",
+  "The committed test files work/site-fixes/test_* were neither run nor reviewed.",
+  "Linux; the stat -c branches of the shell script."
+ ]
+}
