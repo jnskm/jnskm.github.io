@@ -20,7 +20,7 @@ Thou wilt show me the path of life: In thy presence is fulness of joy; In thy ri
 ## Lyrics
 <pre class="lyrics-content">
 In the morning, quiet and still
-We sing with the Lord, if we will
+We sit with the Lord, if we will
 He is near, we feel His love
 Like sunlight pouring from above
 

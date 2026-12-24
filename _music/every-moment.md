@@ -70,7 +70,7 @@ Step by step, I walk in grace
 This love’s too deep to second guess
 이 혼란 속에도 평안해
 
-Pray without season, that’s the move
+Pray without ceasing, that’s the move
 Let the Spirit set the groove
 In all my ways, acknowledge You
 You make every path brand new

@@ -45,6 +45,8 @@ import job; automate streaming links as much as possible.
 | 43 | lyrics on 66 song pages from the Keynote files, compared with audio transcripts; 24 pages have none | done locally; not pushed; longer than 5 minutes (transcription) | `site-fixes/43-lyrics-V01.md` |
 | 44 | themes for the 22 new songs; song library, playlists and homepage data rebuilt | done; all themes approved by the owner 2026-12-24; not pushed | `site-fixes/44-themes-and-library-V01.md` |
 | 45a-45f | check of the lyrics by six agents (workflow `wf_a745b477-5ab`, 185 s) | done; certain English errors corrected in 43 | `site-fixes/45-agents-V01.md` |
+| 46-47 | lyrics on 20 more song pages: 15 from the owner's text, 5 from recordings; 4 pages have none | done locally; 5 songs wait for the owner's check; not pushed | `site-fixes/46-more-lyrics-V01.md` |
+| 48a-48b | check of 46-47 by two agents (workflow `wf_245a3701-9fb`, 86 s) | done; corrections in 46-47 | `site-fixes/48-agents-V01.md` |
 | -- | open after 40: 22 new songs and "Exactly As You Are" have no themes, so they are in no playlist; `data/library` rebuild needs the two "you-see-me" songs separated; playlist layout finds a song page only by its YouTube link; Short imported before the full video keeps the page | waits for the user | `site-fixes/38-*`, `39b-*` |
 
 ## Task: streaming-links

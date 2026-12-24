@@ -20,7 +20,7 @@ I got two fish, five loaves
 That’s all I got,
 But I let it go
 
-Put it in your hands, Lord,
+Put it in Your hands, Lord,
 Take control
 You can make a miracle from my soul
 
@@ -31,7 +31,7 @@ To make a big stand.
 
 But You don’t need a lot
 To make it stretch...
-You’re the one
+You’re the One
 Who multiplies every step
 
 Maybe I got doubt,

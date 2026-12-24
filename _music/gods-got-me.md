@@ -32,8 +32,8 @@ Walking with me through the highs and lows
 Trouble comes, but I already know
 God’s got me, yeah, He’s in control
 
-Every morning I get ready, pray
-To the Lord, keep my mind steady
+Every morning I get ready
+Pray to the Lord, keep my mind steady
 He holds my hand, won’t let me fall
 He’s my help through it all
 
@@ -48,7 +48,7 @@ God’s got me, yeah, He’s in control
 I don’t stress when the storm gets loud
 God’s on my side and I say it proud
 He beat the world, He paid the cost
-I might feel shaken, but I’m not lost
+I might feel shaken, but I’m…
 
 God’s got me, I ain’t letting go
 Walking with me through the highs and lows
