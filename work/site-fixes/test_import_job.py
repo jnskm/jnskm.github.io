@@ -52,4 +52,16 @@ U = "https://m/1"; f = '---\ntitle: "S"\n# part ---\nyoutube: "x"\n---\nbody\n--
 ok("set_link: '---' in a comment and in the body", sl.set_link(f, "spotify", U) == f.replace('"x"\n', f'"x"\nspotify: "{U}"\n'))
 ok("set_link: page without front matter is unchanged", sl.set_link("youtube: x\n", "spotify", U) == "youtube: x\n")
 d, code, tr, *_ = run([vid(A, "🎵🎵")]); ok("emoji-only title gets a file name", (d / "_music" / f"{A.lower()}.md").exists())
+def with_page(videos, youtube):
+    keep = m.fill_links; seen = []
+    def fill(): seen.append({p.name: p.read_text() for p in m.MUSIC_DIR.iterdir()}); return keep()
+    real_load = m.load_tracked_videos
+    def load(): (m.MUSIC_DIR / "gods-got-me.md").write_text(f'---\ntitle: "God\'s Got Me"\nyoutube: "{youtube}"\nspotify: "{U}"\n---\nbody\n'); return real_load()
+    m.load_tracked_videos, m.fill_links = load, fill
+    try: return run(videos)
+    finally: m.load_tracked_videos, m.fill_links = real_load, keep
+d, code, tr, *_ = with_page([vid(A, "Christian Songs - God’s Got Me (inspired by John 16:33)")], ""); t = (d / "_music/gods-got-me.md").read_text()
+ok("a video for a song page without a video goes on that page", len(list((d / "_music").iterdir())) == 1 and f'youtu.be/{A}"' in t and f"watch?v={A}" in t and U in t and t.endswith("---\nbody\n") and tr == {A})
+d, *_ = with_page([vid(A, "God's Got Me")], f"https://youtu.be/{B}"); ok("a page that has another video keeps it; the new video gets its own page", B in (d / "_music/gods-got-me.md").read_text() and len(list((d / "_music").iterdir())) == 2)
+d, *_ = with_page([vid(A, "God's Got Me Too")], ""); ok("a different title gets its own page", A not in (d / "_music/gods-got-me.md").read_text() and len(list((d / "_music").iterdir())) == 2)
 print("failures:", fails); sys.exit(bool(fails))

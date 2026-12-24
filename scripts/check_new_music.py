@@ -5,7 +5,8 @@ Check for new music releases on YouTube and create Jekyll music entries.
 This script:
 1. Uses the YouTube Data API to fetch ALL videos from a playlist
 2. Compares against previously tracked videos AND existing _music/ files
-3. Creates new _music/ entries for any new videos
+3. Creates new _music/ entries for any new videos, or adds the video to the page
+   that the song already has (songs released on Spotify before YouTube)
 4. Fills empty streaming links on all song pages (streaming_links.py)
 """
 
@@ -19,7 +20,7 @@ from urllib.error import URLError, HTTPError
 from io import BytesIO
 from slugify import slugify
 
-from streaming_links import fill_links
+from streaming_links import fill_links, set_link, title_key
 
 # PIL is optional - if not available, thumbnails won't be downloaded
 try:
@@ -398,6 +399,24 @@ def extract_bible_verse(description: str) -> str:
     return ""
 
 
+def add_video_to_existing_page(video: dict) -> bool:
+    """
+    Put the video link on a page that has the same title and no YouTube link.
+    Returns False when there is no such page.
+    """
+    key = title_key(clean_title(video['title']))
+    for path in sorted(MUSIC_DIR.glob('[!_]*.md')):
+        text = path.read_text(encoding='utf-8')
+        title = re.search(r'^title:\s*"?(.*?)"?\s*$', text, re.M)
+        if key and title and title_key(title.group(1)) == key:
+            new = set_link(text, 'youtube', f'https://youtu.be/{video["video_id"]}')
+            if new != text:
+                path.write_text(new, encoding='utf-8')
+                print(f"Added the video to {path.name}")
+                return True
+    return False
+
+
 def create_music_entry(video: dict) -> Path:
     """
     Create a Jekyll music entry file for a video.
@@ -579,7 +598,8 @@ def main():
     failed = False
     for video in new_videos:
         try:
-            create_music_entry(video)
+            if not add_video_to_existing_page(video):
+                create_music_entry(video)
             created_titles.append(clean_title(video['title']))
             tracked.add(video['video_id'])
         except Exception as e:
