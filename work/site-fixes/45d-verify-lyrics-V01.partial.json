@@ -1,0 +1,159 @@
+{
+ "songs": [
+  {
+   "slug": "light",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "Let ‘em feel",
+     "problem": "Opening quotation mark used where an apostrophe belongs; the slide has the same mark. Typographic only.",
+     "suggestion": "Let ’em feel",
+     "certain": true
+    }
+   ],
+   "evidence": "All lyrics slides viewed; page text and order match them. Transcript follows the page from 0:24 to the end; the first five lines (0:00-0:24) were not recognized by Whisper and rest on the slides."
+  },
+  {
+   "slug": "more-of-you",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All lyrics slides viewed; page text and order match them. Transcripts tr and tr4 cover all sections in page order, except the two lines from 'Closer than the air', the line 더 원해요 주님 and most Korean verse wording, which rest on the slides (the Korean verse appears translated in tr)."
+  },
+  {
+   "slug": "more-than-sparrows",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "“child, you’re worth",
+     "problem": "Quoted sentence starts with a lowercase letter, while every other line on the page starts with a capital. Cosmetic.",
+     "suggestion": "“Child, you’re worth",
+     "certain": true
+    },
+    {
+     "line": "Still light our souls",
+     "problem": "Whisper hears 'To light our souls'; the slide has 'Still'. One word, meaning nearly the same.",
+     "suggestion": "Owner to confirm by listening; keep the slide wording otherwise",
+     "certain": false
+    }
+   ],
+   "evidence": "All lyrics slides viewed; page text and order match them. Transcript covers every stanza in page order."
+  },
+  {
+   "slug": "my-shepherd",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "함께 하시네 (3 times)",
+     "problem": "Korean spacing: 함께하다 is one word in standard spelling; the slides have the same spacing. Does not change meaning.",
+     "suggestion": "함께하시네",
+     "certain": true
+    },
+    {
+     "line": "Even when I walked",
+     "problem": "Whisper hears 'walk'; the slide has 'walked', which fits the past tense of the verse. Small difference.",
+     "suggestion": "Keep unless the owner hears 'walk'",
+     "certain": false
+    }
+   ],
+   "evidence": "All lyrics slides viewed; page text and order match them. Transcript covers every stanza in page order."
+  },
+  {
+   "slug": "my-shepherd-rmx-ko-20250414",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "함께 하시네 (3 times)",
+     "problem": "Korean spacing: 함께하다 is one word in standard spelling; the slides have the same spacing. Does not change meaning.",
+     "suggestion": "함께하시네",
+     "certain": true
+    },
+    {
+     "line": "주와 함께 해",
+     "problem": "Korean spacing: 함께하다 is one word in standard spelling; the slides have the same spacing. Does not change meaning.",
+     "suggestion": "주와 함께해",
+     "certain": true
+    },
+    {
+     "line": "쉴만한 물가로",
+     "problem": "Korean spacing: the dependent noun 만 is written apart; the slide has the same spacing. Does not change meaning.",
+     "suggestion": "쉴 만한 물가로",
+     "certain": true
+    }
+   ],
+   "evidence": "All lyrics slides viewed; page text and order match them. Transcript covers every stanza in page order. Outside the lyrics: the title slides read RMXKO20260414 while the page slug has 20250414; which date is right was not determined."
+  },
+  {
+   "slug": "never-alone",
+   "is_this_song": true,
+   "complete": "uncertain",
+   "defects": [
+    {
+     "line": "(after the last chorus)",
+     "problem": "Whisper hears a closing line 'Keep walking... with the Lord' at 2:20 that is on neither the page nor the slides. It is an outro line, not a verse.",
+     "suggestion": "Owner to confirm by listening, then add or leave out",
+     "certain": false
+    }
+   ],
+   "evidence": "All lyrics slides viewed; page text and order match them. Transcript covers every written stanza in page order; only the outro is in question."
+  },
+  {
+   "slug": "never-changes",
+   "is_this_song": true,
+   "complete": "uncertain",
+   "defects": [
+    {
+     "line": "(after the last 'You remain the same')",
+     "problem": "Whisper (tr4, 4:12-4:36) hears short phrases such as 'You're love', 'You're alive' that are on neither the page nor the slides. They may be recognition errors on held notes.",
+     "suggestion": "Owner to confirm by listening",
+     "certain": false
+    }
+   ],
+   "evidence": "All lyrics slides viewed; page text and order match them. Transcripts confirm most sections in page order. 'Bodies weaken / Years go by' was not recognized (2:42-3:00) and rests on the slides, as does 'my hope is found'."
+  },
+  {
+   "slug": "never-let-go",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All lyrics slides viewed; page text and order match them. tr and tr4 together cover every stanza in page order."
+  },
+  {
+   "slug": "new-perspective",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All lyrics slides viewed; page text and order match them. tr, tr3 and tr4 together cover the sections in page order; 'Restless nights' to 'things right' were not recognized and rest on the slides. The mixed line 'But from 위에서' is on the slide and treated as style."
+  },
+  {
+   "slug": "one-more-step",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "His steady love",
+     "problem": "Whisper hears 'a steady love'; the slide has 'His'. One word.",
+     "suggestion": "Keep the slide wording unless the owner hears 'a'",
+     "certain": false
+    }
+   ],
+   "evidence": "All lyrics slides viewed; page text and order match them. Transcript covers every stanza in page order. The deck's closing title slide shows another song's title (Beloved); that text is not on the page."
+  },
+  {
+   "slug": "only-jesus",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All lyrics slides viewed; page text and order match them. Transcript covers every stanza in page order."
+  }
+ ],
+ "not_checked": [
+  "Audio was not listened to; only Whisper transcripts were read.",
+  "Slides were viewed as contact sheets (480x270 per slide), so letter-level Korean and punctuation on slides was read at reduced size.",
+  "Page front matter, titles, scripture references and rendered HTML were not checked."
+ ]
+}

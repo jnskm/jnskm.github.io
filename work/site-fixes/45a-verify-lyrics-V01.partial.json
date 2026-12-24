@@ -1,0 +1,138 @@
+{
+ "meta": {
+  "task": "site-fixes",
+  "chunk": "45a verify-lyrics",
+  "version": "V01",
+  "status": "done",
+  "created": "2026-12-24T11:10:37-08:00"
+ },
+ "songs": [
+  {
+   "slug": "99-and-one",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All slides viewed: text and order match the page. Transcript covers every stanza in order. Cosmetic only: straight and curly apostrophes are mixed (also on the slides). The slide folder ends with a title slide of another song; it is not on the page."
+  },
+  {
+   "slug": "be-still",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All slides viewed: text and order match the page. Transcript covers every stanza in order."
+  },
+  {
+   "slug": "be-still-rmx20250501",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All slides viewed: text and order match the page. Transcript plus new windows at 0-36 s cover every stanza. Outside the lyrics: the title slides say Psalm 18:30, while the file name and page say Psalm 46."
+  },
+  {
+   "slug": "beloved",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All slides viewed: text and order match the page. New windows at 165-203 s confirm the last chorus, which the supplied transcript lost."
+  },
+  {
+   "slug": "beyond",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All slides viewed: text and order match the page. Transcripts cover every stanza. Whisper hears \"redefined\" where page and slides have \"redefine\"; not counted as a defect."
+  },
+  {
+   "slug": "blessed",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All slides viewed: text and order match the page. Transcript covers every stanza in order. Outside the lyrics: the title slide says Matthew 5:2-10, the file name 5:3-10."
+  },
+  {
+   "slug": "breathe-my-soul",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All slides viewed: text and order match the page. Transcript covers every stanza in order."
+  },
+  {
+   "slug": "cant-feel",
+   "is_this_song": true,
+   "complete": "uncertain",
+   "defects": [
+    {
+     "line": "Searchin’ through the night Tryna hold",
+     "problem": "Three lines are joined into one; the slide shows three lines.",
+     "suggestion": "Break before \"Tryna\" and before \"But my heart\"",
+     "certain": true
+    },
+    {
+     "line": "Even when I can’t see the way You’re",
+     "problem": "Two lines are joined into one; the slide shows two.",
+     "suggestion": "Break before \"You’re workin’\"",
+     "certain": true
+    },
+    {
+     "line": "And there’s power in the quiet When",
+     "problem": "Two lines are joined into one; the slide shows two.",
+     "suggestion": "Break before \"When the world\"",
+     "certain": true
+    },
+    {
+     "line": "When I can’t feelYou",
+     "problem": "Missing space in the last chorus; the slide has the same error.",
+     "suggestion": "feel You",
+     "certain": true
+    },
+    {
+     "line": "I’ll trust in Your unfailing love Even",
+     "problem": "Two lines are joined into one; the slide shows two.",
+     "suggestion": "Break before \"Even if\"",
+     "certain": true
+    },
+    {
+     "line": "last chorus and outro (from \"When I can’t feelYou\" to the end)",
+     "problem": "These stanzas are on the slides but were not found in the local audio: the WAV is 228.7 s long and \"Your love surrounds me still\" is heard at about 222 s. The level is not lower at the end, so the local file may be cut short; the published recording was not checked.",
+     "suggestion": "Owner or a listen to the published recording decides whether to keep them",
+     "certain": false
+    }
+   ],
+   "evidence": "All slides viewed: words and order match the page, line breaks do not. Transcripts cover the stanzas up to \"surrounds me still\"."
+  },
+  {
+   "slug": "center",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All slides viewed: text and order match the page. The transcripts miss the first verse except its last line; new windows at 0-22 s returned no words, so its opening lines rest on the slides. Whisper hears \"you are never alone\" where page and slides have \"I’m never alone\"; not counted as a defect."
+  },
+  {
+   "slug": "choice",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "Whose been carrying me",
+     "problem": "Spelling: \"Whose\" is possessive; \"who has been\" is meant. The slide has the same error.",
+     "suggestion": "Who’s been carrying me (the page uses straight apostrophes: Who's)",
+     "certain": true
+    }
+   ],
+   "evidence": "All slides viewed: text and order match the page. Transcript plus new windows at 0-26 s cover every stanza."
+  },
+  {
+   "slug": "christ-in-me",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All slides viewed: text and order match the page. Transcripts plus a new window at 42-60 s cover every stanza, Korean included. No Korean spelling error found."
+  }
+ ],
+ "not_checked": [
+  "Published (streaming or YouTube) recordings: only local WAV files were used. This matters for the end of cant-feel.",
+  "The Keynote source files were not opened; the exported slides were used.",
+  "center: opening lines of the first verse were not confirmed from audio.",
+  "No person listened to the audio; audio evidence is Whisper output."
+ ]
+}

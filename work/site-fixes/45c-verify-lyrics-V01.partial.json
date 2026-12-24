@@ -1,0 +1,115 @@
+{
+ "songs": [
+  {
+   "slug": "forgiven",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All lyric slides viewed as contact sheets; text and order match the page. Transcript matches from 0:30 to the end; it has no text before 0:30, so the first stanza is supported by slide 3 only."
+  },
+  {
+   "slug": "full-of-mercy",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All lyric slides viewed as contact sheets; text and order match the page. Transcript matches from start to end."
+  },
+  {
+   "slug": "go-to-him",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All lyric slides viewed as contact sheets; text and order match the page. The first stanza is on two slides (3 and 4), so its repeat on the page is in the source. The transcript has it once in 0:00-0:23."
+  },
+  {
+   "slug": "gold-in-the-fire",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All lyric slides viewed as contact sheets; text and order match the page. Transcript matches in order, with recognition errors in the Korean rap lines."
+  },
+  {
+   "slug": "golden",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "You already hear",
+     "problem": "All three transcripts have \"you're already here\". The page wording is grammatical and could be the intended one; the two sound alike. Matters: small, wording only.",
+     "suggestion": "Ask the owner: \"hear\" or \"You're already here\"",
+     "certain": false
+    }
+   ],
+   "evidence": "No slide folder. Three transcripts match all stanzas in order. A short ad-lib near 3:14 (\"Oh deeper, Lord\") is not on the page; it is not a missing verse."
+  },
+  {
+   "slug": "guide-me",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "‘Cause Your love",
+     "problem": "Opening quote mark (U+2018) used where an apostrophe (U+2019) belongs; the same mark is on slide 12. Matters: typography only.",
+     "suggestion": "’Cause Your love",
+     "certain": true
+    },
+    {
+     "line": "I'll trust in You",
+     "problem": "All three transcripts have \"Trust in you\" without \"I'll\"; slide 12 has \"I'll\". Matters: small.",
+     "suggestion": "Keep, unless the owner says otherwise",
+     "certain": false
+    }
+   ],
+   "evidence": "All lyric slides viewed as contact sheets; text and order match the page. Transcript windows match all stanzas in order."
+  },
+  {
+   "slug": "he-knows-your-name",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "No slide folder. The Korean and English transcripts together cover every stanza in order from 0:18 to the end; some Korean lines are visible only as English translations."
+  },
+  {
+   "slug": "he-will-provide",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "Him callin' my name",
+     "problem": "Straight apostrophe; every other apostrophe on the page is curly. The same mark is on slide 15. Matters: typography only.",
+     "suggestion": "callin’",
+     "certain": true
+    }
+   ],
+   "evidence": "All lyric slides viewed as contact sheets; text and order match the page. Transcript matches from about 0:30; the first stanza is supported by slide 6 only. The first chorus is sung twice and written once, which the brief excludes as a defect."
+  },
+  {
+   "slug": "home",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All lyric slides viewed as contact sheets; text and order match the page. One difference: slide 7 has \"You're hands\", the page has the correct \"Your hands\". Transcript matches from the second line; the first line is supported by slide 3 only."
+  },
+  {
+   "slug": "joy",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All lyric slides viewed as contact sheets; text and order match the page. Transcript matches from start to end. Apostrophes are straight throughout the page, so they are consistent."
+  },
+  {
+   "slug": "king-of-kings",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All lyric slides viewed as contact sheets; text and order match the page. One difference: slide 12 has \"rrom\", the page has the correct \"From\". Transcript matches in order; its Korean lines are phonetic or translated."
+  }
+ ],
+ "not_checked": [
+  "Audio was not listened to; only the Whisper transcripts were read.",
+  "golden and he-knows-your-name have no slide folder, so their wording rests on transcripts only.",
+  "Opening lines of forgiven, he-will-provide and home are missing from the transcripts; slides are the only support there.",
+  "Slides were read as reduced contact sheets (480 px cells), so small punctuation differences could be missed.",
+  "Rendered pages in a browser were not checked."
+ ]
+}

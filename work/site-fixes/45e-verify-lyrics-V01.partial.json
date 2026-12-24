@@ -1,0 +1,114 @@
+{
+ "songs": [
+  {
+   "slug": "peace",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All 13 slides viewed; text and order match. Transcripts tr and tr4 together cover every stanza. Whisper hears \"star\" for \"start\"; the slides have \"start\"."
+  },
+  {
+   "slug": "perfect-peace",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All 21 slides viewed; text and order match. Transcript covers every stanza in the same order (audio file is the Remastered version)."
+  },
+  {
+   "slug": "rest",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All 17 slides viewed; text and order match. Transcripts tr and tr4 cover every stanza; the second line of verse 1 is not transcribed and rests on the slide."
+  },
+  {
+   "slug": "rest-in-me",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All 29 slides viewed; text and order match. Transcript has the same order, with the Korean lines translated or garbled, so their exact wording rests on the slides."
+  },
+  {
+   "slug": "rest-in-the-lord",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All 15 slides viewed; text and order match. Whisper hears \"worries\" and \"Don't need\" in verse 1 where slide and page have \"worry\" and \"No need\"; too weak to report as a defect."
+  },
+  {
+   "slug": "rise",
+   "is_this_song": true,
+   "complete": "uncertain",
+   "defects": [
+    {
+     "line": "I ain’t worried ‘bout",
+     "problem": "Opening quotation mark used where an apostrophe belongs. True; low importance. The slide has the same character.",
+     "certain": true,
+     "suggestion": "’bout"
+    }
+   ],
+   "evidence": "All 21 slides viewed; text and order match. The transcript has no text for the bridge (\"Ooooh, I feel...\"), with a gap or wrong text at about 124-150 s, so the audio neither confirms nor excludes it. All other stanzas are confirmed."
+  },
+  {
+   "slug": "shine",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "What feels like the ending / 끝처럼 보여도",
+     "problem": "A blank line splits the chorus in the middle of a sentence, in all three choruses. The chorus runs over two slides and the slide break became a stanza break. True; visible to readers but no words are wrong.",
+     "certain": true,
+     "suggestion": "Remove the blank line between these two lines in all three choruses."
+    }
+   ],
+   "evidence": "All 13 slides viewed; wording and order match. Transcript has the same verses and choruses in the same order."
+  },
+  {
+   "slug": "steadiness",
+   "is_this_song": true,
+   "complete": "no",
+   "defects": [
+    {
+     "line": "When the world / Distracts my eyes (second copy)",
+     "problem": "The verse is on the page twice in a row; the transcript has it once. The duplicate also exists on the slides. Matters: seven extra lines on the page.",
+     "certain": false,
+     "suggestion": "Remove the second copy after listening at about 80-105 s."
+    },
+    {
+     "line": "But I know You’re here, and I won’t stray.",
+     "problem": "One line on the page, two lines on the slide; the other lines of the stanza are split as on the slide. May be automatic wrapping on the slide. Low importance.",
+     "certain": false,
+     "suggestion": "Break after \"here,\" if the split was intended."
+    }
+   ],
+   "evidence": "All 10 slides viewed; page follows the slides, including slides 5 and 6, which are identical. Transcript has that verse once (83-98 s) and the chorus at 104 s. \"no\" here means the page has an extra verse, not a missing one."
+  },
+  {
+   "slug": "still-you-see-me",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All 15 slides viewed; text and order match. Transcript has every stanza in the same order."
+  },
+  {
+   "slug": "strength-in-weakness",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All 17 slides viewed; text and order match. Transcript has every stanza in the same order."
+  },
+  {
+   "slug": "surrender",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All 19 slides viewed; slides 6-13 match the page. Slides 14-16 hold text that does not occur in the transcript and appears to belong to another song; the page correctly leaves it out. Each of the first two choruses is sung twice (not a defect). Short improvised phrases after the last chorus are not on the page or slides."
+  }
+ ],
+ "not_checked": [
+  "Audio was not listened to; sung text was judged from Whisper transcripts only.",
+  "rise: whether the bridge is sung.",
+  "Slides were viewed as 480x270 reductions, so small punctuation differences could be missed.",
+  "Rendered web pages were not opened; only the Markdown source was read."
+ ]
+}
