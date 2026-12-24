@@ -38,6 +38,9 @@ import job; automate streaming links as much as possible.
 | 36 | verse (from the cover) and lyrics (from the song's Keynote file) for "Exactly As You Are" | done | commit `site-fixes 36` |
 | 37 | the daily import adds a video to the song's existing page when that page has no YouTube link | done; 24 of 24 tests pass, the new test fails on the old code | commit `site-fixes 37` |
 | 38 | pages and covers for the 22 Spotify releases without a page (user decision 2026-12-24) | done | `site-fixes/38-pages-for-22-releases-V01.md` |
+| 39a-39b | verification of 35-38 (workflow `wf_f4d75f7a-f60`, 135 s) | done; defects corrected in 40 | `site-fixes/39a-`, `39b-*-V01.md` |
+| 40 | corrections from 39: heading of the next psalm removed from four verses (one was on `god-with-us.md`), wrong words in `forgiven.md` and `more-than-sparrows.md`, "KINGS OF KINGS" in the library; import compares titles without apostrophe or case differences and checks the Bible chapter before it adds a video to a page | done; own tests only | commit `site-fixes 40` |
+| -- | open after 40: 22 new songs and "Exactly As You Are" have no themes, so they are in no playlist; `data/library` rebuild needs the two "you-see-me" songs separated; playlist layout finds a song page only by its YouTube link; Short imported before the full video keeps the page; push of 34-40 | waits for the user | `site-fixes/38-*`, `39b-*` |
 
 ## Task: streaming-links
 

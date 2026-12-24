@@ -16,6 +16,7 @@ Usage:
 """
 
 import json
+import re
 import sys
 import time
 import urllib.parse
@@ -101,6 +102,11 @@ def fetch_asv(book: str, chapter: int, verses: str | None) -> dict | None:
     # Normalize verse-level text too
     for v in verses_list:
         v["text"] = " ".join(v.get("text", "").replace("`", "'").split())
+        # The API puts the next psalm's heading at the end of a psalm's last verse.
+        if book == "Psalm":
+            v["text"] = re.sub(rf"\s+Psalm {chapter + 1}\b.*$", "", v["text"])
+    if verses_list:
+        text = " ".join(v["text"] for v in verses_list)
 
     return {
         "text": text,

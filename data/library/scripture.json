@@ -1697,7 +1697,7 @@
       "verses": "4-5",
       "is_chapter_only": false,
       "asv": {
-        "text": "Enter into his gates with thanksgiving, And into his courts with praise: Give thanks unto him, and bless his name.For Jehovah is good; his lovingkindness [endureth] for ever, And his faithfulness unto all generations. Psalm 101 A Psalm of David.",
+        "text": "Enter into his gates with thanksgiving, And into his courts with praise: Give thanks unto him, and bless his name.For Jehovah is good; his lovingkindness [endureth] for ever, And his faithfulness unto all generations.",
         "verses": [
           {
             "book_id": "PSA",
@@ -1711,7 +1711,7 @@
             "book_name": "Psalm",
             "chapter": 100,
             "verse": 5,
-            "text": "For Jehovah is good; his lovingkindness [endureth] for ever, And his faithfulness unto all generations. Psalm 101 A Psalm of David."
+            "text": "For Jehovah is good; his lovingkindness [endureth] for ever, And his faithfulness unto all generations."
           }
         ],
         "translation": "ASV",
@@ -1907,14 +1907,14 @@
       "verses": "11",
       "is_chapter_only": false,
       "asv": {
-        "text": "Thou wilt show me the path of life: In thy presence is fulness of joy; In thy right hand there are pleasures for evermore. Psalm 17 A Prayer of David.",
+        "text": "Thou wilt show me the path of life: In thy presence is fulness of joy; In thy right hand there are pleasures for evermore.",
         "verses": [
           {
             "book_id": "PSA",
             "book_name": "Psalm",
             "chapter": 16,
             "verse": 11,
-            "text": "Thou wilt show me the path of life: In thy presence is fulness of joy; In thy right hand there are pleasures for evermore. Psalm 17 A Prayer of David."
+            "text": "Thou wilt show me the path of life: In thy presence is fulness of joy; In thy right hand there are pleasures for evermore."
           }
         ],
         "translation": "ASV",
@@ -1955,7 +1955,7 @@
       "verses": null,
       "is_chapter_only": true,
       "asv": {
-        "text": "Jehovah is my shepherd; I shall not want.He maketh me to lie down in green pastures; He leadeth me beside still waters.He restoreth my soul: He guideth me in the paths of righteousness for his name's sake.Yea, thou I walk through the valley of the shadow of death, I will fear no evil; for thou art with me; Thy rod and thy staff, they comfort me.Thou preparest a table before me in the presence of mine enemies: Thou hast anointed my head with oil; My cup runneth over.Surely goodness and lovingkindness shall follow me all the days of my life; And I shall dwell in the house of Jehovah for ever. Psalm 24 A Psalm of David.",
+        "text": "Jehovah is my shepherd; I shall not want.He maketh me to lie down in green pastures; He leadeth me beside still waters.He restoreth my soul: He guideth me in the paths of righteousness for his name's sake.Yea, thou I walk through the valley of the shadow of death, I will fear no evil; for thou art with me; Thy rod and thy staff, they comfort me.Thou preparest a table before me in the presence of mine enemies: Thou hast anointed my head with oil; My cup runneth over.Surely goodness and lovingkindness shall follow me all the days of my life; And I shall dwell in the house of Jehovah for ever.",
         "verses": [
           {
             "book_id": "PSA",
@@ -1997,7 +1997,7 @@
             "book_name": "Psalm",
             "chapter": 23,
             "verse": 6,
-            "text": "Surely goodness and lovingkindness shall follow me all the days of my life; And I shall dwell in the house of Jehovah for ever. Psalm 24 A Psalm of David."
+            "text": "Surely goodness and lovingkindness shall follow me all the days of my life; And I shall dwell in the house of Jehovah for ever."
           }
         ],
         "translation": "ASV",
@@ -2159,7 +2159,7 @@
       "verses": null,
       "is_chapter_only": true,
       "asv": {
-        "text": "God is our refuge and strength, A very present help in trouble.Therefore will we not fear, though the earth do change, And though the mountains be shaken into the heart of the seas;Though the waters thereof roar and be troubled, Though the mountains tremble with the swelling thereof. SelahThere is a river, the streams whereof make glad the city of God, The holy place of the tabernacles of the Most High.God is in the midst of her; she shall not be moved: God will help her, and that right early.The nations raged, the kingdoms were moved: He uttered his voice, the earth melted.Jehovah of hosts is with us; The God of Jacob is our refuge. SelahCome, behold the works of Jehovah, What desolations he hath made in the earth.He maketh wars to cease unto the end of the earth; He breaketh the bow, and cutteth the spear in sunder; He burneth the chariots in the fire.Be still, and know that I am God: I will be exalted among the nations, I will be exalted in the earth.Jehovah of hosts is with us; The God of Jacob is our refuge. Selah Psalm 47 For the Chief Musician. A Psalm of the sons of Korah.",
+        "text": "God is our refuge and strength, A very present help in trouble.Therefore will we not fear, though the earth do change, And though the mountains be shaken into the heart of the seas;Though the waters thereof roar and be troubled, Though the mountains tremble with the swelling thereof. SelahThere is a river, the streams whereof make glad the city of God, The holy place of the tabernacles of the Most High.God is in the midst of her; she shall not be moved: God will help her, and that right early.The nations raged, the kingdoms were moved: He uttered his voice, the earth melted.Jehovah of hosts is with us; The God of Jacob is our refuge. SelahCome, behold the works of Jehovah, What desolations he hath made in the earth.He maketh wars to cease unto the end of the earth; He breaketh the bow, and cutteth the spear in sunder; He burneth the chariots in the fire.Be still, and know that I am God: I will be exalted among the nations, I will be exalted in the earth.Jehovah of hosts is with us; The God of Jacob is our refuge. Selah",
         "verses": [
           {
             "book_id": "PSA",
@@ -2236,7 +2236,7 @@
             "book_name": "Psalm",
             "chapter": 46,
             "verse": 11,
-            "text": "Jehovah of hosts is with us; The God of Jacob is our refuge. Selah Psalm 47 For the Chief Musician. A Psalm of the sons of Korah."
+            "text": "Jehovah of hosts is with us; The God of Jacob is our refuge. Selah"
           }
         ],
         "translation": "ASV",
@@ -2363,14 +2363,14 @@
       "verses": "16",
       "is_chapter_only": false,
       "asv": {
-        "text": "And he hath on his garment and on his thigh a name written, KINGS OF KINGS, AND LORD OF LORDS.",
+        "text": "And he hath on his garment and on his thigh a name written, KING OF KINGS, AND LORD OF LORDS.",
         "verses": [
           {
             "book_id": "REV",
             "book_name": "Revelation",
             "chapter": 19,
             "verse": 16,
-            "text": "And he hath on his garment and on his thigh a name written, KINGS OF KINGS, AND LORD OF LORDS."
+            "text": "And he hath on his garment and on his thigh a name written, KING OF KINGS, AND LORD OF LORDS."
           }
         ],
         "translation": "ASV",

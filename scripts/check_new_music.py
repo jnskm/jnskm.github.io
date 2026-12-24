@@ -132,7 +132,8 @@ def filter_duplicates_keep_longest(videos: list[dict], durations: dict[str, int]
     # Group videos by cleaned title
     by_title = {}
     for video in videos:
-        cleaned = clean_title(video['title'])
+        # "God's Got Me" and "God’s Got Me" are one song, as in add_video_to_existing_page.
+        cleaned = title_key(clean_title(video['title'])) or video['video_id']
         if cleaned not in by_title:
             by_title[cleaned] = []
         by_title[cleaned].append(video)
@@ -399,6 +400,13 @@ def extract_bible_verse(description: str) -> str:
     return ""
 
 
+def other_reference(video_title: str, page_text: str) -> bool:
+    """True when title and page name different Bible chapters: two songs with one title."""
+    named = re.search(r'\(inspired by (.+?\d+)(?=[:)])', video_title, re.IGNORECASE)
+    on_page = re.search(r'^## Bible Verse\s*\n+(?!\()(.+?\d+)(?=[:\s])', page_text, re.M)
+    return bool(named and on_page and named.group(1).casefold() != on_page.group(1).casefold())
+
+
 def add_video_to_existing_page(video: dict) -> bool:
     """
     Put the video link on a page that has the same title and no YouTube link.
@@ -408,7 +416,7 @@ def add_video_to_existing_page(video: dict) -> bool:
     for path in sorted(MUSIC_DIR.glob('[!_]*.md')):
         text = path.read_text(encoding='utf-8')
         title = re.search(r'^title:\s*"?(.*?)"?\s*$', text, re.M)
-        if key and title and title_key(title.group(1)) == key:
+        if key and title and title_key(title.group(1)) == key and not other_reference(video['title'], text):
             new = set_link(text, 'youtube', f'https://youtu.be/{video["video_id"]}')
             if new != text:
                 path.write_text(new, encoding='utf-8')
