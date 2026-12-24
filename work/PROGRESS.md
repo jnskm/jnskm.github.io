@@ -34,6 +34,8 @@ import job; automate streaming links as much as possible.
 | 32 | corrections from 31: watcher with a broken link, `.claude/launch.json`, cover sizes in the guides, README limits | done; own tests only | commit `site-fixes 32` |
 | 33 | handoff | done | `site-fixes/33-handoff-V01.md` |
 | 34 | merge, push, live check (user approved 2026-12-24) | done | `main` ad5c17c pushed; 130 live files match the build; import run 51622331586 added 35 Spotify links; 54 of 54 Spotify links equal the public list; 0 open Dependabot alerts |
+| 35 | `setup_local_compression.sh` in the jnskm.com folder stops at the start (user decision 2026-12-24) | done | `site-fixes/35-disable-old-setup-script-V01.md` |
+| 36 | verse (from the cover) and lyrics (from the song's Keynote file) for "Exactly As You Are" | done | commit `site-fixes 36` |
 
 ## Task: streaming-links
 
