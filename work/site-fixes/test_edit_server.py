@@ -10,13 +10,14 @@ class T(unittest.TestCase):
         (d / "scripts/edit_server.py").write_text(src); shutil.copy(ROOT / "bin/serve", d / "bin/serve")
         self.song = d / "_music/a.md"; self.song.write_text("## Lyrics\nold\n")
         # Stands in for Jekyll: INT stops it after DELAY seconds
-        (d / "ruby").write_text(f"""#!{sys.executable}
+        self.ruby = d / ".frum/versions/9.9.9/bin/ruby"; self.ruby.parent.mkdir(parents=True); (d / ".ruby-version").write_text("9.9.9\n")
+        self.ruby.write_text(f"""#!{sys.executable}
 import os, signal, time
 def stop(*a): time.sleep(float(os.environ["DELAY"])); os._exit(0)
 signal.signal(signal.SIGINT, stop); open("{d}/jpid", "w").write(str(os.getpid())); time.sleep(float(os.environ["SECS"]))
-"""); (d / "ruby").chmod(0o755)
+"""); self.ruby.chmod(0o755)
     def start(self, secs="20", delay="0"):
-        env = dict(os.environ, PATH=f"{self.d}:{os.environ['PATH']}", SECS=secs, DELAY=delay)
+        env = dict(os.environ, HOME=str(self.d), SECS=secs, DELAY=delay)
         self.p = subprocess.Popen(["/bin/bash", str(self.d / "bin/serve")], env=env, start_new_session=True,
             stdout=subprocess.DEVNULL, preexec_fn=lambda: [signal.signal(s, signal.SIG_DFL) for s in (signal.SIGINT, signal.SIGQUIT)])
         self.addCleanup(self.kill)
@@ -29,10 +30,14 @@ signal.signal(signal.SIGINT, stop); open("{d}/jpid", "w").write(str(os.getpid())
         while not cond() and time.time() < end: time.sleep(0.05)
         self.assertTrue(cond())
     def req(self, method="POST", body=None, **h):
-        c = http.client.HTTPConnection("127.0.0.1", self.port, timeout=5); head = {"Origin": "http://127.0.0.1:4000", "Content-Type": "application/json", **h}
+        c = http.client.HTTPConnection("127.0.0.1", self.port, timeout=5); head = {"Origin": "http://127.0.0.1:4010", "Content-Type": "application/json", **h}
         body = body or json.dumps({"slug": "a", "section": "Lyrics", "content": "new"})
         c.request(method, "/api/section?slug=a&section=Lyrics", body if method == "POST" else None, {k: v for k, v in head.items() if v})
         return c.getresponse().status
+    def test_missing_ruby(self):
+        self.ruby.unlink()
+        p = subprocess.run(["/bin/bash", str(self.d / "bin/serve")], env=dict(os.environ, HOME=str(self.d)), capture_output=True, text=True, timeout=5)
+        self.assertEqual(p.returncode, 1); self.assertIn("frum install 9.9.9", p.stderr); self.assertFalse(self.listening())
     def test_rejected(self):
         self.start(); evil = f"evil.example:{self.port}"
         for want, kw in [(403, {"Origin": None}), (403, {"Origin": "http://evil.example"}), (403, {"Host": evil}),
@@ -45,7 +50,7 @@ signal.signal(signal.SIGINT, stop); open("{d}/jpid", "w").write(str(os.getpid())
     def test_allowed(self):
         self.start()
         for name in ("127.0.0.1", "localhost"):
-            h = {"Origin": f"http://{name}:4000", "Host": f"{name}:{self.port}"}
+            h = {"Origin": f"http://{name}:4010", "Host": f"{name}:{self.port}"}
             self.assertEqual((self.req("GET", **h), self.req(**h)), (200, 200))
         self.assertIn("New", self.song.read_text())
     def stopped(self, secs, stop, delay="0"):

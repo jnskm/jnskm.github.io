@@ -13,10 +13,16 @@ WATCH_DIRS = [
 ]
 COMPRESS_SCRIPT = File.join(__dir__, 'compress_images.rb')
 
+# nil for a broken link, or a file deleted after it was listed
+def mtime_or_nil(path)
+  File.mtime(path)
+rescue Errno::ENOENT
+  nil
+end
+
 # Modification time of each image when it was last compressed, or when the watcher started
 processed_files = WATCH_DIRS.flat_map { |dir| Dir.glob(File.join(dir, '*.{jpg,jpeg,png,webp}')) }
-                            .select { |path| File.exist?(path) } # a broken link has no mtime
-                            .to_h { |path| [path, File.mtime(path)] }
+                            .to_h { |path| [path, mtime_or_nil(path)] }
 
 puts "Watching for new/modified images in:"
 WATCH_DIRS.each { |dir| puts "  - #{dir}" }
@@ -59,7 +65,8 @@ loop do
         # Skip backup files
         next if image_path.end_with?('.backup')
         
-        mtime = File.mtime(image_path)
+        mtime = mtime_or_nil(image_path)
+        next unless mtime
         file_key = image_path
         
         # Process a new file, or one saved since it was last compressed

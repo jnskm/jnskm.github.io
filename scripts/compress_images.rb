@@ -15,6 +15,10 @@ if TINYPNG_API_KEY.nil? || TINYPNG_API_KEY.empty?
   exit 1
 end
 
+# Cover sizes. TinyPNG does not enlarge an image that is smaller than these.
+BOOK_SIZE = { resize_width: 1000, resize_height: 1500 }
+MUSIC_SIZE = { resize_width: 1000, resize_height: 1000 }
+
 def compress_image(image_path, resize_width: nil, resize_height: nil)
   unless File.exist?(image_path)
     puts "Error: File not found: #{image_path}"
@@ -144,9 +148,9 @@ if ARGV.length > 0
   ARGV.each do |file_path|
     # Determine if this is a book or album cover based on path
     if file_path.include?('/books/')
-      ok = compress_image(file_path, resize_width: 300, resize_height: 450)
+      ok = compress_image(file_path, **BOOK_SIZE)
     elsif file_path.include?('/music/')
-      ok = compress_image(file_path, resize_width: 300, resize_height: 300)  # Square 1:1 aspect ratio
+      ok = compress_image(file_path, **MUSIC_SIZE)
     else
       # No resize for other images
       ok = compress_image(file_path)
@@ -170,7 +174,7 @@ else
       puts ""
       
       image_files.each do |image_path|
-        if compress_image(image_path, resize_width: 300, resize_height: 450)
+        if compress_image(image_path, **BOOK_SIZE)
           total_compressed += 1
         end
         total_images += 1
@@ -187,7 +191,7 @@ else
       puts ""
       
       image_files.each do |image_path|
-        if compress_image(image_path, resize_width: 300, resize_height: 300)  # Square 1:1 aspect ratio
+        if compress_image(image_path, **MUSIC_SIZE)
           total_compressed += 1
         end
         total_images += 1

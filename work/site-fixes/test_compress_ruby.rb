@@ -3,7 +3,7 @@ require 'net/http'; require 'json'; require 'fileutils'; require 'tmpdir'; requi
 if ENV['MOCK_LOG'] # loaded with -r into the script processes: no network is used
   Net::HTTP.prepend(Module.new do
     def request(req)
-      File.write(ENV['MOCK_LOG'], "#{req.method} #{req.path}\n", mode: 'a')
+      File.write(ENV['MOCK_LOG'], "#{req.method} #{req.path} #{req.body if req.path != '/shrink'}\n", mode: 'a')
       reply = Struct.new(:code, :body)
       File.write(ENV['RESAVE'], 'NEWER') if ENV['RESAVE'] && !File.exist?(ENV['RESAVE'] + '.once') && File.write(ENV['RESAVE'] + '.once', '')
       return reply.new('201', { output: { url: 'https://api.tinify.com/output/x' } }.to_json) if req.path == '/shrink'
@@ -26,6 +26,9 @@ Dir.mktmpdir do |t|
   File.write(img, 'ORIG1'); File.write(log, ''); run.(img)
   check('resize reply body is written', File.read(img) == 'RESIZED')
   check('no second download after resize', !File.read(log).include?('GET'))
+  m = "#{t}/assets/images/music/a.png"; File.write(m, 'M'); run.(m)
+  sizes = File.read(log).scan(/"width":(\d+),"height":(\d+)/)
+  check("book and music sizes: #{sizes}", sizes == [%w[1000 1500], %w[1000 1000]])
   File.write(img, 'ORIG2'); run.(img, '500')
   check('failed resize keeps compressed image', File.read(img) == 'SMALL')
   File.write(img, 'ORIG3'); run.(img, '500'); File.write(img, 'ORIG1'); run.(img, '500')
@@ -39,10 +42,10 @@ Dir.mktmpdir do |t|
   File.write(b, 'FIRST'); run.(b)
   check('save during compression is kept', File.read(b) == 'NEWER')
   File.delete(b) # .once stays, so the a.jpg phase below has no simulated second save
-  File.delete(img); File.write(log, ''); File.symlink('missing', "#{books}/broken.jpg")
+  File.delete(img); File.write(log, ''); File.symlink('missing', "#{books}/0broken.jpg") # stays; it is listed before the other files
   pid = spawn(env.merge('RESIZE_CODE' => '500'), RbConfig.ruby, "#{t}/scripts/watch_images.rb", out: File::NULL)
   begin
-    sleep 1; File.delete("#{books}/broken.jpg") # the watcher must have started despite the broken link
+    sleep 1
     [1, 2].each do |n|
       sleep 1; File.write(img, "SAVE#{n}"); sleep 8
       count = File.read(log).scan('/shrink').size

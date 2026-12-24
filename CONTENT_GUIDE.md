@@ -49,15 +49,15 @@ Your description here.
 
 1. Copy `_books/_template.md` to `_books/book-name.md`
 2. Prepare your book cover image with these specifications:
-   - **Dimensions**: 300x450px (6:9 aspect ratio)
+   - **Dimensions**: 1000x1500px (6:9 aspect ratio)
    - **File format**: JPG or WebP (JPG recommended for compatibility)
-   - **File size**: Under 100KB for fast loading on older devices
+   - **File size**: Under 500KB for fast loading on older devices
    - **Aspect ratio**: Must be exactly 6:9 (2:3) - width:height
 3. Add your book cover image to `assets/images/books/`
 4. Fill in the front matter
 
 **Image Optimization Tips:**
-- Use image editing software to resize to exactly 300x450px
+- Use image editing software to resize to exactly 1000x1500px
 - **Automatic Compression (Recommended):** Images are automatically compressed when you commit them to git!
   - The git pre-commit hook will compress images automatically
   - Just set your API key: `export TINYPNG_API_KEY='your-api-key'`
@@ -73,7 +73,7 @@ Your description here.
   # Or compress a specific image
   ruby scripts/compress_images.rb assets/images/books/book-cover.jpg
   ```
-- Manual tools: Use tools like TinyPNG, ImageOptim, or Squoosh (aim for 50-100KB)
+- Manual tools: Use tools like TinyPNG, ImageOptim, or Squoosh (aim for 50-500KB)
 - Test on mobile devices to ensure fast loading
 - The CSS will automatically maintain the 6:9 aspect ratio
 

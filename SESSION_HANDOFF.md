@@ -1,12 +1,21 @@
 # Session Handoff — JNSKM site
 
-## 2026-12-23 update: playlist links and local tool fixes, not yet published
+## 2026-12-24 update: Spotify lookup works, local preview repaired
+
+Full handoff: `work/site-fixes/33-handoff-V01.md`. Task index: `work/PROGRESS.md`.
+
+- The Spotify secrets saved on 2026-12-23 work. The daily import adds 35 links by itself.
+- Chunks 25 to 33 are on `task/site-fixes` and wait for the user's approval to push.
+
+---
+
+## 2026-12-23 update: playlist links and local tool fixes published
 
 Full handoff: `work/site-fixes/24-handoff-V01.md`. Task index: `work/PROGRESS.md`.
 
-- Branch `task/site-fixes` holds the work; a push to `main` needs the user's approval.
+- `main` at `46d84d0` is live. The handoff file was written before the push; its question 1 is answered.
 - The user confirmed the themes of the 9 songs. The Music page links to the 8 playlists.
-- Six questions for the user are listed in the full handoff.
+- Questions 2 to 6 in the full handoff are open.
 
 ---
 
@@ -143,7 +152,8 @@ The extraction is deterministic: re-running `extract_book.py` reproduces identic
 - **Git note:** a GitHub Action (`check-new-music`) periodically auto-commits *"Add new music:"*
   to `main`. Before pushing, `git fetch origin && git rebase origin/main` (it only touches
   `.music-tracker.json`, so it rebases cleanly).
-- **Local preview:** `./bin/serve` (runs `ruby -S bundle exec jekyll serve` on frum's Ruby
+- **Local preview (since 2026-12-24):** `./bin/serve`, Ruby 3.3.14 from `.ruby-version`, http://127.0.0.1:4010.
+  Before that date: `./bin/serve` (ran `ruby -S bundle exec jekyll serve` on frum's Ruby
   3.1.2; the `bundle` on PATH is a different Ruby). NOTE: in a bare shell, `bundle exec jekyll`
   fails on a logger/version clash — this session I built by temporarily moving `Gemfile`/`Gemfile.lock`
   aside and running the standalone `jekyll` (4.4.1); `bin/serve` is the intended path.
