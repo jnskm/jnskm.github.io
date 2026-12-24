@@ -1,5 +1,7 @@
 # Session Handoff — JNSKM site
 
+**2026-12-24, 10:15:** `main` 9d5f01f is live: pages for 22 Spotify releases, lyrics of "Exactly As You Are", verse corrections. Open questions are in `work/PROGRESS.md`, below chunk 41.
+
 ## 2026-12-24 update: Spotify lookup works, local preview repaired
 
 Full handoff: `work/site-fixes/33-handoff-V01.md`. Task index: `work/PROGRESS.md`.
