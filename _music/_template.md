@@ -2,9 +2,9 @@
 title: "Song Title"
 date: 2025-01-01
 cover_image: "/assets/images/music/album-cover.png"
-# Recommended image dimensions: 300x300px (1:1 aspect ratio, square)
+# Recommended image dimensions: 1000x1000px (1:1 aspect ratio, square)
 # This ensures optimal display and fast loading on all devices
-# File size should be under 100KB for best performance
+# File size should be under 500KB for best performance
 youtube: "https://youtu.be/..."
 youtube_music: "https://music.youtube.com/watch?v=..."
 spotify: ""

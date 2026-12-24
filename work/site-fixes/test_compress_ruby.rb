@@ -3,7 +3,7 @@ require 'net/http'; require 'json'; require 'fileutils'; require 'tmpdir'; requi
 if ENV['MOCK_LOG'] # loaded with -r into the script processes: no network is used
   Net::HTTP.prepend(Module.new do
     def request(req)
-      File.write(ENV['MOCK_LOG'], "#{req.method} #{req.path}\n", mode: 'a')
+      File.write(ENV['MOCK_LOG'], "#{req.method} #{req.path} #{req.body if req.path != '/shrink'}\n", mode: 'a')
       reply = Struct.new(:code, :body)
       File.write(ENV['RESAVE'], 'NEWER') if ENV['RESAVE'] && !File.exist?(ENV['RESAVE'] + '.once') && File.write(ENV['RESAVE'] + '.once', '')
       return reply.new('201', { output: { url: 'https://api.tinify.com/output/x' } }.to_json) if req.path == '/shrink'
@@ -26,6 +26,9 @@ Dir.mktmpdir do |t|
   File.write(img, 'ORIG1'); File.write(log, ''); run.(img)
   check('resize reply body is written', File.read(img) == 'RESIZED')
   check('no second download after resize', !File.read(log).include?('GET'))
+  m = "#{t}/assets/images/music/a.png"; File.write(m, 'M'); run.(m)
+  sizes = File.read(log).scan(/"width":(\d+),"height":(\d+)/)
+  check("book and music sizes: #{sizes}", sizes == [%w[1000 1500], %w[1000 1000]])
   File.write(img, 'ORIG2'); run.(img, '500')
   check('failed resize keeps compressed image', File.read(img) == 'SMALL')
   File.write(img, 'ORIG3'); run.(img, '500'); File.write(img, 'ORIG1'); run.(img, '500')
