@@ -3,7 +3,7 @@ task: site-fixes
 chunk: 44 themes-and-library
 version: V01
 description: Themes for the 22 songs added in chunk 38, and a rebuild of the song library, playlists and homepage data.
-status: done locally; 21 theme sets wait for the owner's approval; not pushed
+status: done; all 22 theme sets approved by the owner; not pushed
 created: 2026-12-24 10:58
 started: 2026-12-24 10:45 (approximate)
 finished: 2026-12-24 10:58
@@ -21,32 +21,32 @@ verification: |
   live build; 149 pages and 1597 internal links without problems; homepage and import tests: 0 failures. The author ran
   these checks; no independent check.
 limits: |
-  The owner approved only the themes of exactly-as-you-are (2026-12-24, answer 2). All I Got, Lean and Look To Jesus
+  The owner approved exactly-as-you-are (2026-12-24, answer 2) and the other 21 sets (2026-12-24, "The themes look good."). All I Got, Lean and Look To Jesus
   have no local audio or lyrics: their themes come from the title and Bible verse. Transcripts contain errors.
   The first "started" time is an estimate.
 supersedes: none
 ---
 | Song | Themes | Status |
 |---|---|---|
-| All I Got (Mark 12:44) | surrendered, trusting | proposed |
-| Check The Heart (1 Samuel 16:7) | forgotten, loved | proposed |
-| Either Way (Romans 8:28) | anxious, afraid, trusting | proposed |
-| Everything To Me (Psalm 73:25-26) | surrendered, trusting, loved | proposed |
+| All I Got (Mark 12:44) | surrendered, trusting | approved |
+| Check The Heart (1 Samuel 16:7) | forgotten, loved | approved |
+| Either Way (Romans 8:28) | anxious, afraid, trusting | approved |
+| Everything To Me (Psalm 73:25-26) | surrendered, trusting, loved | approved |
 | Exactly As You Are (Ephesians 1:4-5) | striving, ashamed, loved | approved |
-| God With Us (Psalm 16:11) | afraid, peaceful, joyful | proposed |
-| God's Got Me (John 16:33) | anxious, discouraged, trusting | proposed |
-| In His Love (Romans 8:38-39) | afraid, loved | proposed |
-| Keep Going (Philippians 1:6) | discouraged, weary, hopeful | proposed |
-| Lean (Proverbs 29:25) | afraid, trusting | proposed |
-| Life Will Change (2 Corinthians 5:17) | restored, hopeful | proposed |
-| Look To Jesus (Isaiah 26:3) | anxious, peaceful, trusting | proposed |
-| Love Is Not Easy (John 15:13) | weary, loved | proposed |
-| Need Time Alone (Mark 1:35) | weary, resting, peaceful | proposed |
-| New Perspective (2 Corinthians 4:17-18) | discouraged, weary, hopeful | proposed |
-| Not My Will (Luke 22:42) | afraid, surrendered, trusting | proposed |
-| Real Love (1 John 4:10) | loved, grateful | proposed |
-| Set Free (Galatians 5:1) | striving, restored, joyful | proposed |
-| Show Up (1 Corinthians 4:2) | discouraged, weary, called | proposed |
-| Unlovable (Romans 5:8) | ashamed, guilty, loved | proposed |
-| Walk Humbly (Micah 6:8) | proud, surrendered, restored | proposed |
-| You See Me (Isaiah 43:1) | ashamed, restored, loved | proposed |
+| God With Us (Psalm 16:11) | afraid, peaceful, joyful | approved |
+| God's Got Me (John 16:33) | anxious, discouraged, trusting | approved |
+| In His Love (Romans 8:38-39) | afraid, loved | approved |
+| Keep Going (Philippians 1:6) | discouraged, weary, hopeful | approved |
+| Lean (Proverbs 29:25) | afraid, trusting | approved |
+| Life Will Change (2 Corinthians 5:17) | restored, hopeful | approved |
+| Look To Jesus (Isaiah 26:3) | anxious, peaceful, trusting | approved |
+| Love Is Not Easy (John 15:13) | weary, loved | approved |
+| Need Time Alone (Mark 1:35) | weary, resting, peaceful | approved |
+| New Perspective (2 Corinthians 4:17-18) | discouraged, weary, hopeful | approved |
+| Not My Will (Luke 22:42) | afraid, surrendered, trusting | approved |
+| Real Love (1 John 4:10) | loved, grateful | approved |
+| Set Free (Galatians 5:1) | striving, restored, joyful | approved |
+| Show Up (1 Corinthians 4:2) | discouraged, weary, called | approved |
+| Unlovable (Romans 5:8) | ashamed, guilty, loved | approved |
+| Walk Humbly (Micah 6:8) | proud, surrendered, restored | approved |
+| You See Me (Isaiah 43:1) | ashamed, restored, loved | approved |

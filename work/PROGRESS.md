@@ -43,7 +43,7 @@ import job; automate streaming links as much as possible.
 | 41 | merge, push, live check of 34-40 (user approved 2026-12-24) | done | `main` 9d5f01f pushed; Pages deployment and CodeQL succeeded; 152 live files and 22 covers match the build; 0 open Dependabot alerts |
 | 42 | "Literally Serious" page and cover removed from the site (user decision 2026-12-24); both files stay in git at 9d5f01f | done | commit `site-fixes 42` |
 | 43 | lyrics for the song pages from the Keynote files, compared with audio transcripts | running | `site-fixes/43_lyrics_sources.py` |
-| 44 | themes for the 22 new songs; song library, playlists and homepage data rebuilt | done locally; 21 theme sets wait for owner approval; not pushed | `site-fixes/44-themes-and-library-V01.md` |
+| 44 | themes for the 22 new songs; song library, playlists and homepage data rebuilt | done; all themes approved by the owner 2026-12-24; not pushed | `site-fixes/44-themes-and-library-V01.md` |
 | -- | open after 40: 22 new songs and "Exactly As You Are" have no themes, so they are in no playlist; `data/library` rebuild needs the two "you-see-me" songs separated; playlist layout finds a song page only by its YouTube link; Short imported before the full video keeps the page | waits for the user | `site-fixes/38-*`, `39b-*` |
 
 ## Task: streaming-links
