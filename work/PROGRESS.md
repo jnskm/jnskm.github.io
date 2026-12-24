@@ -25,6 +25,7 @@ import job; automate streaming links as much as possible.
 | 23b | `bin/serve` process check; watcher start with a broken link | done; own tests only, not checked by a second agent | commit `site-fixes 23b` |
 | 24 | handoff | done | `site-fixes/24-handoff-V01.md` |
 | 25 | merge, push, live check (user approved 2026-12-23) | done | `main` 46d84d0 pushed; 130 live files match the build; Music page has 8 playlist links; drawing-near lists 15 songs; 0 open Dependabot alerts |
+| 26 | spotify-lookup-check: the secrets saved by the user on 2026-12-23 work; 35 matches equal the public discography | done; check the committed links after the next scheduled run | `site-fixes/26-spotify-lookup-check-V01.md` |
 
 ## Task: streaming-links
 
