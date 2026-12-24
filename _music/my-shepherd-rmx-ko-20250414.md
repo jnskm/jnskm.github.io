@@ -22,9 +22,93 @@ Jehovah is my shepherd; I shall not want. He maketh me to lie down in green past
 
 ## Lyrics
 <pre class="lyrics-content">
-<span class="lyrics-section-header">[Verse 1]</span>(Add lyrics here)
+My Shepherd
+My Shepherd
+You are with me
+I will not fear
 
-<span class="lyrics-section-header">[Chorus]</span>(Add lyrics here)
+나의 목자
+나의 목자
+함께 하시네
+두렵지 않네
+
+My Shepherd
+My Shepherd
+You are with me
+I will not fear
+
+여호와는 나의 목자
+부족함 없네
+푸른 초장으로
+나를 쉬게 해
+
+쉴만한 물가로
+나를 이끄네
+내 영혼 살리시고
+다시 세우네
+
+의의 길 따라
+나를 인도해
+오늘도 주님
+앞서 가시네
+
+My Shepherd
+My Shepherd
+You are with me
+I will not fear
+
+나의 목자
+나의 목자
+함께 하시네
+두렵지 않네
+
+My Shepherd
+My Shepherd
+You are with me
+I will not fear
+
+사망의 그늘진 골짜기
+걸어갈 때도
+나는 두려움 없이
+주와 함께 해
+
+주의 지팡이
+나를 붙들고
+주의 막대기
+나를 지키네
+
+두려움 와도
+주 앞서 가시고
+나의 목자
+길을 여시네
+
+오늘도 주님
+함께 가시네
+
+선하심과 인자하심
+나를 따르네
+선하심과 인자하심
+끝까지 따르네
+
+주의 집에서
+나는 살겠네
+영원토록
+영원토록
+
+My Shepherd
+My Shepherd
+You are with me
+I will not fear
+
+나의 목자
+나의 목자
+함께 하시네
+두렵지 않네
+
+My Shepherd
+My Shepherd
+You are with me
+I will not fear
 </pre>
 
 ## Listen On

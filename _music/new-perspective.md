@@ -19,11 +19,90 @@ For our light affliction, which is for the moment, worketh for us more and more 
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Problems come
+Problems go
+Some move fast
+Some move slow
 
-[Chorus]
-(Add lyrics here)
+Long, hard days
+Restless nights
+Trying hard
+To make things right
+
+New perspective
+New perspective
+
+눈을 들어
+New perspective
+
+God is near
+함께 계셔
+
+New perspective
+New perspective
+
+When the road
+Feels too steep
+When the answers
+Hide too deep
+
+We can pause
+그리고 기도해
+Lift your heart
+He hears today
+
+New perspective
+New perspective
+
+눈을 들어
+New perspective
+
+God is near
+함께 계셔
+
+New perspective
+
+Every problem
+Every test
+Can become
+Another step
+
+Like a ladder
+Climbing high
+Closer still
+주님 nearby
+
+From the ground
+Things look hard
+We look around
+Can’t figure it out
+
+But from 위에서
+We see far
+Little problems
+별거 아니야
+
+God is greater
+Always near
+He holds us
+Right from here
+
+New perspective
+New perspective
+
+눈을 들어
+New perspective
+
+God is near
+함께 계셔
+
+New perspective
+
+New perspective
+오늘도 함께
+
+God is near
+Right from here
 </pre>
 
 ## Listen On

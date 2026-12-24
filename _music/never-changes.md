@@ -18,11 +18,56 @@ Lamentations 3:22-23 (ASV)
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Seasons change and people go
+Here today and then you never know
+What I have can slip away
+Nothing ever seems to stay
 
-[Chorus]
-(Add lyrics here)
+But Your love never changes
+Your love never changes
+When my world is shaking
+You remain the same
+
+주의 사랑 변치 않아
+
+Friends can fade and plans fall through
+What feels sure can break in two
+
+모든 것이 지나가도
+
+Nothing here is built to last
+
+But Your love never changes
+Your love never changes
+When my world is shaking
+You remain the same
+
+주의 사랑 변치 않아
+
+Bodies weaken
+Years go by
+
+세상 모든 것 떠나가도
+
+All the world will let me down
+But in You my hope is found
+
+All my heart
+All my soul
+All my mind
+All my strength
+I give it all to You
+
+주께 다 드려요
+
+Your love never changes
+Your love never changes
+When my world is shaking
+You remain the same
+
+Your love never changes
+
+주의 사랑 변치 않아
 </pre>
 
 ## Listen On

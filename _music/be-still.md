@@ -18,11 +18,53 @@ God is our refuge and strength, A very present help in trouble. Therefore will w
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+The earth may shake,
+The mountains fall,
+The oceans roar against the wall
+But You remain, unshaken still
+A mighty fortress on the hill
+Your presence calms the raging tide,
+In Your shadow we safely hide.
 
-[Chorus]
-(Add lyrics here)
+Be still, my soul, and know He's near,
+The Lord of Heaven holds you here.
+Through raging storms
+And battles fought,
+God our refuge, ever sought.
+When all gives way, You never will,
+Be still, my soul, be still.
+
+The river flows, a healing stream,
+Through city gates where mercy sings,
+You lift Your voice, the chaos stills,
+You break the bow, Your peace fulfills,
+The morning dawns with Your relief,
+Turning mourning into belief.
+
+Be still, my soul, and know He's near,
+The Lord of Heaven holds you here.
+Through raging storms
+And battles fought,
+God our refuge, ever sought.
+When all gives way, You never will,
+Be still, my soul, be still.
+
+Nations tremble, kingdoms fall,
+Still You stand above it all.
+Earth will melt at Your command,
+Yet Your promises will stand.
+Every heart will know Your name,
+Every knee will bow and say...
+
+Be still, my soul, and know He's near,
+The Lord of Heaven holds you here.
+Through raging storms
+And battles fought,
+God our refuge, ever sought.
+When all gives way, You never will,
+Be still, my soul, be still.
+Be still, be still, and know...
+Be still, and know I am God.
 </pre>
 
 ## Listen On

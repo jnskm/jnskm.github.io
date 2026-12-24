@@ -18,11 +18,60 @@ O Jehovah, thou hast searched me, and known [me]. Thou knowest my downsitting an
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+When the world don’t see me,
+When the nights feel long,
+Every word gets lost, like I don’t belong.
+But You know my heart,
+Hear my unspoken cry,
+Before a breath leaves me,
+You’re right by my side.
 
-[Chorus]
-(Add lyrics here)
+Oh Lord,
+You surround me,
+Never too far,
+You search me,
+You hold me,
+Just as I am.
+
+So I draw closer, closer to You,
+Your love is the light pulling me through.
+당신의 사랑 날 감싸
+두려움은 사라져
+Closer, closer—You hold me near,
+Your perfect love, it drowns out fear.
+
+Every tear I’ve hidden,
+You already know,
+Every silent whisper,
+You hear it echo.
+Fill me up,
+Let me overflow,
+Spilling out love everywhere I go.
+
+Oh Lord,
+You surround me,
+Never too far,
+You search me,
+You hold me,
+Just as I am.
+
+So I draw closer, closer to You,
+Your love is the light pulling me through.
+당신의 사랑 날 감싸
+두려움은 사라져
+Closer, closer—You hold me near,
+Your perfect love, it drowns out fear.
+
+어디든 가도
+주님 곁에 계셔
+내 마음 깊이 새겨
+Your love won’t let me go.
+
+당신에게 더 가까이
+이제 난 자유해
+Rejoicing always,
+My heart made new,
+Your love remains—forever true.
 </pre>
 
 ## Listen On

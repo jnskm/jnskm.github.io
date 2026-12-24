@@ -16,11 +16,40 @@ Count it all joy, my brethren, when ye fall into manifold temptations; Knowing t
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+When the shadows start to fall
+And the trials seem to call
+I will lift my eyes above
+Trusting in His perfect love
 
-[Chorus]
-(Add lyrics here)
+Count it joy, let praises ring
+Through the storm, my heart will sing
+Every test will make me strong
+In His grace, I'll carry on
+
+Troubles come to test my way
+But my faith will always say
+I am growing day by day
+His light guiding every phase
+
+Count it joy, let praises ring
+Through the storm, my heart will sing
+Every test will make me strong
+In His grace, I'll carry on
+
+Steadfast hope will be my song
+Knowing He will make me strong
+Perfecting what He began
+Trusting in His mighty plan
+
+Count it joy, let praises ring
+Through the storm, my heart will sing
+Every test will make me strong
+In His grace, I'll carry on
+
+Count it joy
+Count it joy
+His love will always
+See me through
 </pre>
 
 ## Listen On

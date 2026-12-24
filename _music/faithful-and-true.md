@@ -18,11 +18,60 @@ Jesus therefore said to those Jews that had believed him, If ye abide in my word
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Jesus, You call us
+We follow Your voice
+Leaving behind us
+The world and its noise
 
-[Chorus]
-(Add lyrics here)
+Grace that is costly
+Yet mercy so new
+주님만 따르리
+Faithful and True
+
+Faithful and True
+Savior and King
+All of our hearts
+To You we bring
+
+주님께 삶을 드리리 too
+Jesus our Master
+Faithful and True
+
+Not just in words
+But in deeds we obey
+Shining Your light
+In the dark of the day
+
+Strength of Your Spirit
+Will carry us through
+성령의 능력으로
+Faithful and True
+
+Faithful and True
+Savior and King
+All of our hearts
+To You we bring
+
+주님께 삶을 드리리 too
+Jesus our Master
+Faithful and True
+
+우리는 하나 주님의 몸
+사랑 안에서 하나 됐네
+
+모든 민족 주 이름 듣고
+제자로 살아 주 뜻 전하리
+
+Faithful and True
+Savior and King
+All of our hearts
+To You we bring
+
+주님께 삶을 드리리 too
+Jesus our Master
+Faithful and True
+
+Faithful and True
 </pre>
 
 ## Listen On

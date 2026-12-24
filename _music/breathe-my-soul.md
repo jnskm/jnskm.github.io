@@ -18,11 +18,44 @@ Jehovah will fight for you, and ye shall hold your peace.
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Take deep breaths, my soul
+Don't rush, just let go
+The world can wait a while
+Come rest in His smile
 
-[Chorus]
-(Add lyrics here)
+Push the noise away
+Make some quiet space
+The Lord is near right now
+He will show us how
+
+Breathe, my soul, breathe
+Let His peace
+Come wash over me
+Breathe, my soul, breathe
+In His love,
+We are set free
+
+Time with God is gold
+More than we can hold
+He gives strength and grace
+In this quiet place
+
+Breathe, my soul, breathe
+Let His peace
+Come wash over me
+Breathe, my soul, breathe
+In His love,
+We are set free
+
+Let go, slow down
+His peace is all around
+
+Breathe, my soul, breathe
+Let His peace
+Come wash over me
+Breathe, my soul, breathe
+He is here
+Eternally...
 </pre>
 
 ## Listen On

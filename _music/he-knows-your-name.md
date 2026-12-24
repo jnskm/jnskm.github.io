@@ -20,11 +20,75 @@ amazon_music: ""
 
 ## Lyrics
 <pre class="lyrics-content">
-<span class="lyrics-section-header">[Verse 1]</span>
-(Add lyrics here)
+Some days run long
+Some nights feel cold
+말하지 못한 마음
+You carry it alone
 
-<span class="lyrics-section-header">[Chorus]</span>
-(Add lyrics here)
+Faces pass by
+People come and go
+아무도 모르는 것 같아
+Does anybody know?
+
+He knows your name
+He knows your name
+아무도 몰라도
+He knows your heart
+
+He knows your pain
+눈물까지 아시네
+Jesus is with you
+He knows your name
+
+You did your best
+또 넘어졌지만
+You got back up
+And walked another mile
+
+사람들은 몰라
+What it took today
+웃고 있는 그 뒤에
+The things you could not say
+
+He knows your name
+He knows your name
+아무도 몰라도
+He knows your heart
+
+He knows your pain
+눈물까지 아시네
+Jesus is with you
+He knows your name
+
+Before you spoke
+Before you knew
+주님은 이미
+Waiting there for you
+
+길을 잃어도
+When you are afraid
+주님은 널 잊지 않아
+He never turns away
+
+He knows your name
+He knows your name
+세상이 몰라도
+He knows your heart
+
+He knows your pain
+네 곁에 계시네
+Jesus is with you
+He knows your name
+
+He knows your name
+Yes, He knows your name
+너는 잊힌 적 없어
+He knows your name
+
+He knows your name
+He knows your name
+주님은 함께 계셔
+He knows your name
 </pre>
 
 ## Listen On

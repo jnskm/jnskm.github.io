@@ -18,11 +18,55 @@ that in the ages to come he might show the exceeding riches of his grace in kind
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Sometimes I feel low
+Don't like what I see
+Try to be better
+But it's hard to be me
 
-[Chorus]
-(Add lyrics here)
+Look to Him
+Not to me
+Loved by grace
+And made to be free
+
+Not by works
+Just by His grace
+He holds me
+In a warm embrace
+
+When I feel lost
+When I feel small
+I remember His grace
+Covers it all
+
+Look to Him
+Not to me
+Loved by grace
+And made to be free
+
+Not by works
+Just by His grace
+He holds me
+In a warm embrace
+
+I don't have to
+Try so hard
+He already knows
+My heart
+
+I just rest
+In who He is
+I am always
+His
+
+Look to Him
+Not to me
+Loved by grace
+And made to be free
+
+Not by works
+Just by His grace
+He holds me
+In a warm embrace
 </pre>
 
 ## Listen On

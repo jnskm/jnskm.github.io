@@ -18,11 +18,80 @@ Enter into his gates with thanksgiving, And into his courts with praise: Give th
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+The Lord wants
+All of our heart
+He gave His life
+From the start
 
-[Chorus]
-(Add lyrics here)
+The Lord wants
+All of our heart
+He gave His life
+From the start
+
+Jesus came down
+Walked our way
+Died for our sin
+Rose in grace
+
+Don’t hold back
+What’s deep inside
+Bring it to Him
+Let Him guide
+
+He takes the dark
+Makes it bright
+He gives us peace
+Brings us light
+
+Go to Him
+Go to Him
+With thankful hearts
+Again and again
+
+Go to Him
+Go to Him
+He will change us
+From within
+
+He knows us
+More than we do
+Still He waits
+Gentle and true
+
+Full of power
+Still so kind
+Loving patience
+Every time
+
+Go to Him
+Go to Him
+With thankful hearts
+Again and again
+
+Go to Him
+Go to Him
+He will change us
+From within
+
+He will meet us
+Where we are
+Every burden
+Every scar
+
+Step by step
+He leads us on
+Till the night
+Turns into dawn
+
+Go to Him
+Go to Him
+With thankful hearts
+Again and again
+
+Go to Him
+Go to Him
+He will change us
+From within
 </pre>
 
 ## Listen On

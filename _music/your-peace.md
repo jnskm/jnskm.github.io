@@ -18,11 +18,64 @@ Jehovah make his face to shine upon thee, and be gracious unto thee: Jehovah lif
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+You want to live
+Inside my heart,
+To be the center
+Of it all.
 
-[Chorus]
-(Add lyrics here)
+When all my thoughts
+Are fixed on You,
+You pour Your peace
+Into my soul.
+
+Your peace, O Lord,
+It fills my soul,
+You melt my fear
+With perfect love.
+
+You shine Your love,
+You never leave,
+In You alone,
+I rest and breathe.
+
+The worries knock,
+But don’t get in,
+Your love stands guard
+And keeps me still.
+
+With thankful heart,
+I trust Your hand,
+And learn to wait
+Upon Your will.
+
+Your peace, O Lord,
+It fills my soul,
+You melt my fear
+With perfect love.
+
+You shine Your love,
+You never leave,
+In You alone,
+I rest and breathe.
+
+No fear can stay
+Where love abides,
+Your light breaks through the darkest night.
+
+I lift my hands
+And close my eyes,
+And find my home
+In Jesus Christ.
+
+Your peace, O Lord,
+It fills my soul,
+You melt my fear
+With perfect love.
+
+You shine Your love,
+You never leave,
+In You alone,
+I rest and breathe.
 </pre>
 
 ## Listen On

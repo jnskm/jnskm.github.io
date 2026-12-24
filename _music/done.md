@@ -18,11 +18,67 @@ As for God, his way is perfect: The word of Jehovah is tried; He is a shield unt
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Mmm, woke up slow,
+No need to rush,
+Peace on my mind,
+Yeah, I’m feelin’ that hush.
+Plans already written,
+Skies already spun,
+I just play my part,
+The work’s already done.
 
-[Chorus]
-(Add lyrics here)
+I ain’t chasin’, I’m just slidin’,
+Let His rhythm be the guide, and
+Every moment feels like perfect timin’,
+Ooh, I’m aligned in…
+
+The story He’s already writing,
+I’m just ridin’, lights low, vibin’.
+Future’s set, no second guess,
+Grace on deck, I’m feelin’ blessed.
+No weight on me, just melodies,
+In the flow where I’m meant to be.
+Yeah, it’s already done, already won,
+I’m just movin’ in the love.
+
+Step by step, breathin’ in deep,
+Let the day unfold,
+No need to compete.
+Caught up in the current,
+Carried by design,
+Feelin’ every note like a bassline divine.
+
+I ain’t pressin’, I’m just glidin’,
+Spirit leadin’, soul’s collidin’.
+Trust fall into perfect timin’,
+Ooh, I’m alignin’…
+
+The story He’s already writing,
+I’m just ridin’, lights low, vibin’.
+Future’s set, no second guess,
+Grace on deck, I’m feelin’ blessed.
+No weight on me, just melodies,
+In the flow where I’m meant to be.
+Yeah, it’s already done, already won,
+I’m just movin’ in the love.
+
+No more fightin’, no rewritin’,
+Just delightin’ in the art.
+Every moment, He’s composing,
+From the end back to the start.
+
+Ohh, the story He’s already writing,
+I’m just ridin’, lights low, vibin’.
+Future’s set, no second guess,
+Grace on deck, I’m feelin’ blessed.
+No weight on me, just melodies,
+In the groove where I’m meant to be.
+Yeah, it’s already done, already won,
+I’m just movin’ in the love.
+
+Mmm… movin’ in the love…
+Movin’ in the love…
+Yeah… already done.
 </pre>
 
 ## Listen On

@@ -16,11 +16,60 @@ But the fruit of the Spirit is love, joy, peace, longsuffering, kindness, goodne
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Ooh, the world’s in a hurry, rushin’ by,
+Spinnin’ circles, I can’t lie.
+But when I close my eyes,
+You pull me near,
+In Your presence, it’s crystal clear.
 
-[Chorus]
-(Add lyrics here)
+When everything’s movin’ too fast,
+I know where I can make it last…
+
+I drift back to the Center,
+Where You hold me close,
+Wrapped up in Your love,
+Yeah, that’s all I know.
+Fill me with Your Joy,
+Overflowin’ Peace,
+Right here with You,
+I can finally breathe.
+
+Mmm, the chaos fades, it slips away,
+In Your arms, I wanna stay.
+Cushion of calm, You set me free,
+You’re the rhythm steady inside of me.
+
+When life starts spinnin’ off track,
+I know You’re always
+Bringin’ me back…
+
+I drift back to the Center,
+Where You hold me close,
+Wrapped up in Your love,
+Yeah, that’s all I know.
+Fill me with Your Joy,
+Overflowin’ Peace,
+Right here with You,
+I can finally breathe.
+
+Ohhh, You’re my safe place,
+My sweet escape,
+Where grace pours down like rain.
+Every heartbeat finds its home,
+In You, I’m never alone.
+
+So I drift back to the Center,
+Where You hold me close,
+Wrapped up in Your love,
+Yeah, that’s all I know.
+Fill me with Your Joy,
+Overflowin’ Peace,
+Right here with You,
+I can finally breathe.
+
+Mmm, restin’ in Your light…
+Forever feelin’ right…
+In the Center of Peace tonight.
 </pre>
 
 ## Listen On

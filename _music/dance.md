@@ -16,11 +16,35 @@ For though the fig-tree shall not flourish, Neither shall fruit be in the vines;
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Though the fig trees stand barren,
+No grapes upon the vine,
+Olive crops have failed me,
+No cattle in the stalls to find.
 
-[Chorus]
-(Add lyrics here)
+Yet I dance through the ruins,
+With joy that never fades,
+The Lord gives me strength to climb,
+Like a deer through mountain glades.
+
+When the fields yield nothing,
+And hunger knocks at my door,
+I'll play these vintage strings,
+My soul will soar once more.
+
+This melody of trust,
+Swings through darkest night,
+My feet like hinds' feet,
+On heights I'll dance in light.
+
+In this minor key of life,
+Sweet chords of faith remain,
+The rhythm keeps on swinging,
+Through sunshine and through rain.
+
+So I dance through the ruins,
+With joy that never fades,
+The Lord gives me strength to climb,
+Like a deer through highest heights.
 </pre>
 
 ## Listen On

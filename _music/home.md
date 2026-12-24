@@ -18,11 +18,65 @@ Thou wilt keep [him] in perfect peace, [whose] mind [is] stayed [on thee]; becau
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+They say I’ve lost
+But I know I’ve won
+Light in my soul
+Brighter than the sun
 
-[Chorus]
-(Add lyrics here)
+No gold in my hand
+But I’m rich in You
+Peace in my heart
+Love shining through
+
+Hold me, guide me
+Never let me go
+Lead me, keep me
+Through the high and low
+
+Be still, know
+You are God alone
+평화 기쁨 사랑 내 집
+My home
+
+Your hands in mine
+Steady and strong
+Walking with me
+All the way along
+
+Storms may rise
+But my fear is gone
+With You beside me
+I keep moving on
+
+Hold me, guide me
+Never let me go
+Lead me, keep me
+Through the high and low
+
+Be still, know
+You are God alone
+평화 기쁨 사랑 내 집
+My home
+
+In the still night
+I hear Your name
+Through the hard times
+You’re still the same
+
+Every heartbeat
+Every breath I take
+Is a song of love
+I’ll never break
+
+Hold me, guide me
+Never let me go
+Lead me, keep me
+Through the high and low
+
+Be still, know
+You are God alone
+평화 기쁨 사랑 내 집
+My home
 </pre>
 
 ## Listen On

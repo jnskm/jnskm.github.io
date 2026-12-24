@@ -18,11 +18,75 @@ Thou wilt show me the path of life: In thy presence is fulness of joy; In thy ri
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+The Lord’s my rock
+My resting place
+A steady hand
+A heart of grace
 
-[Chorus]
-(Add lyrics here)
+We dance, we sing
+We lift Him high
+Joy like a river
+Flowing wide
+
+Dance, sing
+Celebrate
+Breathe it in
+Don’t hesitate
+
+He wants our joy
+Not control
+Just trust the One
+Who holds our soul
+
+Today’s a gift
+So let it flow
+No need to strain
+No need to know
+
+He walks with us
+Through every trial
+So let it go
+And wear a smile
+
+Dance, sing
+Celebrate
+Breathe it in
+Don’t hesitate
+
+He wants our joy
+Not control
+Just trust the One
+Who holds our soul
+
+Let go of the
+Weight you feel
+His love is strong
+His peace is real
+
+Right here, right now
+He’s by our side
+He welcomes us
+With open grace
+
+Dance, sing
+Celebrate
+Breathe it in
+Don’t hesitate
+
+He wants our joy
+Not control
+Just trust the One
+Who holds our soul
+
+Dance, sing
+Celebrate
+Breathe it in
+Don’t hesitate
+
+He wants our joy
+Not control
+Just trust the One
+Who holds our soul
 </pre>
 
 ## Listen On

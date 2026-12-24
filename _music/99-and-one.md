@@ -20,11 +20,78 @@ amazon_music: ""
 
 ## Lyrics
 <pre class="lyrics-content">
-<span class="lyrics-section-header">[Verse 1]</span>
-(Add lyrics here)
+I was the one
 
-<span class="lyrics-section-header">[Chorus]</span>
-(Add lyrics here)
+길을 잃었죠
+
+I walked too far
+어둠이 내려와
+
+I lost my way
+차가운 밤
+Then You called my name
+
+주님이 오셨죠
+
+99 and one
+You came for the one
+날 포기 안 하셨죠
+You came for the one
+
+I was lost, now I'm found
+주님 어깨에 기대어
+You carried me home
+You came for the one
+
+I couldn’t stand
+일어날 힘 없었죠
+You lifted me
+두 팔로 안으셨죠
+
+Now I can rest
+주님 품 안에서
+99 and one
+
+99 and one
+You came for the one
+날 포기 안 하셨죠
+You came for the one
+
+I was lost, now I'm found
+주님 어깨에 기대어
+You carried me home
+You came for the one
+
+You came for the one
+
+One was missing
+그게 바로 나였죠
+You knew my name
+끝까지 찾으셨죠
+
+Jesus, my Shepherd
+십자가의 사랑
+You gave Your life
+나를 살리셨죠
+
+Heaven is singing
+집으로 돌아왔네
+
+99 and one
+You came for the one
+날 포기 안 하셨죠
+You came for the one
+
+I was lost, now I’m found
+주님 어깨에 기대어
+You carried me home
+You came for the one
+
+You came for the one
+
+I was the one
+
+You came for me
 </pre>
 
 ## Listen On

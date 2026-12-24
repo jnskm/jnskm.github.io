@@ -22,9 +22,75 @@ And you, being dead through your trespasses and the uncircumcision of your flesh
 
 ## Lyrics
 <pre class="lyrics-content">
-<span class="lyrics-section-header">[Verse 1]</span>(Add lyrics here)
+Because He obeyed
+He gave up His life
+주님 순종으로
+He carried the cross
 
-<span class="lyrics-section-header">[Chorus]</span>(Add lyrics here)
+We are forgiven
+We are forgiven
+주님 십자가로
+We are forgiven
+
+Today we remember
+What He did on the cross
+예수님 순종으로
+No matter the cost
+
+He listened to the Father
+He walked the narrow way
+아버지 뜻 따라
+Love led Him that way
+
+Because He obeyed
+He gave up His life
+주님 순종으로
+He carried the cross
+
+We are forgiven
+We are forgiven
+주님 십자가로
+We are forgiven
+
+His love for the Father
+Was stronger than fear
+고통 속에서도
+He stayed ever near
+
+He could have turned back
+He could have said no
+끝까지 사랑으로
+He chose still to go
+
+I want to be like Him
+To trust and obey
+주님 닮아가게
+Lead me in Your way
+
+Teach me to follow
+Wherever You lead
+아버지 뜻대로
+Guide every step I take
+
+Give me the courage
+To do what You will
+주님 인도하소서
+We follow You still
+
+Because He obeyed
+He gave up His life
+주님 순종으로
+He carried the cross
+
+We are forgiven
+We are forgiven
+주님 십자가로
+We are forgiven
+
+We are forgiven
+We are forgiven
+
+We are forgiven
 </pre>
 
 ## Listen On

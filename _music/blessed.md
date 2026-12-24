@@ -16,11 +16,52 @@ Blessed are the poor in spirit: for theirs is the kingdom of heaven. Blessed are
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+When your spirit feels
+Broken and empty inside
+And the weight of this world
+Leaves no place to hide
+Remember the promise
+That was spoken for you
+In the gentle assurance
+That will carry you through
 
-[Chorus]
-(Add lyrics here)
+Blessed are you in your moment of need
+Blessed when you mourn
+And your heart starts to bleed
+Blessed in your hunger
+For what's pure and true
+The Kingdom of Heaven belongs to you
+
+When meekness seems weakness
+In a world full of pride
+And mercy gets trampled
+As the strong push aside
+Your gentle persistence
+Will inherit the earth
+Your compassion and kindness
+Show what mercy is worth
+
+Peacemakers and pure hearts
+Walking through the fire
+Persecuted and pushed down
+Yet rising ever higher
+
+When fighting for justice
+Leaves you weary and worn
+And standing for righteousness
+Invites others' scorn
+Take heart in the knowing
+There's a greater reward
+Your struggle is seen
+By the eyes of the Lord
+
+Blessed are you in your moment of need
+Blessed when you mourn
+And your heart starts to bleed
+Blessed in your hunger
+For what's pure and true
+The Kingdom of Heaven belongs to you
+The Kingdom of Heaven belongs to you
 </pre>
 
 ## Listen On
