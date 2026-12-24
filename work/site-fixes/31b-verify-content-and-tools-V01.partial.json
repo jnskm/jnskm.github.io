@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "task": "site-fixes",
+  "chunk": "31b-verify-content-and-tools",
+  "version": "V01",
+  "status": "done",
+  "created": "2026-12-24 07:51:52 PST",
+  "finished": "2026-12-24 07:54:34 PST"
+ },
+ "verdict": "Commits 26, 27 and 29 do what they state. In commit 28 every path in compress_images.rb requests the new sizes, but the book instructions in CONTENT_GUIDE.md and _books/_template.md still tell the author to resize covers to 300x450, so chunk 28 is incomplete. No defect was found that attaches a wrong Spotify link to a current song page.",
+ "checks": [
+  {
+   "item": "26: check_spotify_links.py reports a wrong link",
+   "holds": true,
+   "evidence": "Temporary copy with one link replaced by WRONGID: 'LINK DIFFERS: 1 a-place-for-me.md', exit status 1."
+  },
+  {
+   "item": "26: check_spotify_links.py reports a missing link",
+   "holds": true,
+   "evidence": "One link emptied and one field deleted: both files moved to 'empty, match exists' (35 to 37). The exit status is 0 when links are only missing, so the printed counts must be read."
+  },
+  {
+   "item": "26: counts in the record are correct",
+   "holds": true,
+   "evidence": "Re-run: 76 releases, 19 equal, 0 different, 35 fillable, 23 without release, 22 releases without a page; 77 song pages. fill_links on a copy with the saved list filled the same 35 files as the log of run 51434433533; the check then gave 54 equal, 0 different, 23 without release. iTunes lookup: 77 rows, 76 collections, all one track, none of the 23 songs."
+  },
+  {
+   "item": "26: title matching attaches no wrong release to a current page",
+   "holds": true,
+   "evidence": "No two releases and no two song pages share a title key. Of all matched pairs, 8 differ in raw text, only in letter case or in the form of 'Be Still - RMX20250501' / 'Be Still (RMX20250501)'. Matching uses the title only: a different recording with an identical title would be accepted. Recordings were not compared."
+  },
+  {
+   "item": "27: the new description is in every place that holds it",
+   "holds": true,
+   "evidence": "Present in 5 tracked files: scripts/playlists_manifest.yml, _data/playlists.json, _playlists/drawing-near.md, data/library/playlists.json, data/library/library.json. The old text remains only in work/ records. Rebuilding with build_playlists.py and build_library.py on a copy changed only built_at."
+  },
+  {
+   "item": "27: a production build shows it on the playlist page",
+   "holds": true,
+   "evidence": "build.sh exited 0; the text is in music/playlist/drawing-near/index.html; the old text is in no built file."
+  },
+  {
+   "item": "27: the themes in the text match themes_include",
+   "holds": true,
+   "evidence": "surrender, calling, restoration correspond to surrendered, called, restored; the playlist has 15 songs."
+  },
+  {
+   "item": "28: every path in compress_images.rb requests the new sizes",
+   "holds": true,
+   "evidence": "Mocked HTTP: folder run and named files requested cover 1000x1500 for books and 1000x1000 for music; an image in another folder is not resized. test_compress_ruby.rb: 12 of 12 PASS."
+  },
+  {
+   "item": "28: no false 300x300 or 300x450 value remains in tracked files",
+   "holds": false,
+   "evidence": "CONTENT_GUIDE.md:52 and :60 and _books/_template.md:5 say 300x450. 13 song pages and _music/_example-song.md.template say 300x300 in a YAML comment. _layouts/book.html:19-20 and _layouts/music.html:20-21 hold width and height attributes of 300, which are display attributes and not file sizes."
+  },
+  {
+   "item": "28: each instruction in scripts/README.md is true",
+   "holds": false,
+   "evidence": "Sizes, hook location, .env and watcher statements hold. Two do not: 'any staged image files' (hook test: 'a b.png' and 'C.PNG' were committed uncompressed), and the shell script is offered as an alternative without saying that it does not resize. The account limits and the 50-70% figure were not checked."
+  },
+  {
+   "item": "29: nothing before the exit line writes a file",
+   "holds": true,
+   "evidence": "Read: only comments and one echo to stderr come before exit 1. Both scripts run with bash -x in an empty directory: echo, exit 1, no file created. The copies in jnskm.github.io/scripts have the same exit line."
+  },
+  {
+   "item": "29: the patch reverses",
+   "holds": true,
+   "evidence": "patch -R -p1 on a copy exited 0 for both files; the only difference from the current files is the two added lines."
+  },
+  {
+   "item": "29: no other script in jnskm.com/scripts names jnskm.github.io as a target",
+   "holds": true,
+   "evidence": "The other four are compress_images.rb, compress_images.sh, watch_images.rb and setup_local_compression.sh; none contains the path. The two compression scripts write to any file path given as an argument. watch_images.rb writes in its own project. setup_local_compression.sh writes .env in the current folder (see defects)."
+  }
+ ],
+ "defects": [
+  {
+   "location": "CONTENT_GUIDE.md:52, :60; _books/_template.md:5",
+   "what": "The book cover instructions still say 300x450 px ('resize to exactly 300x450px') and under 100 KB.",
+   "is_true": "True, read. compress_images.rb now requests 1000x1500 and, by its own comment, TinyPNG does not enlarge smaller images.",
+   "matters": "Yes. An author who follows the guide makes a 300x450 cover, and the script cannot produce the 1000 px width the user chose.",
+   "fix": "Change both files to 1000x1500 and use the 500 KB limit already used in _music/_template.md."
+  },
+  {
+   "location": "/Users/jnskm/Documents/Code/jnskm.com/scripts/setup_local_compression.sh:20",
+   "what": "The old setup script replaces the whole .env file of the current folder with one TINYPNG_API_KEY line.",
+   "is_true": "True, reproduced in a temporary folder: the line OTHER=keepme was removed. It was there before commit 29.",
+   "matters": "Yes, but only if it is run from the jnskm.github.io folder with TINYPNG_API_KEY unset. It would then remove the other keys in .env.",
+   "fix": "Ask the user whether to disable this script as well; the jnskm.github.io copy keeps other lines."
+  },
+  {
+   "location": "scripts/README.md, Option 1; .git/hooks/pre-commit",
+   "what": "The README says the hook compresses any staged image. File names with a space or an upper-case extension are skipped without a message.",
+   "is_true": "True, reproduced in a temporary repository. It was there before commit 28.",
+   "matters": "Little. No file in assets/images has such a name now.",
+   "fix": "State the limit in the README, or read names with git diff -z and match extensions without regard to case."
+  },
+  {
+   "location": "scripts/README.md, Shell Script Alternative",
+   "what": "compress_images.sh does not resize covers, and the README does not say so.",
+   "is_true": "True, read: the script sends no resize request.",
+   "matters": "Little. Covers compressed with it keep their original dimensions, not the 1000 px width.",
+   "fix": "Add one sentence to the README."
+  },
+  {
+   "location": "_music: 13 song pages and _example-song.md.template",
+   "what": "The comments still recommend 300x300 px and under 100 KB.",
+   "is_true": "True, read.",
+   "matters": "No for the 13 pages: YAML comments are not shown on the site or read by a script. Slightly for the example template, which an author may copy.",
+   "fix": "Update _example-song.md.template; the song pages can stay."
+  },
+  {
+   "location": "/Users/jnskm/Documents/Code/jnskm.com/MIGRATION_GUIDE.md:11",
+   "what": "The guide still tells the reader to run migrate_to_github_io_simple.sh.",
+   "is_true": "True, read. The script now stops with exit status 1.",
+   "matters": "Little. The script prints the reason and changes nothing.",
+   "fix": "Add a line at the top that the migration is finished."
+  }
+ ],
+ "not_checked": [
+  "Real TinyPNG behaviour, including the statement that it does not enlarge smaller images; only mocked requests were used.",
+  "Whether a release and a song page with the same title are the same recording; no audio was compared.",
+  "The Spotify URLs that the import run found; its log holds file names only.",
+  "The live Spotify discography page; the saved list was used.",
+  "The real import run after this commit, and the live site.",
+  "README statements about TinyPNG account limits and size reduction."
+ ]
+}
