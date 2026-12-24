@@ -1,9 +1,14 @@
 #!/usr/bin/env bash
-# Serve the JNSKM site locally.
-# Uses the frum-managed Ruby explicitly, since the `bundle` on PATH
-# belongs to a different Ruby and won't find this project's gems.
+# Serve the JNSKM site locally at http://127.0.0.1:4010 (Docker uses port 4000 on this Mac).
+# Uses the Ruby named in .ruby-version, whichever Ruby the calling shell has selected.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+RUBY_BIN="$HOME/.frum/versions/$(cat .ruby-version)/bin"
+if [ ! -x "$RUBY_BIN/ruby" ]; then
+  echo "Ruby $(cat .ruby-version) is missing. Run: frum install $(cat .ruby-version) --with-openssl-dir=/opt/homebrew/opt/openssl@3" >&2
+  exit 1
+fi
+export PATH="$RUBY_BIN:$PATH"
 
 # Start the inline-edit writer (local dev only; powers the Edit buttons on song
 # pages by writing _music/*.md). Stops automatically when this script exits.
@@ -30,6 +35,6 @@ trap 'exit 131' QUIT
 trap 'exit 143' TERM HUP
 
 # Not exec: exec discards the traps, which left the writer running.
-ruby -S bundle exec jekyll serve --host 127.0.0.1 --port 4000 --watch --livereload "$@" &
+ruby -S bundle exec jekyll serve --host 127.0.0.1 --port 4010 --watch --livereload "$@" &
 JEKYLL_PID=$!
 wait "$JEKYLL_PID"

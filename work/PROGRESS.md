@@ -26,6 +26,11 @@ import job; automate streaming links as much as possible.
 | 24 | handoff | done | `site-fixes/24-handoff-V01.md` |
 | 25 | merge, push, live check (user approved 2026-12-23) | done | `main` 46d84d0 pushed; 130 live files match the build; Music page has 8 playlist links; drawing-near lists 15 songs; 0 open Dependabot alerts |
 | 26 | spotify-lookup-check: the secrets saved by the user on 2026-12-23 work; 35 matches equal the public discography | done; check the committed links after the next scheduled run | `site-fixes/26-spotify-lookup-check-V01.md` |
+| 27 | "For drawing near to God" description matches its themes (user decision 2026-12-24) | done | commit `site-fixes 27` |
+| 28 | cover size 1000 px in the compression scripts (user decision 2026-12-24) | done | commit `site-fixes 28` |
+| 29 | the two migration scripts in the jnskm.com folder stop at the start (user decision 2026-12-24) | done | `site-fixes/29-disable-old-migration-scripts-V01.patch` |
+| 30 | `bin/serve` and `build.sh` use Ruby 3.3.14 and the locked gems; preview at port 4010 (user decision 2026-12-24) | done | commit `site-fixes 30` |
+| 31a-31b | verification of 23b and 26-30 (workflow) | running | `site-fixes/31a-`, `31b-*-V01.md` |
 
 ## Task: streaming-links
 

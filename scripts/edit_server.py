@@ -28,7 +28,7 @@ HOST, PORT = "127.0.0.1", 4001
 MAX_BODY = 1_000_000  # bytes
 
 EDITABLE_SECTIONS = {"Bible Verse", "Inspiration", "Lyrics", "Listen On"}
-ALLOWED_ORIGINS = {"http://127.0.0.1:4000", "http://localhost:4000"}
+ALLOWED_ORIGINS = {"http://127.0.0.1:4010", "http://localhost:4010"}
 SLUG_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9-]*$")  # traversal is blocked separately below
 
 
