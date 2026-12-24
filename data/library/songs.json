@@ -1,5 +1,5 @@
 {
-  "total_songs": 108,
+  "total_songs": 111,
   "artist_search": {
     "youtube": "https://www.youtube.com/@JNSKM",
     "youtube_music": "https://music.youtube.com/search?q=JNSKM",
@@ -19,6 +19,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/b3Lo4a_wahY",
+        "spotify": "https://open.spotify.com/album/5jI3eONHeD2dFYgKr7A7fm",
         "apple_music": "https://music.apple.com/us/album/99-and-one-single/6823836133",
         "youtube_music": "https://music.youtube.com/watch?v=b3Lo4a_wahY"
       },
@@ -59,6 +60,28 @@
       ]
     },
     {
+      "slug": "all-i-got",
+      "title": "All I Got",
+      "scripture_ref": "Mark 12:44",
+      "scripture_book": "Mark",
+      "scripture_chapter": 12,
+      "scripture_verses": "44",
+      "source_wav": "",
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/0uZvDztWln1NQUwDhwYnBv",
+        "apple_music": "https://music.apple.com/us/album/all-i-got-single/1812246640"
+      },
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "variant_files": [],
+      "themes": [
+        "surrendered",
+        "trusting"
+      ]
+    },
+    {
       "slug": "be-still",
       "title": "Be Still",
       "scripture_ref": "Psalm 46",
@@ -69,6 +92,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/RoFy80UpDV4",
+        "spotify": "https://open.spotify.com/album/5TmA6PrrZ64jfQHicoT0on",
         "apple_music": "https://music.apple.com/us/album/be-still-single/1801049114",
         "youtube_music": "https://music.youtube.com/watch?v=RoFy80UpDV4"
       },
@@ -93,6 +117,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/3kHcGGNn7Y4",
+        "spotify": "https://open.spotify.com/album/1wKOa7r0lKdrv4vGi4kg74",
         "apple_music": "https://music.apple.com/us/album/be-still-rmx20250501-single/1812112936",
         "youtube_music": "https://music.youtube.com/watch?v=3kHcGGNn7Y4"
       },
@@ -117,6 +142,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/UjOND3ru0Xk",
+        "spotify": "https://open.spotify.com/album/6OVP2GR53ZihwWpC1BpHKY",
         "apple_music": "https://music.apple.com/us/album/beauty-greater-single/1869285537",
         "youtube_music": "https://music.youtube.com/watch?v=UjOND3ru0Xk"
       },
@@ -228,6 +254,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/7f7Y1m7pJm4",
+        "spotify": "https://open.spotify.com/album/2Jgw0IOMUobYxjDGHUi1yN",
         "apple_music": "https://music.apple.com/us/album/breathe-my-soul-single/1817795145",
         "youtube_music": "https://music.youtube.com/watch?v=7f7Y1m7pJm4"
       },
@@ -261,7 +288,7 @@
     },
     {
       "slug": "cant-feel",
-      "title": "Cant Feel",
+      "title": "Can't Feel",
       "scripture_ref": "Psalm 13:1,5",
       "scripture_book": "Psalm",
       "scripture_chapter": 13,
@@ -313,13 +340,19 @@
       "scripture_chapter": 16,
       "scripture_verses": "7",
       "source_wav": "Christian_Songs_Check_The_Heart_inspired_by_1_Samuel_16_7.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/51RHi31GAoTF8vj4hu2KgS",
+        "apple_music": "https://music.apple.com/us/album/check-the-heart-single/1810812621"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "forgotten",
+        "loved"
+      ]
     },
     {
       "slug": "choice",
@@ -346,7 +379,7 @@
     },
     {
       "slug": "christ-in-me",
-      "title": "Christ in Me",
+      "title": "Christ In Me",
       "scripture_ref": "Galatians 2:20",
       "scripture_book": "Galatians",
       "scripture_chapter": 2,
@@ -380,6 +413,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/h2SwqHq3s3s",
+        "spotify": "https://open.spotify.com/album/0637aDjIetN0v7SR2CVT9M",
         "apple_music": "https://music.apple.com/us/album/closer-single/1805991019",
         "youtube_music": "https://music.youtube.com/watch?v=h2SwqHq3s3s"
       },
@@ -457,7 +491,7 @@
     },
     {
       "slug": "dance-sing-celebrate",
-      "title": "Dance Sing  Celebrate",
+      "title": "Dance, Sing, Celebrate",
       "scripture_ref": "Psalm 16:11",
       "scripture_book": "Psalm",
       "scripture_chapter": 16,
@@ -493,6 +527,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/8yGFPQEiLNE",
+        "spotify": "https://open.spotify.com/album/6Kc8VRNdWKkNGboEbsuVNP",
         "apple_music": "https://music.apple.com/us/album/done-single/1811311798",
         "youtube_music": "https://music.youtube.com/watch?v=8yGFPQEiLNE"
       },
@@ -514,13 +549,20 @@
       "scripture_chapter": 8,
       "scripture_verses": "28",
       "source_wav": "Christian_Songs_Either_Way_inspired_by_Romans_8_28_v02.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/6UcvU2FJf9kCEInfmwVv5N",
+        "apple_music": "https://music.apple.com/us/album/either-way-single/1895861589"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "anxious",
+        "afraid",
+        "trusting"
+      ]
     },
     {
       "slug": "eternal",
@@ -533,6 +575,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/_avOIbESHIQ?si=zGskufxb6hm5sBmv",
+        "spotify": "https://open.spotify.com/album/0ToAHsq84jSV7If1335sqw",
         "apple_music": "https://music.apple.com/us/album/eternal-single/1811310183",
         "youtube_music": "https://music.youtube.com/watch?v=_avOIbESHIQ"
       },
@@ -557,6 +600,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/khOHhvp-40k",
+        "spotify": "https://open.spotify.com/album/442rsengfODoNuu9vDj6tM",
         "apple_music": "https://music.apple.com/us/album/every-moment-single/1805978319",
         "youtube_music": "https://music.youtube.com/watch?v=khOHhvp-40k"
       },
@@ -578,13 +622,20 @@
       "scripture_chapter": 73,
       "scripture_verses": "25-26",
       "source_wav": "Christian_Songs_Everything_To_Me_inspired_by_Psalm_73_25-26.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/42c93eRc8e7yQcAPAXA8wH",
+        "apple_music": "https://music.apple.com/us/album/everything-to-me-single/1890710609"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "surrendered",
+        "trusting",
+        "loved"
+      ]
     },
     {
       "slug": "exactly-as-you-are",
@@ -594,17 +645,26 @@
       "scripture_chapter": 1,
       "scripture_verses": "4-5",
       "source_wav": "Christian_Songs_Exactly_As_You_Are_inspired_by_Ephesians_1_4-5.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "youtube": "https://youtu.be/T-UIgR08q_k",
+        "spotify": "https://open.spotify.com/album/62fRvvrs2hGKLoXntCvoIz",
+        "apple_music": "https://music.apple.com/us/album/exactly-as-you-are-single/1878722313",
+        "youtube_music": "https://music.youtube.com/watch?v=T-UIgR08q_k"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "striving",
+        "ashamed",
+        "loved"
+      ]
     },
     {
       "slug": "faithful-and-true",
-      "title": "Faithful and True",
+      "title": "Faithful And True",
       "scripture_ref": "John 8:31-32",
       "scripture_book": "John",
       "scripture_chapter": 8,
@@ -638,6 +698,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/oMuCZPgZG4I",
+        "spotify": "https://open.spotify.com/album/2wZulwLsx89TcTUrQLPApP",
         "apple_music": "https://music.apple.com/us/album/fear-not-single/1802770921",
         "youtube_music": "https://music.youtube.com/watch?v=oMuCZPgZG4I"
       },
@@ -687,6 +748,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/sEK3xADjW2M",
+        "spotify": "https://open.spotify.com/album/01FdaRMa5Z3jhy8Fq80rcT",
         "apple_music": "https://music.apple.com/us/album/first-of-all-single/1859465080",
         "youtube_music": "https://music.youtube.com/watch?v=sEK3xADjW2M"
       },
@@ -711,6 +773,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/o5XrBpqNx7g",
+        "spotify": "https://open.spotify.com/album/6AxuWlvItZD9cGWDE2KclU",
         "apple_music": "https://music.apple.com/us/album/follow-me-single/1811310101",
         "youtube_music": "https://music.youtube.com/watch?v=o5XrBpqNx7g"
       },
@@ -760,6 +823,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/emcpTcVba64",
+        "spotify": "https://open.spotify.com/album/3S4pbD4PUDCFMBdiSu2ouS",
         "apple_music": "https://music.apple.com/us/album/forgiven-single/1890871026",
         "youtube_music": "https://music.youtube.com/watch?v=emcpTcVba64"
       },
@@ -775,7 +839,7 @@
     },
     {
       "slug": "full-of-mercy",
-      "title": "Full of Mercy",
+      "title": "Full Of Mercy",
       "scripture_ref": "Ephesians 2:4-5",
       "scripture_book": "Ephesians",
       "scripture_chapter": 2,
@@ -784,6 +848,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/utsJ9MbvtTk",
+        "spotify": "https://open.spotify.com/album/3EhOGU3WqFuQtDfOILUuRp",
         "apple_music": "https://music.apple.com/us/album/full-of-mercy-single/1820816103",
         "youtube_music": "https://music.youtube.com/watch?v=utsJ9MbvtTk"
       },
@@ -808,6 +873,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/dAuZZw_hINA",
+        "spotify": "https://open.spotify.com/album/3xSg0Kyuz02K45ooqwQ9bV",
         "apple_music": "https://music.apple.com/us/album/go-to-him-single/1819503557",
         "youtube_music": "https://music.youtube.com/watch?v=dAuZZw_hINA"
       },
@@ -829,33 +895,47 @@
       "scripture_chapter": 16,
       "scripture_verses": "11",
       "source_wav": "Christian_Songs_God_With_Us_inspired_by_Psalm_16_11.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/31qAwdUiMZrVMIUMDxSJQU",
+        "apple_music": "https://music.apple.com/us/album/god-with-us-single/1812793967"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "afraid",
+        "peaceful",
+        "joyful"
+      ]
     },
     {
       "slug": "gods-got-me",
-      "title": "Gods Got Me",
+      "title": "God's Got Me",
       "scripture_ref": "John 16:33",
       "scripture_book": "John",
       "scripture_chapter": 16,
       "scripture_verses": "33",
       "source_wav": "Christian_Songs_Gods_Got_Me_inspired_by_John_16_33.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/79JMWo6NlhhvEFq47VAK9S",
+        "apple_music": "https://music.apple.com/us/album/gods-got-me-single/1813474745"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "anxious",
+        "discouraged",
+        "trusting"
+      ]
     },
     {
       "slug": "gold-in-the-fire",
-      "title": "Gold in the Fire",
+      "title": "Gold In The Fire",
       "scripture_ref": "Zechariah 13:9",
       "scripture_book": "Zechariah",
       "scripture_chapter": 13,
@@ -935,6 +1015,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/n9wCWFutYUY",
+        "spotify": "https://open.spotify.com/album/14zvAXXLLErfPp9Iu83OWH",
         "apple_music": "https://music.apple.com/us/album/he-knows-your-name-single/6814470364",
         "youtube_music": "https://music.youtube.com/watch?v=n9wCWFutYUY"
       },
@@ -1061,13 +1142,19 @@
       "scripture_chapter": 8,
       "scripture_verses": "38-39",
       "source_wav": "Christian_Songs_In_His_Love_inspired_by_Romans_8_38-39.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/2jP8b5t4mzlRmj1AotDyVv",
+        "apple_music": "https://music.apple.com/us/album/in-his-love-single/1880983390"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "afraid",
+        "loved"
+      ]
     },
     {
       "slug": "joy",
@@ -1100,13 +1187,20 @@
       "scripture_chapter": 1,
       "scripture_verses": "6",
       "source_wav": "Christian_Songs_Keep_Going_inspired_by_Philippians_1_6.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/0YauLnwt2V7OgOmf6EZLYX",
+        "apple_music": "https://music.apple.com/us/album/keep-going-single/1891875040"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "discouraged",
+        "weary",
+        "hopeful"
+      ]
     },
     {
       "slug": "king-of-kings",
@@ -1119,6 +1213,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/XkdWtzgIE3o",
+        "spotify": "https://open.spotify.com/album/0fCoeFzKEx9mAu5BkhMun6",
         "apple_music": "https://music.apple.com/us/album/king-of-kings-single/1889149941",
         "youtube_music": "https://music.youtube.com/watch?v=XkdWtzgIE3o"
       },
@@ -1132,6 +1227,28 @@
       ]
     },
     {
+      "slug": "lean",
+      "title": "Lean",
+      "scripture_ref": "Proverbs 29:25",
+      "scripture_book": "Proverbs",
+      "scripture_chapter": 29,
+      "scripture_verses": "25",
+      "source_wav": "",
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/1O9cCOI5bEgQF7V0vLumuF",
+        "apple_music": "https://music.apple.com/us/album/lean-single/1812240965"
+      },
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "variant_files": [],
+      "themes": [
+        "afraid",
+        "trusting"
+      ]
+    },
+    {
       "slug": "life-will-change",
       "title": "Life Will Change",
       "scripture_ref": "2 Corinthians 5:17",
@@ -1139,13 +1256,19 @@
       "scripture_chapter": 5,
       "scripture_verses": "17",
       "source_wav": "Christian_Songs_Life_Will_Change_inspired_by_2_Corinthians_5_17.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/4NECETib96rUS49Qr7oVWE",
+        "apple_music": "https://music.apple.com/us/album/life-will-change-single/1885764920"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "restored",
+        "hopeful"
+      ]
     },
     {
       "slug": "light",
@@ -1158,6 +1281,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/M3bue0trxo0",
+        "spotify": "https://open.spotify.com/album/3rBAgA6BaJe1SqxoJWxx06",
         "apple_music": "https://music.apple.com/us/album/light-single/1811307044",
         "youtube_music": "https://music.youtube.com/watch?v=M3bue0trxo0"
       },
@@ -1172,6 +1296,29 @@
       ]
     },
     {
+      "slug": "look-to-jesus",
+      "title": "Look To Jesus",
+      "scripture_ref": "Isaiah 26:3",
+      "scripture_book": "Isaiah",
+      "scripture_chapter": 26,
+      "scripture_verses": "3",
+      "source_wav": "",
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/5pWfcQgiRosvZ2gHKCurFx",
+        "apple_music": "https://music.apple.com/us/album/look-to-jesus-single/1813030249"
+      },
+      "collaboration": null,
+      "is_remix": false,
+      "is_korean": false,
+      "variant_files": [],
+      "themes": [
+        "anxious",
+        "peaceful",
+        "trusting"
+      ]
+    },
+    {
       "slug": "love-is-not-easy",
       "title": "Love Is Not Easy",
       "scripture_ref": "John 15:13",
@@ -1179,17 +1326,23 @@
       "scripture_chapter": 15,
       "scripture_verses": "13",
       "source_wav": "Christian_Songs_Love_Is_Not_Easy_inspired_by_John_15_13_Edited.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/23SHJ5S124JVo78Ofhq8b1",
+        "apple_music": "https://music.apple.com/us/album/love-is-not-easy-single/1886396437"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "weary",
+        "loved"
+      ]
     },
     {
       "slug": "more-of-you",
-      "title": "More of You",
+      "title": "More Of You",
       "scripture_ref": "Psalm 73:25-26",
       "scripture_book": "Psalm",
       "scripture_chapter": 73,
@@ -1223,6 +1376,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/3pmxEuCJ4Ks",
+        "spotify": "https://open.spotify.com/album/64Jl7popfXuEPtl1SKpAXT",
         "apple_music": "https://music.apple.com/us/album/more-than-sparrows-single/1848231775",
         "youtube_music": "https://music.youtube.com/watch?v=3pmxEuCJ4Ks"
       },
@@ -1249,6 +1403,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/RvgXSXn_ay8",
+        "spotify": "https://open.spotify.com/album/4iDf5H0CgJM6MwSqQBvAu2",
         "apple_music": "https://music.apple.com/us/album/my-shepherd-single/1893022958",
         "youtube_music": "https://music.youtube.com/watch?v=RvgXSXn_ay8"
       },
@@ -1293,13 +1448,20 @@
       "scripture_chapter": 1,
       "scripture_verses": "35",
       "source_wav": "Christian_Songs_Need_Time_Alone_inspired_by_Mark_1_35.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/5YUFgHvvi2ofZBfeLAUHHh",
+        "apple_music": "https://music.apple.com/us/album/need-time-alone-single/1810802650"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "weary",
+        "resting",
+        "peaceful"
+      ]
     },
     {
       "slug": "never-alone",
@@ -1335,6 +1497,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/BDxfXENOSis",
+        "spotify": "https://open.spotify.com/album/0YH3krtsTBddypBNuY8gvr",
         "apple_music": "https://music.apple.com/us/album/never-changes-single/1865262545",
         "youtube_music": "https://music.youtube.com/watch?v=BDxfXENOSis"
       },
@@ -1379,13 +1542,20 @@
       "scripture_chapter": 4,
       "scripture_verses": "17-18",
       "source_wav": "Christian_Songs_New_Perspective_2_Corinthians_4_17-18.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/1zC0HGfcGODfboxHkP1HQj",
+        "apple_music": "https://music.apple.com/us/album/new-perspective-single/1895571015"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "discouraged",
+        "weary",
+        "hopeful"
+      ]
     },
     {
       "slug": "no-fear",
@@ -1414,6 +1584,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/Q8CI_kJ_P6A",
+        "spotify": "https://open.spotify.com/album/4M0vx2m7ghFla9yURjyMdU",
         "apple_music": "https://music.apple.com/us/album/no-limit-no-end-single/1871914144",
         "youtube_music": "https://music.youtube.com/watch?v=Q8CI_kJ_P6A"
       },
@@ -1435,13 +1606,20 @@
       "scripture_chapter": 22,
       "scripture_verses": "42",
       "source_wav": "Christian_Songs_Not_My_Will_inspired_by_Luke_22_42.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/1FxHoXEPPbMJP6jm3UN0Cu",
+        "apple_music": "https://music.apple.com/us/album/not-my-will-single/6779968132"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "afraid",
+        "surrendered",
+        "trusting"
+      ]
     },
     {
       "slug": "one-more-step",
@@ -1481,6 +1659,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/AuWZT0FW3Y4",
+        "spotify": "https://open.spotify.com/album/5krXzJOpcnAJpWqaksFZ8d",
         "apple_music": "https://music.apple.com/us/album/only-jesus-single/1819490344",
         "youtube_music": "https://music.youtube.com/watch?v=AuWZT0FW3Y4"
       },
@@ -1528,6 +1707,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/HOwdVrzd16Y",
+        "spotify": "https://open.spotify.com/album/4YMFStXErn6y5KW1WHrc2G",
         "apple_music": "https://music.apple.com/us/album/perfect-peace-single/1820615505",
         "youtube_music": "https://music.youtube.com/watch?v=HOwdVrzd16Y"
       },
@@ -1610,13 +1790,19 @@
       "scripture_chapter": 4,
       "scripture_verses": "10",
       "source_wav": "Christian_Songs_Real_Love_inspired_by_1_John_4_10.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/1UM7utTohhgEG8eairOihf",
+        "apple_music": "https://music.apple.com/us/album/real-love-single/1883539672"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "loved",
+        "grateful"
+      ]
     },
     {
       "slug": "rest",
@@ -1643,7 +1829,7 @@
     },
     {
       "slug": "rest-in-me",
-      "title": "Rest in Me",
+      "title": "Rest In Me",
       "scripture_ref": "Matthew 11:28-29",
       "scripture_book": "Matthew",
       "scripture_chapter": 11,
@@ -1668,7 +1854,7 @@
     },
     {
       "slug": "rest-in-the-lord",
-      "title": "Rest in the Lord",
+      "title": "Rest In The Lord",
       "scripture_ref": "Psalm 62:5",
       "scripture_book": "Psalm",
       "scripture_chapter": 62,
@@ -1677,6 +1863,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/QeSgNBU5IWI",
+        "spotify": "https://open.spotify.com/album/3Uh6EYu9QOxN4pildQwLH4",
         "apple_music": "https://music.apple.com/us/album/rest-in-the-lord-single/1820741876",
         "youtube_music": "https://music.youtube.com/watch?v=QeSgNBU5IWI"
       },
@@ -1701,6 +1888,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/1VImArqXhXg",
+        "spotify": "https://open.spotify.com/album/3Xja55BgaWblRXHMI6K4uz",
         "apple_music": "https://music.apple.com/us/album/right-now-single/1808224026",
         "youtube_music": "https://music.youtube.com/watch?v=1VImArqXhXg"
       },
@@ -1745,13 +1933,20 @@
       "scripture_chapter": 5,
       "scripture_verses": "1",
       "source_wav": "Christian_Songs_Set_Free_inspired_by_Galatians_5_1.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/0q5kJSJCPnIp4IxNKf3MlO",
+        "apple_music": "https://music.apple.com/us/album/set-free-single/1891247265"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "striving",
+        "restored",
+        "joyful"
+      ]
     },
     {
       "slug": "shine",
@@ -1786,13 +1981,20 @@
       "scripture_chapter": 4,
       "scripture_verses": "2",
       "source_wav": "Christian_Songs_Show_Up_inspired_by_1_Corinthians_4_2.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/5aNFfEDuEjhESNMra1hFEg",
+        "apple_music": "https://music.apple.com/us/album/show-up-single/1813646358"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "discouraged",
+        "weary",
+        "called"
+      ]
     },
     {
       "slug": "stars",
@@ -1805,6 +2007,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/AZA5db2NhJw",
+        "spotify": "https://open.spotify.com/album/2Jxg50eFa9h6EWD3L9dxwV",
         "apple_music": "https://music.apple.com/us/album/stars-single/1806865231",
         "youtube_music": "https://music.youtube.com/watch?v=AZA5db2NhJw"
       },
@@ -1829,6 +2032,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/mCdgwQcPRdQ",
+        "spotify": "https://open.spotify.com/album/6owTMnHxDwRhNxLBtcjPVj",
         "apple_music": "https://music.apple.com/us/album/steadiness-single/1809297870",
         "youtube_music": "https://music.youtube.com/watch?v=mCdgwQcPRdQ"
       },
@@ -1853,6 +2057,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/8bbGTxM4Pqk",
+        "spotify": "https://open.spotify.com/album/2iWymt8xMCfjxuIVt6XPfQ",
         "apple_music": "https://music.apple.com/us/album/step-by-step-single/1811524691",
         "youtube_music": "https://music.youtube.com/watch?v=8bbGTxM4Pqk"
       },
@@ -1877,6 +2082,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/MtaVMnbZSsg",
+        "spotify": "https://open.spotify.com/album/2P12obwDtluUup7LMHHEDZ",
         "apple_music": "https://music.apple.com/us/album/still-you-see-me-single/1851692145",
         "youtube_music": "https://music.youtube.com/watch?v=MtaVMnbZSsg"
       },
@@ -1892,7 +2098,7 @@
     },
     {
       "slug": "strength-in-weakness",
-      "title": "Strength in Weakness",
+      "title": "Strength In Weakness",
       "scripture_ref": "2 Corinthians 12:9",
       "scripture_book": "2 Corinthians",
       "scripture_chapter": 12,
@@ -1979,7 +2185,7 @@
     },
     {
       "slug": "thank-you-jesus",
-      "title": "Thank You Jesus",
+      "title": "Thank You, Jesus",
       "scripture_ref": "Romans 5:8",
       "scripture_book": "Romans",
       "scripture_chapter": 5,
@@ -2014,6 +2220,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/v2xaKxmfvcI",
+        "spotify": "https://open.spotify.com/album/4GZ2sLNCa0XDwBk1WHZyQU",
         "apple_music": "https://music.apple.com/us/album/the-little-things-single/1868632627",
         "youtube_music": "https://music.youtube.com/watch?v=v2xaKxmfvcI"
       },
@@ -2038,6 +2245,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/cg_70JY0Upg",
+        "spotify": "https://open.spotify.com/album/1PdfYA1DtBrpgpyAU9ywhI",
         "apple_music": "https://music.apple.com/us/album/the-new-has-come-single/6802086815",
         "youtube_music": "https://music.youtube.com/watch?v=cg_70JY0Upg"
       },
@@ -2085,6 +2293,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/RslmDgrluQU",
+        "spotify": "https://open.spotify.com/album/0jrFqEfb8e9u7yUbpw10TP",
         "apple_music": "https://music.apple.com/us/album/three-days-single/1891003531",
         "youtube_music": "https://music.youtube.com/watch?v=RslmDgrluQU"
       },
@@ -2174,13 +2383,20 @@
       "scripture_chapter": 5,
       "scripture_verses": "8",
       "source_wav": "Christian_Songs_Unlovable_inspired_by_Romans_5_8.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/4g0yoKUI1XODj90IznZzF6",
+        "apple_music": "https://music.apple.com/us/album/unlovable-single/6770671911"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "ashamed",
+        "guilty",
+        "loved"
+      ]
     },
     {
       "slug": "walk-humbly",
@@ -2190,13 +2406,20 @@
       "scripture_chapter": 6,
       "scripture_verses": "8",
       "source_wav": "Christian_Songs_Walk_Humbly_inspired_by_Micah_6_8.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/0ZEWHm6DdlIJHiVZ40uZhg",
+        "apple_music": "https://music.apple.com/us/album/walk-humbly-single/6800320791"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "proud",
+        "surrendered",
+        "restored"
+      ]
     },
     {
       "slug": "you-know-me",
@@ -2247,16 +2470,23 @@
       "scripture_chapter": 43,
       "scripture_verses": "1",
       "source_wav": "Christian_Songs_You_See_Me_inspired_by_Isaiah_43_1.wav",
-      "is_released": false,
-      "streaming": {},
+      "is_released": true,
+      "streaming": {
+        "spotify": "https://open.spotify.com/album/31PzyEy5drVD1ZxRT3zO90",
+        "apple_music": "https://music.apple.com/us/album/you-see-me-single/6806892453"
+      },
       "collaboration": null,
       "is_remix": false,
       "is_korean": false,
       "variant_files": [],
-      "themes": []
+      "themes": [
+        "ashamed",
+        "restored",
+        "loved"
+      ]
     },
     {
-      "slug": "you-see-me",
+      "slug": "you-see-me-psalm-139-1-2",
       "title": "You See Me",
       "scripture_ref": "Psalm 139:1-2",
       "scripture_book": "Psalm",
@@ -2321,6 +2551,7 @@
       "is_released": true,
       "streaming": {
         "youtube": "https://youtu.be/ovc3UZyzcUY",
+        "spotify": "https://open.spotify.com/album/0MUK1QqgsXTaUFRcHLCEqR",
         "apple_music": "https://music.apple.com/us/album/your-peace-single/1818864928",
         "youtube_music": "https://music.youtube.com/watch?v=ovc3UZyzcUY"
       },

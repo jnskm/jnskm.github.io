@@ -16,6 +16,7 @@
         "scripture_ref": "Psalm 46",
         "streaming": {
           "youtube": "https://youtu.be/RoFy80UpDV4",
+          "spotify": "https://open.spotify.com/album/5TmA6PrrZ64jfQHicoT0on",
           "apple_music": "https://music.apple.com/us/album/be-still-single/1801049114",
           "youtube_music": "https://music.youtube.com/watch?v=RoFy80UpDV4"
         }
@@ -232,6 +233,7 @@
         "scripture_ref": "Lamentations 3:22-23",
         "streaming": {
           "youtube": "https://youtu.be/BDxfXENOSis",
+          "spotify": "https://open.spotify.com/album/0YH3krtsTBddypBNuY8gvr",
           "apple_music": "https://music.apple.com/us/album/never-changes-single/1865262545",
           "youtube_music": "https://music.youtube.com/watch?v=BDxfXENOSis"
         }
@@ -388,11 +390,12 @@
       },
       "song": {
         "slug": "full-of-mercy",
-        "title": "Full of Mercy",
+        "title": "Full Of Mercy",
         "url": "/music/full-of-mercy/",
         "scripture_ref": "Ephesians 2:4-5",
         "streaming": {
           "youtube": "https://youtu.be/utsJ9MbvtTk",
+          "spotify": "https://open.spotify.com/album/3EhOGU3WqFuQtDfOILUuRp",
           "apple_music": "https://music.apple.com/us/album/full-of-mercy-single/1820816103",
           "youtube_music": "https://music.youtube.com/watch?v=utsJ9MbvtTk"
         }
@@ -665,6 +668,7 @@
         "scripture_ref": "Psalm 100:4-5",
         "streaming": {
           "youtube": "https://youtu.be/dAuZZw_hINA",
+          "spotify": "https://open.spotify.com/album/3xSg0Kyuz02K45ooqwQ9bV",
           "apple_music": "https://music.apple.com/us/album/go-to-him-single/1819503557",
           "youtube_music": "https://music.youtube.com/watch?v=dAuZZw_hINA"
         }
