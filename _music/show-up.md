@@ -19,11 +19,39 @@ Here, moreover, it is required in stewards, that a man be found faithful.
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+We don’t need to shine or shout
+Just be faithful day in, day out
+Be there when it’s hard to stay
+Trust the Lord and walk His way
 
-[Chorus]
-(Add lyrics here)
+Show up, show up every day
+Even when it feels no way
+God is strong when we feel small
+Faithful hearts can do it all
+Show up, show up every day
+Stick with love when skies turn gray
+
+We don’t need to win or race
+God just asked for steady grace
+Do our best in work and play
+Serve the Lord in every way
+
+Show up, show up every day
+Even when it feels no way
+God is strong when we feel small
+Faithful hearts can do it all
+Show up, show up every day
+Stick with love when skies turn gray
+
+Not for praise or people’s eyes
+But for the One who never hides
+
+Show up, show up every day
+Even when it feels no way
+God is strong when we feel small
+Faithful hearts can do it all
+Show up, show up every day
+Trust in Him and stay
 </pre>
 
 ## Listen On

@@ -18,11 +18,35 @@ It is of Jehovah's lovingkindnesses that we are not consumed, because his compas
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Brand new day, the road is wide
+Lots of choices, side by side
+It’s easy to get turned around
+But the Lord is here, safe and sound
 
-[Chorus]
-(Add lyrics here)
+Step by step, hand in hand
+With the Lord we’ll take a stand
+No need to fear, no need to run
+Step by step with the Holy One
+
+Every choice, one at a time
+No need to rush, no need to climb
+The Lord will show the way to go
+He walks with us, He loves us so
+
+Step by step, hand in hand
+With the Lord we’ll take a stand
+No need to fear, no need to run
+Step by step with the Holy One
+
+He gives me strength, He lights my way
+He’s with me every single day
+When I can’t see, He’s still inside
+Walking with me through the night
+
+Step by step, hand in hand
+With the Lord we’ll take a stand
+No need to fear, no need to run
+Step by step with the Holy One
 </pre>
 
 ## Listen On
