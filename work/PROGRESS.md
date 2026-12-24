@@ -48,6 +48,7 @@ import job; automate streaming links as much as possible.
 | 46-47 | lyrics on 20 more song pages: 15 from the owner's text, 5 from recordings; 4 pages have none | done; pushed 2026-12-24; 5 songs wait for the owner's check | `site-fixes/46-more-lyrics-V01.md` |
 | 48a-48b | check of 46-47 by two agents (workflow `wf_245a3701-9fb`, 86 s) | done; corrections in 46-47 | `site-fixes/48-agents-V01.md` |
 | 49 | merge, push, live check of 43-48 (user approved 2026-12-24) | done | `main` 610df6e pushed; Pages deployment and CodeQL succeeded; 151 live files match the build; 0 open Dependabot alerts |
+| 50 | handoff: published state, 11 questions for the owner, steps after the answers | done; paused at the owner's request | `site-fixes/50-handoff-V01.md` |
 | -- | open after 40: 22 new songs and "Exactly As You Are" have no themes, so they are in no playlist; `data/library` rebuild needs the two "you-see-me" songs separated; playlist layout finds a song page only by its YouTube link; Short imported before the full video keeps the page | waits for the user | `site-fixes/38-*`, `39b-*` |
 
 ## Task: streaming-links
