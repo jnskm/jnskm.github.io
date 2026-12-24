@@ -33,6 +33,7 @@ import job; automate streaming links as much as possible.
 | 31a-31b | verification of 23b and 26-30 (workflow `wf_d44f29ea-9e6`, 6.5 minutes) | done; commits hold, small defects corrected in 32 | `site-fixes/31a-`, `31b-*-V01.md` |
 | 32 | corrections from 31: watcher with a broken link, `.claude/launch.json`, cover sizes in the guides, README limits | done; own tests only | commit `site-fixes 32` |
 | 33 | handoff | done | `site-fixes/33-handoff-V01.md` |
+| 34 | merge, push, live check (user approved 2026-12-24) | done | `main` ad5c17c pushed; 130 live files match the build; import run 51622331586 added 35 Spotify links; 54 of 54 Spotify links equal the public list; 0 open Dependabot alerts |
 
 ## Task: streaming-links
 
