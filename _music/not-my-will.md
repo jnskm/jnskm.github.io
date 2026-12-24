@@ -19,11 +19,133 @@ saying, Father, if thou be willing, remove this cup from me: nevertheless not my
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Pain came fast
+I could barely breathe
+Dark night, flashing lights
+Lord, please take me home
 
-[Chorus]
-(Add lyrics here)
+911
+I called in pain
+CT showed the block
+Deep inside of me
+
+Small intestine closed
+Emergency surgery
+주님 손길 아래
+I was not alone
+
+The surgery went well
+But I fell so low
+힘이 다 빠져
+Nothing left to hold
+
+Everything got dark
+Breath was hard to keep
+Lord, please take me home
+주님 뜻대로
+
+Not my will
+주님 뜻대로
+Not my will
+주님 뜻대로
+
+Take me home
+품에 안으소서
+Hold me here
+다시 살게 하소서
+
+Not my will
+주님 뜻대로
+Not my will
+주님 뜻대로
+
+I had nothing left
+드릴 숨도 없네
+No strength in my hands
+빛도 멀어지네
+
+Lord, please take me home
+천국이 가까워
+But if I must stay
+오늘도 붙드소서
+
+Jesus in the garden
+Sweat fell like blood
+아버지 앞에서
+He bowed in love
+
+So I prayed it too
+From that broken place
+내 뜻 내려놓고
+주님 뜻대로
+
+Not my will
+주님 뜻대로
+Not my will
+주님 뜻대로
+
+Take me home
+품에 안으소서
+Hold me here
+다시 살게 하소서
+
+Not my will
+주님 뜻대로
+Not my will
+주님 뜻대로
+
+When the room went dark
+주님은 빛
+When my strength was gone
+은혜로 숨 쉬네
+
+When I could not pray
+성령님 도우시네
+When I could not stand
+주님 손 붙드네
+
+I am not my own
+나는 주의 것
+Life or death, Lord
+주님 뜻대로
+
+If I live
+그리스도 위해
+If I go
+주 품에 쉬네
+
+Either way
+나는 주의 것
+Either way
+주님 뜻대로
+
+Not my will
+주님 뜻대로
+Not my will
+주님 뜻대로
+
+Take me home
+품에 안으소서
+Hold me here
+다시 살게 하소서
+
+Not my will
+주님 뜻대로
+Not my will
+주님 뜻대로
+
+Not my will
+주님 뜻대로
+Not my will
+주님 뜻대로
+
+If I stay
+I am Yours
+If I go
+주 품에
+
+Not my will
+주님 뜻대로
 </pre>
 
 ## Listen On

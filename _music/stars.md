@@ -18,11 +18,47 @@ Amos 5:8 (ASV)
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Lift up your eyes to the night
+Every star burning bright
+He placed them all in the sky
+Not one goes missing
 
-[Chorus]
-(Add lyrics here)
+He names the stars, each one known
+Yet still He calls my heart His own
+Orion shines, Pleiades glow
+Still He walks with me below
+
+Oh, He knows the stars by name
+And still He knows my frame
+Countless skies, yet He remains
+Closer than my shame
+Faithful through the flame
+Oh, He knows the stars by name…
+
+From Abraham to now He speaks
+A promise written in the deep
+The heavens sing, creation stands
+And still I’m held within His hand
+
+Who am I that You are mindful of me?
+The morning stars sang when You laid the sea
+And those who turn to You will shine
+Forever like stars in time
+
+He knows the stars by name
+And still He knows my frame
+From endless night to burning flame
+His mercy stays the same
+Holy is His name
+He knows the stars by name
+
+So I’ll lift my eyes again
+He knows my name
+Like the stars above
+He knows my name
+
+Like the stars above
+He knows my name
 </pre>
 
 ## Listen On

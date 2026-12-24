@@ -16,11 +16,132 @@ After these things Jesus went away to the other side of the sea of Galilee, whic
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+I got two fish, five loaves
+That’s all I got,
+But I let it go
 
-[Chorus]
-(Add lyrics here)
+Put it in your hands, Lord,
+Take control
+You can make a miracle from my soul
+
+I don’t got much,
+Just a little in my hand,
+Feels too small
+To make a big stand.
+
+But You don’t need a lot
+To make it stretch...
+You’re the one
+Who multiplies every step
+
+Maybe I got doubt,
+Maybe I feel weak,
+But You fed a crowd
+With a boy’s small feast.
+
+So here’s my life,
+Every part,
+Every piece,
+Use what I bring, Lord,
+Do what You please.
+
+It ain’t ’bout the size
+Of the gift I bring,
+It’s the power of the One
+I give it to, the King.
+
+Open hands, open heart,
+Let it all be Yours,
+Do more with less, Lord,
+That’s what You’re known for,
+
+I got two fish,
+Five loaves
+Giving it back,
+That’s how it goes.
+
+Even when I feel like
+It ain’t enough,
+You show up,
+And You lift me up.
+
+So I’ll give it all,
+Yeah, every bit,
+’Cause I know
+What You can do with it.
+
+I got two fish,
+Five loaves,
+And a God who overflows.
+
+Little boy gave
+What he had that day,
+Didn’t hold back,
+Didn’t walk away.
+
+He didn’t know
+You would feed the crowd,
+But he gave it up
+And You made him proud.
+
+Now I’m here
+With a heart that’s small,
+But I trust You, Lord,
+You can use it all.
+
+Whether I’m rich
+Or got just a dime,
+I’ll give it to You
+Every single time.
+
+Take what I got, Lord,
+I’m not afraid,
+It’s Yours anyway,
+
+You gave it
+In the first place.
+Multiply love,
+Multiply peace,
+
+Use my life, Lord,
+Do what You please.
+I got two fish, five loaves,
+
+Giving it back,
+That’s how it goes.
+Even when I feel like
+It ain’t enough,
+
+You show up
+And You lift me up.
+So I’ll give it all,
+Yeah, every bit,
+
+’Cause I know
+What You can do with it.
+I got two fish,
+Five loaves...
+
+And a God who overflows.
+
+I got two fish,
+Five loaves,
+Giving it back,
+That’s how it goes.
+
+Even when I feel
+Like it ain’t enough,
+You show up
+And You lift me up.
+
+So I’ll give it all.
+Yeah, every bit,
+’Cause I know
+What You can do with it.
+
+I got two fish,
+Five loaves...
+And a God who overflows.
 </pre>
 
 ## Listen On
