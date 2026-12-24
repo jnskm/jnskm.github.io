@@ -12,7 +12,9 @@ apple_music: "https://music.apple.com/us/album/exactly-as-you-are-single/1878722
 amazon_music: ""
 ---
 ## Bible Verse
-(Add Bible verse here)
+Ephesians 1:4-5 (ASV)
+
+even as he chose us in him before the foundation of the world, that we should be holy and without blemish before him in love: having foreordained us unto adoption as sons through Jesus Christ unto himself, according to the good pleasure of his will,
 
 ## Inspiration
 
@@ -20,11 +22,107 @@ amazon_music: ""
 
 ## Lyrics
 <pre class="lyrics-content">
-<span class="lyrics-section-header">[Verse 1]</span>
-(Add lyrics here)
+You carry heaven
+In your breath
+Chosen before
+Your first step
 
-<span class="lyrics-section-header">[Chorus]</span>
-(Add lyrics here)
+Can’t work for it
+Can’t earn it
+Before you ever tried
+Love already won
+
+처음부터
+사랑 안에
+
+Not your wins
+Not your scars
+Not your past
+You are His
+
+Right now
+Right here
+너는 선택받은 사람
+Always near
+
+주님께 사랑받아
+이미 사랑받아
+
+Not your shame
+Not your fear
+Not the weight
+You carried years
+
+Not your highs
+Not your lows
+He knows your heart
+He holds your soul
+
+비교하지 마
+경쟁하지 마
+
+Not your wins
+Not your scars
+Not your past
+You are His
+
+Right now
+Right here
+너는 선택받은 사람
+Always near
+
+주님께 사랑받아
+이미 사랑받아
+
+Before success
+Before the fall
+Before you did
+Anything at all
+
+Before you worked
+Before you tried
+He chose you first
+You were His
+
+이미 정해진 사랑
+변하지 않아
+
+Yeah yeah
+
+Not my record, not my résumé
+Not my highlight of yesterday
+Not the pressure, not the praise
+Grace wrote my name
+
+Before I climbed, before I ran
+Before I had a master plan
+He said I’m His… understand
+Already chosen, that’s who I am
+
+비교는 멈춰, 난 자유해
+경쟁은 끝나, 난 충분해
+처음부터 사랑 안에
+Rooted in Christ, I don’t sway
+
+Not my past, not my fear
+Truth stays loud, crystal clear
+Right now, right here
+I’m already near
+
+Not your wins
+Not your scars
+Not your past
+You are His
+
+Right now
+Right here
+너는 선택받은 사람
+Always near
+
+주님께 사랑받아
+이미 사랑받아
+
+Exactly as you are
 </pre>
 
 ## Listen On

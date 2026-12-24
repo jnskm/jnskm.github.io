@@ -150,7 +150,7 @@ lyrics: |
 
 ### Choosing Videos
 
-Every public video in the playlist becomes a song page. When several videos have the same title, only the longest is used. Private videos are skipped until they are public.
+Every public video in the playlist becomes a song page. When several videos have the same title, only the longest is used. Private videos are skipped until they are public. If the song already has a page without a YouTube link (for example, a Spotify-only release), the video is added to that page.
 
 ### Schedule
 

@@ -33,6 +33,14 @@ import job; automate streaming links as much as possible.
 | 31a-31b | verification of 23b and 26-30 (workflow `wf_d44f29ea-9e6`, 6.5 minutes) | done; commits hold, small defects corrected in 32 | `site-fixes/31a-`, `31b-*-V01.md` |
 | 32 | corrections from 31: watcher with a broken link, `.claude/launch.json`, cover sizes in the guides, README limits | done; own tests only | commit `site-fixes 32` |
 | 33 | handoff | done | `site-fixes/33-handoff-V01.md` |
+| 34 | merge, push, live check (user approved 2026-12-24) | done | `main` ad5c17c pushed; 130 live files match the build; import run 51622331586 added 35 Spotify links; 54 of 54 Spotify links equal the public list; 0 open Dependabot alerts |
+| 35 | `setup_local_compression.sh` in the jnskm.com folder stops at the start (user decision 2026-12-24) | done | `site-fixes/35-disable-old-setup-script-V01.md` |
+| 36 | verse (from the cover) and lyrics (from the song's Keynote file) for "Exactly As You Are" | done | commit `site-fixes 36` |
+| 37 | the daily import adds a video to the song's existing page when that page has no YouTube link | done; 24 of 24 tests pass, the new test fails on the old code | commit `site-fixes 37` |
+| 38 | pages and covers for the 22 Spotify releases without a page (user decision 2026-12-24) | done | `site-fixes/38-pages-for-22-releases-V01.md` |
+| 39a-39b | verification of 35-38 (workflow `wf_f4d75f7a-f60`, 135 s) | done; defects corrected in 40 | `site-fixes/39a-`, `39b-*-V01.md` |
+| 40 | corrections from 39: heading of the next psalm removed from four verses (one was on `god-with-us.md`), wrong words in `forgiven.md` and `more-than-sparrows.md`, "KINGS OF KINGS" in the library; import compares titles without apostrophe or case differences and checks the Bible chapter before it adds a video to a page | done; own tests only | commit `site-fixes 40` |
+| -- | open after 40: 22 new songs and "Exactly As You Are" have no themes, so they are in no playlist; `data/library` rebuild needs the two "you-see-me" songs separated; playlist layout finds a song page only by its YouTube link; Short imported before the full video keeps the page; push of 34-40 | waits for the user | `site-fixes/38-*`, `39b-*` |
 
 ## Task: streaming-links
 

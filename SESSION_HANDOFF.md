@@ -4,8 +4,9 @@
 
 Full handoff: `work/site-fixes/33-handoff-V01.md`. Task index: `work/PROGRESS.md`.
 
-- The Spotify secrets saved on 2026-12-23 work. The daily import adds 35 links by itself.
-- Chunks 25 to 33 are on `task/site-fixes` and wait for the user's approval to push.
+- `main` at `ad5c17c` is live. The handoff file was written before the push; its question 1 is answered.
+- The Spotify secrets saved on 2026-12-23 work. The daily import of 2026-12-24 added 35 links.
+- Questions 2 to 5 in the full handoff are open.
 
 ---
 
