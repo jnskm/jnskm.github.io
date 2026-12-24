@@ -41,6 +41,7 @@ import job; automate streaming links as much as possible.
 | 39a-39b | verification of 35-38 (workflow `wf_f4d75f7a-f60`, 135 s) | done; defects corrected in 40 | `site-fixes/39a-`, `39b-*-V01.md` |
 | 40 | corrections from 39: heading of the next psalm removed from four verses (one was on `god-with-us.md`), wrong words in `forgiven.md` and `more-than-sparrows.md`, "KINGS OF KINGS" in the library; import compares titles without apostrophe or case differences and checks the Bible chapter before it adds a video to a page | done; own tests only | commit `site-fixes 40` |
 | 41 | merge, push, live check of 34-40 (user approved 2026-12-24) | done | `main` 9d5f01f pushed; Pages deployment and CodeQL succeeded; 152 live files and 22 covers match the build; 0 open Dependabot alerts |
+| 42 | "Literally Serious" page and cover removed from the site (user decision 2026-12-24); both files stay in git at 9d5f01f | done | commit `site-fixes 42` |
 | -- | open after 40: 22 new songs and "Exactly As You Are" have no themes, so they are in no playlist; `data/library` rebuild needs the two "you-see-me" songs separated; playlist layout finds a song page only by its YouTube link; Short imported before the full video keeps the page | waits for the user | `site-fixes/38-*`, `39b-*` |
 
 ## Task: streaming-links
