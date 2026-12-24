@@ -18,11 +18,56 @@ I have been crucified with Christ; and it is no longer I that live, but Christ l
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+I lay it down
+My pride, my name
+All I want is
+You the same
 
-[Chorus]
-(Add lyrics here)
+The past is gone
+Now I believe
+New life rising
+Christ in me
+
+I have been crucified
+Now Christ is alive in me
+
+조용히 기다려
+주님만 내 안에
+
+Not my will
+But Yours be done
+Shadows fade
+Before the Son
+
+When it’s quiet
+I believe
+New life rising
+Christ in me
+
+I have been crucified
+Now Christ is alive in me
+
+조용히 기다려
+주님만 내 안에
+
+이해는 못해도
+주와 함께 걸어가
+
+영원한 사랑이
+내 안에 살아 있네
+
+I have been crucified
+Now Christ is alive in me
+
+조용히 기다려
+주님만 내 안에
+
+I have been crucified
+Now Christ is alive in me
+
+조용히 기다려
+
+주님만 내 안에
 </pre>
 
 ## Listen On

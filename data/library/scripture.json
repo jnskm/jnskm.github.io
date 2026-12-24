@@ -1,7 +1,7 @@
 {
-  "total_references": 81,
-  "fetched_this_run": 41,
-  "reused_from_cache": 40,
+  "total_references": 90,
+  "fetched_this_run": 10,
+  "reused_from_cache": 80,
   "translation": "ASV",
   "ltb_available_books": [
     "John 1",
@@ -30,7 +30,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 0
+      "released_song_count": 1
     },
     "1 John 4:10": {
       "key": "1 John 4:10",
@@ -54,7 +54,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 0
+      "released_song_count": 1
     },
     "1 John 4:12": {
       "key": "1 John 4:12",
@@ -102,7 +102,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 0
+      "released_song_count": 1
     },
     "2 Corinthians 12:9": {
       "key": "2 Corinthians 12:9",
@@ -166,6 +166,37 @@
       "ltb": null,
       "released_song_count": 1
     },
+    "2 Corinthians 4:17-18": {
+      "key": "2 Corinthians 4:17-18",
+      "display": "2 Corinthians 4:17-18",
+      "book": "2 Corinthians",
+      "chapter": 4,
+      "verses": "17-18",
+      "is_chapter_only": false,
+      "asv": {
+        "text": "For our light affliction, which is for the moment, worketh for us more and more exceedingly an eternal weight of glory; while we look not at the things which are seen, but at the things which are not seen: for the things which are seen are temporal; but the things which are not seen are eternal.",
+        "verses": [
+          {
+            "book_id": "2CO",
+            "book_name": "2 Corinthians",
+            "chapter": 4,
+            "verse": 17,
+            "text": "For our light affliction, which is for the moment, worketh for us more and more exceedingly an eternal weight of glory;"
+          },
+          {
+            "book_id": "2CO",
+            "book_name": "2 Corinthians",
+            "chapter": 4,
+            "verse": 18,
+            "text": "while we look not at the things which are seen, but at the things which are not seen: for the things which are seen are temporal; but the things which are not seen are eternal."
+          }
+        ],
+        "translation": "ASV",
+        "translation_note": "American Standard Version (1901), Public Domain"
+      },
+      "ltb": null,
+      "released_song_count": 1
+    },
     "2 Corinthians 5:17": {
       "key": "2 Corinthians 5:17",
       "display": "2 Corinthians 5:17",
@@ -188,7 +219,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 0
+      "released_song_count": 2
     },
     "2 Corinthians 5:7": {
       "key": "2 Corinthians 5:7",
@@ -291,7 +322,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 0
+      "released_song_count": 1
     },
     "Colossians 3:15-17": {
       "key": "Colossians 3:15-17",
@@ -384,7 +415,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 0
+      "released_song_count": 1
     },
     "Ephesians 2:4-5": {
       "key": "Ephesians 2:4-5",
@@ -542,7 +573,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 0
+      "released_song_count": 1
     },
     "Galatians 5:22": {
       "key": "Galatians 5:22",
@@ -560,6 +591,37 @@
             "chapter": 5,
             "verse": 22,
             "text": "But the fruit of the Spirit is love, joy, peace, longsuffering, kindness, goodness, faithfulness,"
+          }
+        ],
+        "translation": "ASV",
+        "translation_note": "American Standard Version (1901), Public Domain"
+      },
+      "ltb": null,
+      "released_song_count": 1
+    },
+    "Galatians 6:9-10": {
+      "key": "Galatians 6:9-10",
+      "display": "Galatians 6:9-10",
+      "book": "Galatians",
+      "chapter": 6,
+      "verses": "9-10",
+      "is_chapter_only": false,
+      "asv": {
+        "text": "And let us not be weary in well-doing: for in due season we shall reap, if we faint not. So then, as we have opportunity, let us work that which is good toward all men, and especially toward them that are of the household of the faith.",
+        "verses": [
+          {
+            "book_id": "GAL",
+            "book_name": "Galatians",
+            "chapter": 6,
+            "verse": 9,
+            "text": "And let us not be weary in well-doing: for in due season we shall reap, if we faint not."
+          },
+          {
+            "book_id": "GAL",
+            "book_name": "Galatians",
+            "chapter": 6,
+            "verse": 10,
+            "text": "So then, as we have opportunity, let us work that which is good toward all men, and especially toward them that are of the household of the faith."
           }
         ],
         "translation": "ASV",
@@ -676,7 +738,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 2
+      "released_song_count": 3
     },
     "Isaiah 41:10": {
       "key": "Isaiah 41:10",
@@ -701,6 +763,30 @@
       },
       "ltb": null,
       "released_song_count": 1
+    },
+    "Isaiah 43:1": {
+      "key": "Isaiah 43:1",
+      "display": "Isaiah 43:1",
+      "book": "Isaiah",
+      "chapter": 43,
+      "verses": "1",
+      "is_chapter_only": false,
+      "asv": {
+        "text": "But now thus saith Jehovah that created thee, O Jacob, and he that formed thee, O Israel: Fear not, for I have redeemed thee; I have called thee by thy name, thou art mine.",
+        "verses": [
+          {
+            "book_id": "ISA",
+            "book_name": "Isaiah",
+            "chapter": 43,
+            "verse": 1,
+            "text": "But now thus saith Jehovah that created thee, O Jacob, and he that formed thee, O Israel: Fear not, for I have redeemed thee; I have called thee by thy name, thou art mine."
+          }
+        ],
+        "translation": "ASV",
+        "translation_note": "American Standard Version (1901), Public Domain"
+      },
+      "ltb": null,
+      "released_song_count": 2
     },
     "Isaiah 43:19": {
       "key": "Isaiah 43:19",
@@ -772,7 +858,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 0
+      "released_song_count": 1
     },
     "Isaiah 58:11": {
       "key": "Isaiah 58:11",
@@ -896,7 +982,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 0
+      "released_song_count": 1
     },
     "John 16:33": {
       "key": "John 16:33",
@@ -920,7 +1006,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 1
+      "released_song_count": 2
     },
     "John 1:14-18": {
       "key": "John 1:14-18",
@@ -1179,6 +1265,158 @@
       "ltb": null,
       "released_song_count": 1
     },
+    "Lamentations 3:22-26": {
+      "key": "Lamentations 3:22-26",
+      "display": "Lamentations 3:22-26",
+      "book": "Lamentations",
+      "chapter": 3,
+      "verses": "22-26",
+      "is_chapter_only": false,
+      "asv": {
+        "text": "[It is of] Jehovah's lovingkindnesses that we are not consumed, because his compassions fail not. They are new every morning; great is thy faithfulness. Jehovah is my portion, saith my soul; therefore will I hope in him. Jehovah is good unto them that wait for him, to the soul that seeketh him. It is good that a man should hope and quietly wait for the salvation of Jehovah.",
+        "verses": [
+          {
+            "book_id": "LAM",
+            "book_name": "Lamentations",
+            "chapter": 3,
+            "verse": 22,
+            "text": "[It is of] Jehovah's lovingkindnesses that we are not consumed, because his compassions fail not."
+          },
+          {
+            "book_id": "LAM",
+            "book_name": "Lamentations",
+            "chapter": 3,
+            "verse": 23,
+            "text": "They are new every morning; great is thy faithfulness."
+          },
+          {
+            "book_id": "LAM",
+            "book_name": "Lamentations",
+            "chapter": 3,
+            "verse": 24,
+            "text": "Jehovah is my portion, saith my soul; therefore will I hope in him."
+          },
+          {
+            "book_id": "LAM",
+            "book_name": "Lamentations",
+            "chapter": 3,
+            "verse": 25,
+            "text": "Jehovah is good unto them that wait for him, to the soul that seeketh him."
+          },
+          {
+            "book_id": "LAM",
+            "book_name": "Lamentations",
+            "chapter": 3,
+            "verse": 26,
+            "text": "It is good that a man should hope and quietly wait for the salvation of Jehovah."
+          }
+        ],
+        "translation": "ASV",
+        "translation_note": "American Standard Version (1901), Public Domain"
+      },
+      "ltb": null,
+      "released_song_count": 1
+    },
+    "Luke 15:3-7": {
+      "key": "Luke 15:3-7",
+      "display": "Luke 15:3-7",
+      "book": "Luke",
+      "chapter": 15,
+      "verses": "3-7",
+      "is_chapter_only": false,
+      "asv": {
+        "text": "And he spake unto them this parable, saying, What man of you, having a hundred sheep, and having lost one of them, doth not leave the ninety and nine in the wilderness, and go after that which is lost, until he find it? And when he hath found it, he layeth it on his shoulders, rejoicing. And when he cometh home, he calleth together his friends and his neighbors, saying unto them, Rejoice with me, for I have found my sheep which was lost. I say unto you, that even so there shall be joy in heaven over one sinner that repenteth, [more] than over ninety and nine righteous persons, who need no repentance.",
+        "verses": [
+          {
+            "book_id": "LUK",
+            "book_name": "Luke",
+            "chapter": 15,
+            "verse": 3,
+            "text": "And he spake unto them this parable, saying,"
+          },
+          {
+            "book_id": "LUK",
+            "book_name": "Luke",
+            "chapter": 15,
+            "verse": 4,
+            "text": "What man of you, having a hundred sheep, and having lost one of them, doth not leave the ninety and nine in the wilderness, and go after that which is lost, until he find it?"
+          },
+          {
+            "book_id": "LUK",
+            "book_name": "Luke",
+            "chapter": 15,
+            "verse": 5,
+            "text": "And when he hath found it, he layeth it on his shoulders, rejoicing."
+          },
+          {
+            "book_id": "LUK",
+            "book_name": "Luke",
+            "chapter": 15,
+            "verse": 6,
+            "text": "And when he cometh home, he calleth together his friends and his neighbors, saying unto them, Rejoice with me, for I have found my sheep which was lost."
+          },
+          {
+            "book_id": "LUK",
+            "book_name": "Luke",
+            "chapter": 15,
+            "verse": 7,
+            "text": "I say unto you, that even so there shall be joy in heaven over one sinner that repenteth, [more] than over ninety and nine righteous persons, who need no repentance."
+          }
+        ],
+        "translation": "ASV",
+        "translation_note": "American Standard Version (1901), Public Domain"
+      },
+      "ltb": null,
+      "released_song_count": 1
+    },
+    "Luke 22:42": {
+      "key": "Luke 22:42",
+      "display": "Luke 22:42",
+      "book": "Luke",
+      "chapter": 22,
+      "verses": "42",
+      "is_chapter_only": false,
+      "asv": {
+        "text": "saying, Father, if thou be willing, remove this cup from me: nevertheless not my will, but thine, be done.",
+        "verses": [
+          {
+            "book_id": "LUK",
+            "book_name": "Luke",
+            "chapter": 22,
+            "verse": 42,
+            "text": "saying, Father, if thou be willing, remove this cup from me: nevertheless not my will, but thine, be done."
+          }
+        ],
+        "translation": "ASV",
+        "translation_note": "American Standard Version (1901), Public Domain"
+      },
+      "ltb": null,
+      "released_song_count": 1
+    },
+    "Mark 12:44": {
+      "key": "Mark 12:44",
+      "display": "Mark 12:44",
+      "book": "Mark",
+      "chapter": 12,
+      "verses": "44",
+      "is_chapter_only": false,
+      "asv": {
+        "text": "for they all did cast in of their superfluity; but she of her want did cast in all that she had, [even] all her living.",
+        "verses": [
+          {
+            "book_id": "MRK",
+            "book_name": "Mark",
+            "chapter": 12,
+            "verse": 44,
+            "text": "for they all did cast in of their superfluity; but she of her want did cast in all that she had, [even] all her living."
+          }
+        ],
+        "translation": "ASV",
+        "translation_note": "American Standard Version (1901), Public Domain"
+      },
+      "ltb": null,
+      "released_song_count": 1
+    },
     "Mark 1:35": {
       "key": "Mark 1:35",
       "display": "Mark 1:35",
@@ -1201,7 +1439,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 0
+      "released_song_count": 1
     },
     "Matthew 11:28-29": {
       "key": "Matthew 11:28-29",
@@ -1483,6 +1721,30 @@
       "ltb": null,
       "released_song_count": 0
     },
+    "Micah 6:8": {
+      "key": "Micah 6:8",
+      "display": "Micah 6:8",
+      "book": "Micah",
+      "chapter": 6,
+      "verses": "8",
+      "is_chapter_only": false,
+      "asv": {
+        "text": "He hath showed thee, O man, what is good; and what doth Jehovah require of thee, but to do justly, and to love kindness, and to walk humbly with thy God?",
+        "verses": [
+          {
+            "book_id": "MIC",
+            "book_name": "Micah",
+            "chapter": 6,
+            "verse": 8,
+            "text": "He hath showed thee, O man, what is good; and what doth Jehovah require of thee, but to do justly, and to love kindness, and to walk humbly with thy God?"
+          }
+        ],
+        "translation": "ASV",
+        "translation_note": "American Standard Version (1901), Public Domain"
+      },
+      "ltb": null,
+      "released_song_count": 1
+    },
     "Numbers 6:25-26": {
       "key": "Numbers 6:25-26",
       "display": "Numbers 6:25-26",
@@ -1536,7 +1798,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 1
+      "released_song_count": 2
     },
     "Philippians 4:13": {
       "key": "Philippians 4:13",
@@ -1633,6 +1895,30 @@
       },
       "ltb": null,
       "released_song_count": 0
+    },
+    "Proverbs 29:25": {
+      "key": "Proverbs 29:25",
+      "display": "Proverbs 29:25",
+      "book": "Proverbs",
+      "chapter": 29,
+      "verses": "25",
+      "is_chapter_only": false,
+      "asv": {
+        "text": "The fear of man bringeth a snare; But whoso putteth his trust in Jehovah shall be safe.",
+        "verses": [
+          {
+            "book_id": "PRO",
+            "book_name": "Proverbs",
+            "chapter": 29,
+            "verse": 25,
+            "text": "The fear of man bringeth a snare; But whoso putteth his trust in Jehovah shall be safe."
+          }
+        ],
+        "translation": "ASV",
+        "translation_note": "American Standard Version (1901), Public Domain"
+      },
+      "ltb": null,
+      "released_song_count": 1
     },
     "Proverbs 3:5-6": {
       "key": "Proverbs 3:5-6",
@@ -1921,7 +2207,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 1
+      "released_song_count": 2
     },
     "Psalm 18:30": {
       "key": "Psalm 18:30",
@@ -2004,7 +2290,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 0
+      "released_song_count": 2
     },
     "Psalm 23:2-3": {
       "key": "Psalm 23:2-3",
@@ -2037,17 +2323,6 @@
       "ltb": null,
       "released_song_count": 0
     },
-    "Psalm 24:17": {
-      "key": "Psalm 24:17",
-      "display": "Psalm 24:17",
-      "book": "Psalm",
-      "chapter": 24,
-      "verses": "17",
-      "is_chapter_only": false,
-      "asv": null,
-      "ltb": null,
-      "released_song_count": 1
-    },
     "Psalm 24:3": {
       "key": "Psalm 24:3",
       "display": "Psalm 24:3",
@@ -2071,6 +2346,30 @@
       },
       "ltb": null,
       "released_song_count": 0
+    },
+    "Psalm 27:14": {
+      "key": "Psalm 27:14",
+      "display": "Psalm 27:14",
+      "book": "Psalm",
+      "chapter": 27,
+      "verses": "14",
+      "is_chapter_only": false,
+      "asv": {
+        "text": "Wait for Jehovah: Be strong, and let thy heart take courage; Yea, wait thou for Jehovah.",
+        "verses": [
+          {
+            "book_id": "PSA",
+            "book_name": "Psalms",
+            "chapter": 27,
+            "verse": 14,
+            "text": "Wait for Jehovah: Be strong, and let thy heart take courage; Yea, wait thou for Jehovah."
+          }
+        ],
+        "translation": "ASV",
+        "translation_note": "American Standard Version (1901), Public Domain"
+      },
+      "ltb": null,
+      "released_song_count": 1
     },
     "Psalm 32:8": {
       "key": "Psalm 32:8",
@@ -2353,7 +2652,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 1
+      "released_song_count": 2
     },
     "Revelation 19:16": {
       "key": "Revelation 19:16",
@@ -2377,7 +2676,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 0
+      "released_song_count": 1
     },
     "Romans 5:8": {
       "key": "Romans 5:8",
@@ -2401,7 +2700,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 1
+      "released_song_count": 2
     },
     "Romans 8:28": {
       "key": "Romans 8:28",
@@ -2425,7 +2724,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 1
+      "released_song_count": 2
     },
     "Romans 8:38-39": {
       "key": "Romans 8:38-39",
@@ -2456,7 +2755,7 @@
         "translation_note": "American Standard Version (1901), Public Domain"
       },
       "ltb": null,
-      "released_song_count": 1
+      "released_song_count": 2
     },
     "Zechariah 13:9": {
       "key": "Zechariah 13:9",

@@ -16,11 +16,46 @@ I will instruct thee and teach thee in the way which thou shalt go: I will couns
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+When I’m lost
+And don’t know where to go,
+Feelin’ stuck and movin’ way too slow,
+You step in, whisper to my soul,
+“My love, I got you—trust in Me.”
 
-[Chorus]
-(Add lyrics here)
+Ooh, You never leave me hangin’,
+Always know what I’ve been prayin’…
+
+You will teach me, You will guide me,
+Every step, You’re right beside me.
+Through the highs and through the lows,
+Lord, You lead me, now I know.
+
+When I fall, You’re there to pick me up,
+When I call, You always show me love.
+Even when I turn the other way,
+Your mercy finds me every day.
+
+Ooh, You never leave me hangin’,
+Always know what I’ve been prayin’…
+
+You will teach me, You will guide me,
+Every step, You’re right beside me.
+Through the highs and through the lows,
+Lord, You lead me, now I know.
+
+Through Your Word, through the fire,
+Through the storm and through desire,
+I’ll trust in You, I’ll follow through,
+’Cause Your love is always true.
+
+You will teach me, You will guide me,
+Every step, You’re right beside me.
+Through the highs and through the lows,
+Lord, You lead me, now I know.
+
+Mmm… I know, I know… You got me…
+Ohh, You got me, yeahhh…
+I’ll trust You, I’ll trust You… yeahhh…
 </pre>
 
 ## Listen On

@@ -26,6 +26,8 @@ except ImportError:
         text = re.sub(r"[^\w\s-]", "", text.lower())
         return re.sub(r"[-\s]+", "-", text).strip("-")
 
+from streaming_links import title_key
+
 REPO_ROOT = Path(__file__).parent.parent
 SONGS_DIR = Path("/Users/jnskm/Documents/JNSKM/JNSKM_YouTube/DDD/Christian_Songs").expanduser()
 MUSIC_DIR = REPO_ROOT / "_music"
@@ -431,6 +433,10 @@ def main():
         if md_candidate:
             used_pages.add(md_candidate["slug"])
 
+        # File names have no apostrophes; the page has the title as published.
+        page_title = md_candidate["frontmatter"].get("title", "") if md_candidate else ""
+        if title_key(page_title) == title_key(title):
+            title = page_title
         streaming = md_candidate["streaming"] if md_candidate else {}
         is_released = md_candidate is not None
 
@@ -452,6 +458,21 @@ def main():
                 themes=existing_themes_by_slug.get(full_slug, []),
             )
         )
+
+    # Two songs can have one title ("You See Me"). The page belongs to the song whose
+    # Bible reference is on it; the others are not released.
+    by_page: dict[str, list[Song]] = {}
+    for s in songs:
+        if s.is_released:
+            by_page.setdefault(s.slug, []).append(s)
+    for slug, same in by_page.items():
+        if len(same) > 1:
+            text = (MUSIC_DIR / f"{music_md[slug.lower()]['slug']}.md").read_text()
+            owners = [s for s in same if f"\n{s.scripture_ref} (" in text]
+            for s in same:
+                if len(owners) == 1 and s is not owners[0]:
+                    s.slug = slugify(f"{s.slug} {s.scripture_ref}")
+                    s.is_released, s.streaming, s.themes = False, {}, []
 
     # A song page without a local .wav file is still a released song. Take its
     # reference from the first line of the page's Bible Verse section.

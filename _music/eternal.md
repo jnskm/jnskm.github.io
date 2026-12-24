@@ -18,11 +18,42 @@ Wherefore we faint not; but though our outward man is decaying, yet our inward m
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Though my body weakens day by day
+My spirit grows stronger in every way
+What I see now is fading fast
+But what's unseen is what will last
 
-[Chorus]
-(Add lyrics here)
+These light afflictions won't compare
+To the glory waiting there
+What is seen is temporary
+What's unseen is extraordinary
+An eternal weight of glory
+Far beyond all comparing
+
+When hope seems distant, out of reach
+When pain and suffering try to teach
+That this is all there is to life
+I fix my eyes beyond this strife
+
+Not looking at what's visible
+But at what's invisible
+This moment's passing, can't you see?
+But glory lasts eternally
+
+So I won't lose heart, I'll carry on
+Even when my strength seems gone
+Renewed within though worn without
+This is what faith is all about
+
+These light afflictions won't compare
+To the glory waiting there
+What is seen is temporary
+What's unseen is extraordinary
+
+An eternal weight of glory
+Far beyond all comparing
+An eternal weight of glory
+Is what we're preparing
 </pre>
 
 ## Listen On

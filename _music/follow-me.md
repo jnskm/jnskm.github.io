@@ -18,11 +18,48 @@ Wherefore also he is able to save to the uttermost them that draw near unto God 
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+We keep movin’, stayin’ close to You,
+Through the highs and the lows, we do.
+In the stillness, feel that breakthrough,
+Your presence pullin’ us through.
 
-[Chorus]
-(Add lyrics here)
+You lead the way, right by my side,
+Never leavin’, no goodbyes.
+I hear You callin’ late at night,
+Sayin’, “Come, follow Me.”
+
+You’re always near, holdin’ my hand,
+Openin’ doors I couldn’t plan.
+Outside of time, across the land,
+Workin’ for my heart again.
+All I need, my only plan,
+Trustin’ You, my Lord, Amen.
+
+Storms may come, but peace is steady,
+For this love, I stay ready.
+Endless grace, You’re always heavy
+In my heart and my confetti.
+
+You lead the way, right by my side,
+Never leavin’, no goodbyes.
+I hear You callin’ late at night,
+Sayin’, “Come, follow Me.”
+
+You’re always near, holdin’ my hand,
+Openin’ doors I couldn’t plan.
+Outside of time, across the land,
+Workin’ for my heart again.
+All I need, my only plan,
+Trustin’ You, my Lord, Amen.
+
+Every step, every breath,
+You’re the rhythm in my chest.
+Ceaseless mercy, endless rest,
+Stayin’ close, I know I’m blessed.
+
+Ooh, come follow Me…
+Yeah, come follow Me…
+Stayin’ close to You… Amen.
 </pre>
 
 ## Listen On

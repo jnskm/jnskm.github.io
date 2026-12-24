@@ -18,11 +18,60 @@ Delight thyself also in Jehovah; And he will give thee the desires of thy heart.
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+We try and try again
+But nothing ever lasts
+We reach for something better
+But it slips away so fast
 
-[Chorus]
-(Add lyrics here)
+Hearts are always longing
+For what feels pure and true
+That longing leads us nowhere
+Unless it leads to You
+
+Only Jesus is perfect
+Only Jesus is true
+No one else can fill us
+Like only He can do
+
+The world keeps on breaking
+But His love pulls us through
+Only Jesus is perfect
+Only Jesus, only You
+
+We chase a perfect moment
+We build and then it falls
+We think we’ve finally made it
+But it never gives it all
+
+But You, Lord, never fail us
+Your love is always right
+You shine into our shadows
+And bring our hearts to light
+
+Only Jesus is perfect
+Only Jesus is true
+No one else can fill us
+Like only He can do
+
+The world keeps on breaking
+But His love pulls us through
+Only Jesus is perfect
+Only Jesus, only You
+
+No more searching
+No more lies
+All we need is
+Jesus Christ
+
+Only Jesus is perfect
+Only Jesus is true
+No one else can fill us
+Like only He can do
+
+The world keeps on breaking
+But His love pulls us through
+Only Jesus is perfect
+Only Jesus, only You
 </pre>
 
 ## Listen On

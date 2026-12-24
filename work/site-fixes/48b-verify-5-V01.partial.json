@@ -1,0 +1,138 @@
+{
+ "meta": {
+  "task": "site-fixes",
+  "chunk": "48b-verify-5",
+  "version": "V01",
+  "status": "done",
+  "record": "work/site-fixes/48b-verify-5-V01.md"
+ },
+ "songs": [
+  {
+   "slug": "god-with-us",
+   "matches_source": false,
+   "defects": [
+    {
+     "line": "We sing with the Lord",
+     "problem": "Verse 1 line 2. tr5 (0:10): 'sing with'. tr2 (0:19): 'sit with'. The two models differ.",
+     "suggestion": "Owner to confirm 'sing' or 'sit'. 'Sit' fits the quiet setting of line 1; that is a reading of the text, not evidence from the audio.",
+     "certain": false
+    },
+    {
+     "line": "give, walk in light",
+     "problem": "Verse 2 line 4. No transcript has 'walk in light'. tr5 (0:50 and 1:00): 'give walking light'. tr2 (1:01): 'give, walk, and lie'. The page wording sounds close to both.",
+     "suggestion": "Owner to confirm 'walk in light'.",
+     "certain": false
+    }
+   ]
+  },
+  {
+   "slug": "gods-got-me",
+   "matches_source": false,
+   "defects": [
+    {
+     "line": "but I'm not lost",
+     "problem": "Verse 3 line 4. No transcript has 'not lost'. tr5 (1:50) has 'I might feel shaken but I'm' and then the chorus; the next window starts at the chorus; tr2 recognised nothing here. The origin of 'not lost' is not recorded in the files checked; it rhymes with 'cost'.",
+     "suggestion": "Owner to supply the words after 'I'm'.",
+     "certain": false
+    },
+    {
+     "line": "He paid the cost",
+     "problem": "Verse 3 line 3. tr5 differs between windows: 1:40 'price', 1:50 'cost'. tr2 has nothing here.",
+     "suggestion": "Owner to confirm 'cost' or 'price'.",
+     "certain": false
+    },
+    {
+     "line": "I get ready, pray / To the Lord",
+     "problem": "Verse 2 lines 1-2, line break only. The words match tr5. The page breaks after 'pray', which splits 'pray to the Lord' and places the rhyme 'ready'/'steady' inside line 1.",
+     "suggestion": "Break after 'ready' and start line 2 with 'Pray to the Lord'. Owner to confirm.",
+     "certain": false
+    },
+    {
+     "line": "Yeah, He's in control (after choruses)",
+     "problem": "Sung repeat not on the page: tr5 repeats this line after choruses 1 and 2 and at the end (0:50, 1:40, 2:30-2:40). Overlapping windows can duplicate text, but 1:40 and 2:30 each contain it twice in one window.",
+     "suggestion": "Optional: add the repeats, or leave out as an ad-lib.",
+     "certain": false
+    }
+   ]
+  },
+  {
+   "slug": "need-time-alone",
+   "matches_source": true,
+   "defects": [
+    {
+     "line": "we share the light",
+     "problem": "Verse 1 line 3. tr5 differs between windows: 0:10 'the life', 0:20 'the light'. tr2 recognised nothing here.",
+     "suggestion": "Owner to confirm. 'Light' rhymes with 'night' in the next line.",
+     "certain": false
+    },
+    {
+     "line": "my coffee and the Word",
+     "problem": "Chorus line 1. 'the word' in tr5 2:10, 3:00 and tr2 1:27, 2:15. Other tr5 windows: 'the words' 0:20, 'a word' 0:30, 'in the world' 1:20 and 1:30, 'and the world' 2:00.",
+     "suggestion": "Keep 'the Word'; most supported.",
+     "certain": false
+    },
+    {
+     "line": "음성 들려오는 속삭임",
+     "problem": "Korean line 3. tr5 1:50 '들려오는'; 2:40 '들으려는'; 2:50 '흘려오는'. tr2 has no Korean text.",
+     "suggestion": "Owner to confirm '들려오는'.",
+     "certain": false
+    },
+    {
+     "line": "세상의 소음에서 / 내 안의 혼란",
+     "problem": "Korean lines 2 and 4, particles. tr5 first pass (1:50) '세상의', '내 안의'; second pass (2:30-2:50) '세상이', '내 안에'. The variants sound almost the same; the page forms are the grammatical ones.",
+     "suggestion": "Keep the page wording.",
+     "certain": false
+    }
+   ]
+  },
+  {
+   "slug": "show-up",
+   "matches_source": false,
+   "defects": [
+    {
+     "line": "We don't need to shine or shout",
+     "problem": "Verse 1 line 1. No single transcript has the whole line. tr5 0:00 'need to shout'; tr5 0:10 'to shine a shower'; tr2 0:00 'to shine a shadow'. 'Shine' and 'shout' are each supported, 'or' is not.",
+     "suggestion": "Owner to confirm. 'Shout' rhymes with 'day out' in line 2.",
+     "certain": false
+    },
+    {
+     "line": "in work and play",
+     "problem": "Verse 2 line 3. tr5 (1:00) 'in work'; tr2 (1:08) 'and work'.",
+     "suggestion": "Keep 'in work and play'.",
+     "certain": false
+    }
+   ]
+  },
+  {
+   "slug": "step-by-step",
+   "matches_source": true,
+   "defects": [
+    {
+     "line": "He's still inside",
+     "problem": "Verse 3 line 3. tr5 differs between windows: 2:10 ends at 'He still is' (window cut), 2:20 has the full line 'He's still inside'.",
+     "suggestion": "Keep the page wording; owner to confirm, because 'inside'/'night' is a near rhyme only.",
+     "certain": false
+    },
+    {
+     "line": "No need to rush / no need to run",
+     "problem": "tr5 single-window variants: 0:50 'to be afraid' for 'rush' (1:00 has 'rush'); 1:20 'to hide' for 'run' (0:40, 1:30, 2:40 have 'run').",
+     "suggestion": "Keep the page wording.",
+     "certain": false
+    },
+    {
+     "line": "Oh yeah (before verse 2)",
+     "problem": "Sung ad-lib in tr5 0:50, not on the page.",
+     "suggestion": "Optional.",
+     "certain": false
+    }
+   ]
+  }
+ ],
+ "not_checked": [
+  "The recordings were not listened to; every finding rests on speech-recognition text only.",
+  "No tr3 transcript exists for these 5 songs.",
+  "step-by-step has no tr2 transcript, so it was compared with one transcript only.",
+  "tr2 has no usable text for gods-got-me verses 2 and 3 and for need-time-alone before 1:27, including the first Korean passage; those passages rest on tr5 only.",
+  "Rendering of the pages in a browser was not checked."
+ ]
+}

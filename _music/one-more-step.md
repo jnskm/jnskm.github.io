@@ -18,11 +18,95 @@ A man's goings are established of Jehovah; And he delighteth in his way. Though 
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Keep walking with the Lord
+Don't let go
+This path we're on
+He chose it long ago
 
-[Chorus]
-(Add lyrics here)
+He smiles
+When we stay near
+So don't give in
+To fear
+
+One more step
+Hold His hand
+He will help us
+Stand
+
+When the road
+Feels long
+He will make us
+Strong
+
+One more step
+Trust His way
+New joys
+Come each day
+
+Keep on walking
+We're not alone
+This is the path
+That leads us home
+
+Some days feel slow
+Some hills are steep
+But He walks with us
+His love runs deep
+
+One day
+We'll dance so free
+But for now
+Just walk with Him
+
+One more step
+Hold His hand
+He will help us
+Stand
+
+When the road
+Feels long
+He will make us
+Strong
+
+One more step
+Trust His way
+New joys
+Come each day
+
+Keep on walking
+We're not alone
+This is the path
+That leads us home
+
+Sparkles wait
+Around the bend
+Mercy meets us
+Like a friend
+
+Step by step
+We'll rise above
+Lifted by
+His steady love
+
+One more step
+Hold His hand
+He will help us
+Stand
+
+When the road
+Feels long
+He will make us
+Strong
+
+One more step
+Trust His way
+New joys
+Come each day
+
+Keep on walking
+We're not alone
+This is the path
+That leads us home
 </pre>
 
 ## Listen On

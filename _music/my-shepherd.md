@@ -22,9 +22,115 @@ Jehovah is my shepherd; I shall not want. He maketh me to lie down in green past
 
 ## Lyrics
 <pre class="lyrics-content">
-<span class="lyrics-section-header">[Verse 1]</span>(Add lyrics here)
+My Shepherd
+My Shepherd
+You are with me
+I will not fear
 
-<span class="lyrics-section-header">[Chorus]</span>(Add lyrics here)
+나의 목자
+나의 목자
+함께 하시네
+두렵지 않네
+
+My Shepherd
+My Shepherd
+You are with me
+I will not fear
+
+There were nights
+I thought I would not make it
+Tears fell down
+But You never left me
+
+You gave me rest
+When my strength was gone
+Held my hand
+And carried me on
+
+Green pastures
+You led me there
+Still waters
+You met me there
+
+You restored my soul
+When I was weak
+Lifted my head
+Helped me breathe
+
+You showed the path
+You lit the way
+You are my Shepherd
+Every day
+
+My Shepherd
+My Shepherd
+You are with me
+I will not fear
+
+나의 목자
+나의 목자
+함께 하시네
+두렵지 않네
+
+My Shepherd
+My Shepherd
+You are with me
+I will not fear
+
+Even when I walked
+Through the darkest valley
+Fear closed in
+All around me
+
+Shadow of death
+Right at my side
+Still You stood
+You led the way
+
+Your rod and staff
+Kept me strong
+Held me up
+When nights were long
+
+When fear came close
+You led me through
+You are my Shepherd
+I follow You
+
+You held my heart
+You led the way
+You are my Shepherd
+Every day
+
+Goodness and mercy
+Follow me
+Goodness and mercy
+Follow me
+
+선하심과 인자하심
+따르네
+선하심과 인자하심
+따르네
+
+In Your house
+I will stay
+Forever
+Forever
+
+My Shepherd
+My Shepherd
+You are with me
+I will not fear
+
+나의 목자
+나의 목자
+함께 하시네
+두렵지 않네
+
+My Shepherd
+My Shepherd
+You are with me
+I will not fear
 </pre>
 
 ## Listen On

@@ -1,0 +1,148 @@
+{
+ "songs": [
+  {
+   "slug": "take-me",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "Lord, I lay ‘em at",
+     "problem": "Opening quote mark used as an apostrophe, 3 places. The slides have the same mark. Typographic only; meaning not affected.",
+     "suggestion": "’em",
+     "certain": true
+    }
+   ],
+   "evidence": "All 17 slides viewed; text and order equal the page. Transcript has the same stanza order."
+  },
+  {
+   "slug": "the-little-things",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All 24 slides viewed; text and order equal the page. Transcript order agrees; Korean lines are misheard or translated there."
+  },
+  {
+   "slug": "the-new-has-come",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "[Outro] first couplet",
+     "problem": "After the third final chorus the transcript and the video captions have only the last couplet (The new has come / 예수 안에...). The first outro couplet is heard inside the second final chorus instead (about 228-234 s). Small order difference in repeated lines; the owner's lyrics text was not opened.",
+     "suggestion": "Owner to confirm by listening from 3:45; no change needed if the written form is preferred.",
+     "certain": false
+    }
+   ],
+   "evidence": "No slide folder with lyrics viewed. Compared with the caption file of the lyric video (lyricvid.json) and the transcript: all sections agree in order up to the final chorus."
+  },
+  {
+   "slug": "the-word-made-flesh",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All 12 slides viewed; text and order equal the page (page capitalizes line starts). Transcript agrees throughout."
+  },
+  {
+   "slug": "three-days",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All 27 slides viewed; text and order equal the page. Transcript follows the same order; some Korean is translated and about 97-130 s is not recognized."
+  },
+  {
+   "slug": "trust-first",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "이해는 못해도",
+     "problem": "Standard spacing is 못 해도 when 이해 is separated by a particle. The slide has the same spacing as the page. Minor.",
+     "suggestion": "이해는 못 해도",
+     "certain": false
+    }
+   ],
+   "evidence": "All 32 slides viewed; text and order equal the page. Transcripts confirm verse 1, the choruses and one line of verse 2; the four short Korean bridge lines are on the slides but not recognized in the audio."
+  },
+  {
+   "slug": "walk-humbly",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "No slide folder with lyrics viewed. Compared with the lyric video caption file and three transcripts: order agrees. 다시 일으키시네 and 은혜로... are missing from the captions but heard in transcripts."
+  },
+  {
+   "slug": "you-know-me",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All 47 slides viewed; text and order equal the page. Transcript agrees, with the Korean bridge translated into English."
+  },
+  {
+   "slug": "you-stayed",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "...of the night When my soul",
+     "problem": "Two or more slide lines are joined into one line on the page. Visible to readers as a missing line break.",
+     "suggestion": "Break before 'When my soul'",
+     "certain": true
+    },
+    {
+     "line": "...full of care Sweating blood",
+     "problem": "Two or more slide lines are joined into one line on the page. Visible to readers as a missing line break.",
+     "suggestion": "Break before 'Sweating blood'",
+     "certain": true
+    },
+    {
+     "line": "...turned away You held the pain",
+     "problem": "Two or more slide lines are joined into one line on the page. Visible to readers as a missing line break.",
+     "suggestion": "Break before 'You held the pain'",
+     "certain": true
+    },
+    {
+     "line": "...walking away You’re the calm in my chaos You still...",
+     "problem": "Two or more slide lines are joined into one line on the page. Visible to readers as a missing line break. Three lines are joined here.",
+     "suggestion": "Break before 'You’re the calm' and before 'You still whisper'",
+     "certain": true
+    }
+   ],
+   "evidence": "All 34 slides viewed; words and order equal the page, but line breaks were lost in 4 places. Transcript order agrees."
+  },
+  {
+   "slug": "your-peace",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "Your light breaks through the darkest night.",
+     "problem": "The slide shows this as two lines, and every other stanza on the page has four lines; this one has three. Minor. The slide break may be automatic wrapping.",
+     "suggestion": "Break before 'the darkest night.'",
+     "certain": true
+    }
+   ],
+   "evidence": "All 15 slides viewed; words and order equal the page. Transcript agrees from the second stanza; the first stanza is on the slides but not recognized in the audio."
+  },
+  {
+   "slug": "yours",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "‘bout what I lack",
+     "problem": "Opening quote mark used as an apostrophe, and the only line start on the page in lower case. The slide has the same mark. Typographic only.",
+     "suggestion": "’Bout",
+     "certain": true
+    }
+   ],
+   "evidence": "All 14 slides of the v02 folder viewed; text and order equal the page. Transcripts agree; the last chorus is sung twice and written once (not a defect)."
+  }
+ ],
+ "not_checked": [
+  "the-new-has-come and walk-humbly: exported *_HiRez slide folders and the owner's _Lyrics.txt files were not opened; the lyric video caption files were used instead. Those captions were made from the same Lyrics.txt, so they are not independent of the source for wording.",
+  "walk-humbly: 주님은 기다리셨네 (verse 2) is absent from the video captions and from all transcripts; whether it is sung is not confirmed.",
+  "trust-first bridge (4 Korean lines) and your-peace stanza 1: on the slides, not confirmed from audio.",
+  "No audio was listened to directly; only transcripts were read.",
+  "Slides were read at reduced size (480 px wide each); small punctuation differences could be missed."
+ ]
+}

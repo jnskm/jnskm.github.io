@@ -19,11 +19,37 @@ Thou wilt show me the path of life: In thy presence is fulness of joy; In thy ri
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+In the morning, quiet and still
+We sit with the Lord, if we will
+He is near, we feel His love
+Like sunlight pouring from above
 
-[Chorus]
-(Add lyrics here)
+God is with us, yes, He is near
+He brings peace and wipes each tear
+We don’t need to be afraid
+His joy is with us every day
+
+He fills our hearts with peace so true
+A joy the world can’t give to you
+The world says take, keep it tight
+But God says give, walk in light
+
+God is with us, yes, He is near
+He brings peace and wipes each tear
+We don’t need to be afraid
+His joy is with us every day
+
+Stay close to Him and you will see
+He gives us joy and sets us free
+
+God is with us, yes, He is near
+He brings peace and wipes each tear
+We don’t need to be afraid
+His joy is with us every day
+
+Be with God in the morning
+He is near, He is here
+Always
 </pre>
 
 ## Listen On

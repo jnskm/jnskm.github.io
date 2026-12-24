@@ -1,0 +1,120 @@
+{
+ "songs": [
+  {
+   "slug": "either-way",
+   "matches_source": true,
+   "defects": []
+  },
+  {
+   "slug": "in-his-love",
+   "matches_source": true,
+   "defects": []
+  },
+  {
+   "slug": "keep-going",
+   "matches_source": true,
+   "defects": [
+    {
+     "line": "머물게 하지마",
+     "problem": "The page matches the source. Standard spacing is \"하지 마\"; the same song writes \"멈추지 마\" with a space.",
+     "suggestion": "머물게 하지 마",
+     "certain": false
+    }
+   ]
+  },
+  {
+   "slug": "life-will-change",
+   "matches_source": true,
+   "defects": []
+  },
+  {
+   "slug": "love-is-not-easy",
+   "matches_source": true,
+   "defects": []
+  },
+  {
+   "slug": "not-my-will",
+   "matches_source": true,
+   "defects": []
+  },
+  {
+   "slug": "real-love",
+   "matches_source": true,
+   "defects": []
+  },
+  {
+   "slug": "set-free",
+   "matches_source": true,
+   "defects": []
+  },
+  {
+   "slug": "unlovable",
+   "matches_source": true,
+   "defects": []
+  },
+  {
+   "slug": "you-see-me",
+   "matches_source": true,
+   "defects": []
+  },
+  {
+   "slug": "every-moment",
+   "matches_source": true,
+   "defects": [
+    {
+     "line": "Pray without season",
+     "problem": "The page matches the video. \"season\" looks like an error for \"ceasing\" (1 Thessalonians 5:17). The transcript has \"ceasing\" in two overlapping windows (144 s and 156 s).",
+     "suggestion": "Pray without ceasing (owner decides)",
+     "certain": false
+    }
+   ]
+  },
+  {
+   "slug": "right-now",
+   "matches_source": true,
+   "defects": [
+    {
+     "line": "그분이 함께 하시잖아",
+     "problem": "The page matches the video. Standard spacing writes \"함께하시잖아\" as one word.",
+     "suggestion": "그분이 함께하시잖아",
+     "certain": false
+    }
+   ]
+  },
+  {
+   "slug": "stars",
+   "matches_source": true,
+   "defects": []
+  },
+  {
+   "slug": "first-love",
+   "matches_source": true,
+   "defects": [
+    {
+     "line": "But miss the One inside",
+     "problem": "The page matches the video. \"miss\" is present tense after \"I asked\"; it may be an error for \"missed\". The transcript recognised nothing at this line.",
+     "suggestion": "But missed the One inside (owner decides)",
+     "certain": false
+    }
+   ]
+  },
+  {
+   "slug": "two-fish",
+   "matches_source": true,
+   "defects": [
+    {
+     "line": "Put it in your hands, Lord / You’re the one",
+     "problem": "The page matches the caption file. \"your\" and \"one\" refer to the Lord and are lower case; elsewhere the page capitalises You and Yours.",
+     "suggestion": "Put it in Your hands, Lord / You’re the One",
+     "certain": false
+    }
+   ]
+  }
+ ],
+ "not_checked": [
+  "The recordings were not listened to; sung words were compared only with error-prone transcripts, and many Korean passages were not recognised there.",
+  "Video frames are one per second; text shown for under one second would not be seen.",
+  "Whether the saved Suno text is the version sung in the published recording. Example: not-my-will line 1, where the transcript omits \"came\" in two overlapping windows; this may be a recognition error.",
+  "Stanza breaks and punctuation of the four video songs were not compared line by line."
+ ]
+}

@@ -18,11 +18,70 @@ And he hath said unto me, My grace is sufficient for thee: for [my] power is mad
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+In the valley
+Pain is real
+I can hardly
+Even feel
 
-[Chorus]
-(Add lyrics here)
+Every breath
+A heavy fight
+But Your presence
+Is my light
+
+Strength in weakness
+Hope in pain
+Through the fire
+You remain
+
+When my heart
+Can’t bear the load
+Your arms will
+Carry me home
+
+Tears unspoken
+Nights so long
+Broken prayers
+But still a song
+
+In the silence
+I still hear
+“I am with you,
+I am near.”
+
+Strength in weakness
+Hope in pain
+Through the fire
+You remain
+
+When my heart
+Can’t bear the load
+Your arms will
+Carry me home
+
+Your grace is greater
+Than my need
+Your power shines
+When I am weak
+
+I will trust You
+I will stand
+My life is safe
+Within Your hands
+
+Strength in weakness
+Hope in pain
+Through the fire
+You remain
+
+When my soul
+Has lost its song
+Your love
+Will carry me on
+
+Strength in weakness
+Hope in pain
+Your arms
+Will carry me home
 </pre>
 
 ## Listen On

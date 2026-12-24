@@ -18,11 +18,60 @@ My soul, wait thou in silence for God only; For my expectation is from him.
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Stop the worry
+Slow it down
+No need to plan it
+All right now
 
-[Chorus]
-(Add lyrics here)
+Pray and breathe
+The Lord is near
+Let His peace
+Be what we hear
+
+Rest in the Lord
+He knows the way
+He walks beside us
+Every day
+
+Moment by moment
+Hand in hand
+Held by His love
+We learn to stand
+
+When we fear
+What lies ahead
+We forget what
+He just said
+
+He is with us
+We are known
+By His Spirit
+We are home
+
+Rest in the Lord
+He knows the way
+He walks beside us
+Every day
+
+Moment by moment
+Hand in hand
+Held by His love
+We learn to stand
+
+He’s in our hearts
+He’s in this place
+We live today
+By His sweet grace
+
+Rest in the Lord
+He knows the way
+He walks beside us
+Every day
+
+Moment by moment
+Hand in hand
+Held by His love
+We learn to stand
 </pre>
 
 ## Listen On

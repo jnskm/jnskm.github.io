@@ -18,11 +18,86 @@ Trust in Jehovah with all thy heart, And lean not upon thine own understanding: 
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+I don’t see the reason
+I don’t know the way
 
-[Chorus]
-(Add lyrics here)
+매일매일 주님만 믿으며 걸어가네
+
+You said if I trust You
+I will see the light
+
+어둠 속에서도 주의 빛은
+Shining bright
+
+I will trust first
+Questions later
+
+주의 말씀
+My foundation
+
+Even when
+I don’t understand
+
+Trust first
+주의
+Plan
+
+작은 일도 쉽게 내 맘 흔들리네
+
+But Your peace reminds me
+You are here to stay
+
+Fix my eyes on heaven
+Not the things I see
+
+영원한 주님의 사랑 충분하네
+
+I will trust first
+Questions later
+
+주의 말씀
+My foundation
+
+Even when
+I don’t understand
+
+Trust first
+주의
+Plan
+
+주님만 바라봐
+
+내 마음 드려요
+
+이해는 못해도
+
+주와 함께 가요
+
+I will trust first
+Questions later
+
+주의 사랑
+My salvation
+
+Even when
+I don’t understand
+
+Trust first
+주의
+Hand
+
+I will trust first
+Questions later
+
+주의 말씀
+My foundation
+
+Even when
+I don’t understand
+
+Trust first
+주의
+Plan
 </pre>
 
 ## Listen On

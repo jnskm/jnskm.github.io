@@ -18,11 +18,92 @@ Whom have I in heaven [but thee]? And there is none upon earth that I desire bes
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+I want the sunshine
+I need the rain
+I love the blessings
+But I want You most of all
 
-[Chorus]
-(Add lyrics here)
+Every heartbeat
+Every breath I take
+Pulls me closer
+No mistake
+
+Take my hands
+I’m following through
+All I want
+Is more of You
+
+More of You
+My God
+Father, Spirit, Son
+
+Blessings all around
+But You’re the greatest One
+
+More of You
+My God
+
+더 원해요 주님
+
+Morning rising
+Whisper of peace
+Your love steady
+Never will cease
+
+Closer than the air I breathe
+You’re the song inside of me
+
+Take my hands
+I’m following through
+All I want
+Is more of You
+
+More of You
+My God
+Father, Spirit, Son
+
+Blessings all around
+But You’re the greatest One
+
+More of You
+My God
+
+주님 사랑해요
+
+어둠 속에도
+주님 빛이 보여
+모든 길에서
+나를 인도해
+
+세상 기쁨보다
+더 귀한 사랑
+내 마음 깊이
+새겨진 이름
+
+내 전부를 드려도
+아깝지 않아
+당신만이
+나의 이유니까
+
+Lay it down
+My heart, my soul
+Every breath
+You make me whole
+
+Love that never fades away
+I am Yours for all my days
+
+More of You
+My God
+Father, Spirit, Son
+
+Blessings all around
+But You’re the greatest One
+
+More of You
+My God
+
+영원히 사랑해
 </pre>
 
 ## Listen On

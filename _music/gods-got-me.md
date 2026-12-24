@@ -19,11 +19,46 @@ These things have I spoken unto you, that in me ye may have peace. In the world 
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Don’t wish for life with no pain
+Hard times come like the rain
+But heaven’s waiting, clear and bright
+No more tears, no more night
 
-[Chorus]
-(Add lyrics here)
+So I don’t try to make this life my prize
+I just open my heart and lift my eyes
+
+God’s got me, I ain’t letting go
+Walking with me through the highs and lows
+Trouble comes, but I already know
+God’s got me, yeah, He’s in control
+
+Every morning I get ready
+Pray to the Lord, keep my mind steady
+He holds my hand, won’t let me fall
+He’s my help through it all
+
+Talk to Him about everything
+Every fight, every joy, every little thing
+
+God’s got me, I ain’t letting go
+Walking with me through the highs and lows
+Trouble comes, but I already know
+God’s got me, yeah, He’s in control
+
+I don’t stress when the storm gets loud
+God’s on my side and I say it proud
+He beat the world, He paid the cost
+I might feel shaken, but I’m…
+
+God’s got me, I ain’t letting go
+Walking with me through the highs and lows
+Trouble comes, but I already know
+God’s got me, yeah, He’s in control
+
+Yeah, I’m safe and sound
+He lifts me up when I hit the ground
+Life gets rough, but He runs the show
+God’s got me, yeah, He’s in control
 </pre>
 
 ## Listen On

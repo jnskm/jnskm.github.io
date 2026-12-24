@@ -18,11 +18,47 @@ Behold the birds of the heaven, that they sow not, neither do they reap, nor gat
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+I see the waves still chasing the shore
+The same way You breathed out life before
+The fields turn green beneath Your hand
+Every heart lives where Your Word still stands
 
-[Chorus]
-(Add lyrics here)
+Birds in the sky don’t wonder why
+Flowers unfold and never try
+If You feed them with hidden grace
+How much more for a child You embrace
+
+More than the sparrows
+More than the rain
+Your love stays the same
+More than the mountains
+More than the sea
+You still look after me
+
+Mountains rise when You breathe their name
+Rivers flow in silent praise
+You watch the birds, the fish, the rain
+And hold our joy inside our pain
+
+You paint the night with silver lines
+Still light our souls through darker times
+No storm can steal the song You hum
+No heart too lost to bring back home
+
+When I doubt my worth, the heavens sing
+“Child, you’re worth more than everything.”
+You made the stars, yet died for me
+Love so wide, so deep, so free
+
+More than the sparrows
+More than the rain
+Your love stays the same
+More than the mountains
+More than the sea
+You still look after me
+
+More than the sparrows …
+More than sparrows …
 </pre>
 
 ## Listen On

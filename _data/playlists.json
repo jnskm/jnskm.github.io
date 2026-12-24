@@ -10,21 +10,28 @@
     ],
     "song_slugs": [
       "come-and-rest",
+      "need-time-alone",
       "rest",
       "rest-in-me",
       "rest-in-the-lord",
       "take-me",
       "eternal",
+      "exactly-as-you-are",
       "first-of-all",
       "gold-in-the-fire",
       "joy",
+      "keep-going",
+      "love-is-not-easy",
+      "new-perspective",
       "one-more-step",
       "only-jesus",
       "persist",
+      "set-free",
+      "show-up",
       "strength-in-weakness",
       "surrender"
     ],
-    "song_count": 14,
+    "song_count": 21,
     "streaming_playlists": {}
   },
   {
@@ -39,14 +46,21 @@
       "be-still",
       "be-still-remix",
       "breathe-my-soul",
+      "either-way",
       "fear-not",
       "more-than-sparrows",
       "forever",
+      "god-with-us",
+      "gods-got-me",
       "he-knows-your-name",
       "he-will-provide",
       "home",
+      "in-his-love",
+      "lean",
+      "look-to-jesus",
       "my-shepherd",
       "my-shepherd-remix-ko",
+      "not-my-will",
       "peace",
       "perfect-peace",
       "rest-in-the-lord",
@@ -55,7 +69,7 @@
       "trust-first",
       "your-peace"
     ],
-    "song_count": 18,
+    "song_count": 25,
     "streaming_playlists": {}
   },
   {
@@ -70,6 +84,7 @@
     "song_slugs": [
       "99-and-one",
       "cant-feel",
+      "check-the-heart",
       "closer",
       "dance",
       "he-knows-your-name",
@@ -80,7 +95,7 @@
       "you-know-me",
       "you-stayed"
     ],
-    "song_count": 11,
+    "song_count": 12,
     "streaming_playlists": {}
   },
   {
@@ -97,15 +112,19 @@
       "cant-feel",
       "choice",
       "faithful-and-true",
+      "gods-got-me",
       "guide-me",
       "hidden",
+      "keep-going",
       "never-let-go",
+      "new-perspective",
       "one-more-step",
       "persist",
       "rise",
+      "show-up",
       "trust-first"
     ],
-    "song_count": 11,
+    "song_count": 15,
     "streaming_playlists": {}
   },
   {
@@ -123,14 +142,18 @@
       "forgiven",
       "full-of-mercy",
       "three-days",
+      "unlovable",
       "yours",
       "beloved",
+      "exactly-as-you-are",
       "strength-in-weakness",
       "thank-you-jesus",
       "the-new-has-come",
-      "you-know-me"
+      "walk-humbly",
+      "you-know-me",
+      "you-see-me"
     ],
-    "song_count": 9,
+    "song_count": 13,
     "streaming_playlists": {}
   },
   {
@@ -159,10 +182,13 @@
       "gold-in-the-fire",
       "he-will-provide",
       "joy",
+      "keep-going",
       "king-of-kings",
+      "life-will-change",
       "light",
       "never-changes",
       "never-let-go",
+      "new-perspective",
       "no-limit-no-end",
       "one-more-step",
       "only-jesus",
@@ -177,7 +203,7 @@
       "the-word-made-flesh",
       "two-fish"
     ],
-    "song_count": 34,
+    "song_count": 37,
     "streaming_playlists": {}
   },
   {
@@ -193,6 +219,7 @@
       "beauty-greater",
       "dance-sing-celebrate",
       "go-to-him",
+      "god-with-us",
       "peace",
       "right-now",
       "the-little-things",
@@ -208,17 +235,21 @@
       "home",
       "joy",
       "light",
+      "look-to-jesus",
       "my-shepherd",
       "my-shepherd-remix-ko",
+      "need-time-alone",
       "no-limit-no-end",
       "perfect-peace",
+      "real-love",
+      "set-free",
       "stars",
       "steadiness",
       "thank-you-jesus",
       "the-word-made-flesh",
       "your-peace"
     ],
-    "song_count": 27,
+    "song_count": 32,
     "streaming_playlists": {}
   },
   {
@@ -234,20 +265,28 @@
       "christ-in-me",
       "follow-me",
       "surrender",
+      "walk-humbly",
       "99-and-one",
+      "all-i-got",
       "center",
       "every-moment",
+      "everything-to-me",
       "first-love",
       "first-of-all",
       "guide-me",
+      "life-will-change",
       "more-of-you",
+      "not-my-will",
       "only-jesus",
+      "set-free",
       "shine",
+      "show-up",
       "take-me",
       "the-new-has-come",
-      "two-fish"
+      "two-fish",
+      "you-see-me"
     ],
-    "song_count": 15,
+    "song_count": 23,
     "streaming_playlists": {}
   }
 ]

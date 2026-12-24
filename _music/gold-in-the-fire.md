@@ -18,11 +18,106 @@ And I will bring the third part into the fire, and will refine them as silver is
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Gold in the fire
+불 속의 금
+Oh-oh-oh
+Yeah
 
-[Chorus]
-(Add lyrics here)
+Woke up in the silence
+Heart still sore
+But You called my name
+I can’t ignore
+
+Every scar, every tear
+You make it right
+Dancing through the fire
+Burning bright
+
+주님, 나를 선택하셨죠
+
+I’m not broken
+I’m alive
+Through the fire
+I will rise
+
+Every step
+You lead the way
+I’ll praise You
+Night and day
+
+약할 때 강함 되시네
+
+Gold in the fire
+Shining brighter
+불 속에서도 춤춰요
+
+Grace on the rhythm
+Lifting higher
+주의 사랑에 춤춰요
+
+Oh-oh-oh
+We keep on dancing
+Oh-oh-oh
+We keep on praising
+
+Gold in the fire
+Shining brighter
+불 속에서도 춤춰요
+
+Light breaks through the smoke
+I breathe again
+Every broken piece
+You make it mend
+
+Through the heat
+I hear Your song
+I was weak
+But now I’m strong
+
+고난 속에 나를 빚으시는 주님
+
+고통 속을 걸어도
+난 멈추지 않아
+믿음은 감정 아냐
+불 속에서 빛나
+
+두 팔 벌려 드려
+난 주 걸작이야
+불 속에서도 춤춰
+Hallelujah!
+
+믿음은 감정 아냐
+불 속에서 빛나
+
+두 팔 벌려 드려
+난 주 걸작이야
+불 속에서도 춤춰
+Hallelujah!
+
+Gold in the fire
+Shining brighter
+불 속에서도 춤춰요
+
+Grace on the rhythm
+Lifting higher
+주의 사랑에 춤춰요
+
+Oh-oh-oh
+We keep on dancing
+Oh-oh-oh
+We keep on praising
+
+Gold in the fire
+Shining brighter
+불 속에서도 춤춰요
+
+Gold in the fire
+
+불 속의 금
+
+주님의 손에
+
+I’m Yours, I’m chosen
 </pre>
 
 ## Listen On

@@ -1,0 +1,167 @@
+{
+ "meta": {
+  "task": "site-fixes",
+  "chunk": "45b verify-lyrics",
+  "version": "V01",
+  "status": "done",
+  "finished": "2026-12-24T11:08:50-08:00"
+ },
+ "songs": [
+  {
+   "slug": "closer",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All lyric slides viewed; text and order match the page. Transcript matches to 179 s; the last stanza (slide 13) falls where the transcript has only recognition errors (187-211 s), so slides alone confirm it."
+  },
+  {
+   "slug": "come-and-rest",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "The bravest thing / Is learning to stop",
+     "problem": "A blank line splits one sentence across two stanzas. Matters little; may be a slide break kept as a stanza break.",
+     "suggestion": "Remove the blank line",
+     "certain": true
+    },
+    {
+     "line": "No guilt no shame (first chorus)",
+     "problem": "Comma missing; the two later choruses have it. Cosmetic.",
+     "suggestion": "No guilt, no shame",
+     "certain": true
+    },
+    {
+     "line": "God doesn't need",
+     "problem": "Transcript has \"don't\". Small wording difference.",
+     "suggestion": "Owner to confirm: don't",
+     "certain": false
+    },
+    {
+     "line": "Rest isn't wrong",
+     "problem": "Transcript has \"ain't\". Small wording difference.",
+     "suggestion": "Owner to confirm: ain't",
+     "certain": false
+    },
+    {
+     "line": "In His light (before first chorus)",
+     "problem": "Transcript has \"life\", twice. Possible recognition error.",
+     "suggestion": "Owner to confirm by ear",
+     "certain": false
+    },
+    {
+     "line": "Seen, always known",
+     "problem": "Transcript has \"He always knows\". Possible recognition error.",
+     "suggestion": "Owner to confirm by ear",
+     "certain": false
+    }
+   ],
+   "evidence": "No slide folder. Transcript follows every stanza in page order; the short 'saying it all along' stanza is garbled in it (209-213 s)."
+  },
+  {
+   "slug": "dance",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All lyric slides viewed; text and order match the page. Transcripts (tr, tr4) match; the third to sixth stanzas or part of them are sung again after the instrumental, which is repetition only."
+  },
+  {
+   "slug": "dance-sing-celebrate",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All lyric slides viewed; text and order match the page. Transcript (of the v02 audio) matches the order, including the double final chorus."
+  },
+  {
+   "slug": "done",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "Step by step,breathin'",
+     "problem": "Space missing after the comma. The slide has the same error. Visible typo.",
+     "suggestion": "Step by step, breathin'",
+     "certain": true
+    }
+   ],
+   "evidence": "All lyric slides viewed; text and order match the page. Transcript matches from 29 s; it has a recognition error over the first verse, which slide 6 confirms."
+  },
+  {
+   "slug": "eternal",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All lyric slides viewed; text and order match the page. Transcript matches in order."
+  },
+  {
+   "slug": "everything-to-me",
+   "is_this_song": true,
+   "complete": "uncertain",
+   "defects": [],
+   "evidence": "No slide folder. The transcripts (tr, tr3) support the page from the second verse (52 s) to the end in order. Neither transcribes the first verse (0-30 s), so its text and completeness are not confirmed. Korean spelling read; no error found."
+  },
+  {
+   "slug": "faithful-and-true",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "Faithful and true (end of second verse)",
+     "problem": "Lower-case 'true'; every other occurrence is 'True'. The slide has the same. Cosmetic.",
+     "suggestion": "Faithful and True",
+     "certain": true
+    }
+   ],
+   "evidence": "All lyric slides viewed; text and order match the page. Transcript matches in order, Korean lines partly translated."
+  },
+  {
+   "slug": "fear-not",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "You hand holds mine",
+     "problem": "Wrong word: 'You' for 'Your'. The slide has the same error; the transcript has 'Your'. Visible grammar error.",
+     "suggestion": "Your hand holds mine",
+     "certain": true
+    },
+    {
+     "line": "You uphold me (both choruses)",
+     "problem": "Transcript has \"You'll\" both times; slides have 'You'. Small wording difference.",
+     "suggestion": "Owner to confirm: You'll",
+     "certain": false
+    }
+   ],
+   "evidence": "All lyric slides viewed; text and order match the page. Transcript (of the v2 audio) matches in order but stops after the first line of the last stanza (176 s); slide 11 has the whole stanza."
+  },
+  {
+   "slug": "follow-me",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [],
+   "evidence": "All lyric slides viewed; text and order match the page. Transcript matches in order; it hears 'I'm in' for 'Amen' in both choruses, slides have Amen."
+  },
+  {
+   "slug": "forever",
+   "is_this_song": true,
+   "complete": "yes",
+   "defects": [
+    {
+     "line": "Truth is the fire",
+     "problem": "Both transcripts have 'a fire'; the slide has 'the'. Trivial.",
+     "suggestion": "Owner to confirm",
+     "certain": false
+    }
+   ],
+   "evidence": "All lyric slides viewed; text and order match the page. 44 slides. Transcripts match where readable; the first pre-chorus and start of the first chorus (about 62-94 s) are not transcribed and rest on slides."
+  }
+ ],
+ "not_checked": [
+  "everything-to-me: first verse (0-30 s) not confirmed by any transcript, and no slides exist",
+  "come-and-rest: no slides exist; four wording differences rest on the transcript only",
+  "Audio was not listened to; only existing Whisper transcripts were read",
+  "The .key source files were not opened",
+  "Slides were read as 480x270 thumbnails, so small punctuation differences could be missed",
+  "Page rendering in a browser was not checked"
+ ]
+}
