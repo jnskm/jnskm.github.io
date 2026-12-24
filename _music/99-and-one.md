@@ -7,7 +7,7 @@ cover_image: "/assets/images/music/99-and-one.png"
 # File size should be under 100KB for best performance
 youtube: "https://youtu.be/b3Lo4a_wahY"
 youtube_music: "https://music.youtube.com/watch?v=b3Lo4a_wahY"
-spotify: ""
+spotify: "https://open.spotify.com/album/5jI3eONHeD2dFYgKr7A7fm"
 apple_music: "https://music.apple.com/us/album/99-and-one-single/6823836133"
 amazon_music: ""
 ---

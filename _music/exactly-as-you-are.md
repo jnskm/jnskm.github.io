@@ -7,7 +7,7 @@ cover_image: "/assets/images/music/exactly-as-you-are.png"
 # File size should be under 100KB for best performance
 youtube: "https://youtu.be/T-UIgR08q_k"
 youtube_music: "https://music.youtube.com/watch?v=T-UIgR08q_k"
-spotify: ""
+spotify: "https://open.spotify.com/album/62fRvvrs2hGKLoXntCvoIz"
 apple_music: "https://music.apple.com/us/album/exactly-as-you-are-single/1878722313"
 amazon_music: ""
 ---

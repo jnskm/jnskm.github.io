@@ -5,6 +5,7 @@ cover_image: "/assets/images/music/step-by-step.png"
 youtube: "https://youtu.be/8bbGTxM4Pqk"
 youtube_music: "https://music.youtube.com/watch?v=8bbGTxM4Pqk"
 apple_music: "https://music.apple.com/us/album/step-by-step-single/1811524691"
+spotify: "https://open.spotify.com/album/2iWymt8xMCfjxuIVt6XPfQ"
 ---
 ## Bible Verse
 Lamentations 3:22-26 (ASV)

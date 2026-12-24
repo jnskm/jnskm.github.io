@@ -7,7 +7,7 @@ cover_image: "/assets/images/music/he-knows-your-name.png"
 # File size should be under 100KB for best performance
 youtube: "https://youtu.be/n9wCWFutYUY"
 youtube_music: "https://music.youtube.com/watch?v=n9wCWFutYUY"
-spotify: ""
+spotify: "https://open.spotify.com/album/14zvAXXLLErfPp9Iu83OWH"
 apple_music: "https://music.apple.com/us/album/he-knows-your-name-single/6814470364"
 amazon_music: ""
 ---

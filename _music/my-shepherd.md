@@ -7,7 +7,7 @@ cover_image: "/assets/images/music/my-shepherd.png"
 # File size should be under 100KB for best performance
 youtube: "https://youtu.be/RvgXSXn_ay8"
 youtube_music: "https://music.youtube.com/watch?v=RvgXSXn_ay8"
-spotify: ""
+spotify: "https://open.spotify.com/album/4iDf5H0CgJM6MwSqQBvAu2"
 apple_music: "https://music.apple.com/us/album/my-shepherd-single/1893022958"
 amazon_music: ""
 ---

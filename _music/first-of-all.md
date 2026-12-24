@@ -7,7 +7,7 @@ cover_image: "/assets/images/music/first-of-all.png"
 # File size should be under 100KB for best performance
 youtube: "https://youtu.be/sEK3xADjW2M"
 youtube_music: "https://music.youtube.com/watch?v=sEK3xADjW2M"
-spotify: ""
+spotify: "https://open.spotify.com/album/01FdaRMa5Z3jhy8Fq80rcT"
 apple_music: "https://music.apple.com/us/album/first-of-all-single/1859465080"
 amazon_music: ""
 ---

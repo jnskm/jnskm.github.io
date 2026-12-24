@@ -5,6 +5,7 @@ cover_image: "/assets/images/music/right-now.png"
 youtube: "https://youtu.be/1VImArqXhXg"
 youtube_music: "https://music.youtube.com/watch?v=1VImArqXhXg"
 apple_music: "https://music.apple.com/us/album/right-now-single/1808224026"
+spotify: "https://open.spotify.com/album/3Xja55BgaWblRXHMI6K4uz"
 ---
 ## Bible Verse
 Psalm 118:24 (ASV)

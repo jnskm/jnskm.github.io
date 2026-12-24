@@ -5,6 +5,7 @@ cover_image: "/assets/images/music/christian-songs-never-changes-inspired-by-lam
 youtube: "https://youtu.be/BDxfXENOSis"
 youtube_music: "https://music.youtube.com/watch?v=BDxfXENOSis"
 apple_music: "https://music.apple.com/us/album/never-changes-single/1865262545"
+spotify: "https://open.spotify.com/album/0YH3krtsTBddypBNuY8gvr"
 ---
 ## Bible Verse
 Lamentations 3:22-23 (ASV)

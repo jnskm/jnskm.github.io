@@ -7,7 +7,7 @@ cover_image: "/assets/images/music/forgiven.png"
 # File size should be under 100KB for best performance
 youtube: "https://youtu.be/emcpTcVba64"
 youtube_music: "https://music.youtube.com/watch?v=emcpTcVba64"
-spotify: ""
+spotify: "https://open.spotify.com/album/3S4pbD4PUDCFMBdiSu2ouS"
 apple_music: "https://music.apple.com/us/album/forgiven-single/1890871026"
 amazon_music: ""
 ---

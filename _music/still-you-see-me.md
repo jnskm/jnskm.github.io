@@ -5,6 +5,7 @@ cover_image: "/assets/images/music/christian-songs-still-you-see-me-inspired-by-
 youtube: "https://youtu.be/MtaVMnbZSsg"
 youtube_music: "https://music.youtube.com/watch?v=MtaVMnbZSsg"
 apple_music: "https://music.apple.com/us/album/still-you-see-me-single/1851692145"
+spotify: "https://open.spotify.com/album/2P12obwDtluUup7LMHHEDZ"
 ---
 ## Bible Verse
 Philippians 1:6 (ASV)

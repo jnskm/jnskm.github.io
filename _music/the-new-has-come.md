@@ -7,7 +7,7 @@ cover_image: "/assets/images/music/the-new-has-come.png"
 # File size should be under 100KB for best performance
 youtube: "https://youtu.be/cg_70JY0Upg"
 youtube_music: "https://music.youtube.com/watch?v=cg_70JY0Upg"
-spotify: ""
+spotify: "https://open.spotify.com/album/1PdfYA1DtBrpgpyAU9ywhI"
 apple_music: "https://music.apple.com/us/album/the-new-has-come-single/6802086815"
 amazon_music: ""
 ---

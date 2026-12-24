@@ -7,7 +7,7 @@ cover_image: "/assets/images/music/three-days.png"
 # File size should be under 100KB for best performance
 youtube: "https://youtu.be/RslmDgrluQU"
 youtube_music: "https://music.youtube.com/watch?v=RslmDgrluQU"
-spotify: ""
+spotify: "https://open.spotify.com/album/0jrFqEfb8e9u7yUbpw10TP"
 apple_music: "https://music.apple.com/us/album/three-days-single/1891003531"
 amazon_music: ""
 ---

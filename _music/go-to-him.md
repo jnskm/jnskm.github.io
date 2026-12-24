@@ -5,6 +5,7 @@ cover_image: "/assets/images/music/go-to-him.png"
 youtube: "https://youtu.be/dAuZZw_hINA"
 youtube_music: "https://music.youtube.com/watch?v=dAuZZw_hINA"
 apple_music: "https://music.apple.com/us/album/go-to-him-single/1819503557"
+spotify: "https://open.spotify.com/album/3xSg0Kyuz02K45ooqwQ9bV"
 ---
 ## Bible Verse
 Psalm 100:4-5 (ASV)

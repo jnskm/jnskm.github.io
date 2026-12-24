@@ -5,6 +5,7 @@ cover_image: "/assets/images/music/christian-songs-more-than-sparrows-inspired-b
 youtube: "https://youtu.be/3pmxEuCJ4Ks"
 youtube_music: "https://music.youtube.com/watch?v=3pmxEuCJ4Ks"
 apple_music: "https://music.apple.com/us/album/more-than-sparrows-single/1848231775"
+spotify: "https://open.spotify.com/album/64Jl7popfXuEPtl1SKpAXT"
 ---
 ## Bible Verse
 Matthew 6:26,10,29-31 (ASV)

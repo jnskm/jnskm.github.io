@@ -7,7 +7,7 @@ cover_image: "/assets/images/music/king-of-kings.png"
 # File size should be under 100KB for best performance
 youtube: "https://youtu.be/XkdWtzgIE3o"
 youtube_music: "https://music.youtube.com/watch?v=XkdWtzgIE3o"
-spotify: ""
+spotify: "https://open.spotify.com/album/0fCoeFzKEx9mAu5BkhMun6"
 apple_music: "https://music.apple.com/us/album/king-of-kings-single/1889149941"
 amazon_music: ""
 ---

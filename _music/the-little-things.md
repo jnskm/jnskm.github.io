@@ -5,6 +5,7 @@ cover_image: "/assets/images/music/christian-songs-the-little-things-inspired-by
 youtube: "https://youtu.be/v2xaKxmfvcI"
 youtube_music: "https://music.youtube.com/watch?v=v2xaKxmfvcI"
 apple_music: "https://music.apple.com/us/album/the-little-things-single/1868632627"
+spotify: "https://open.spotify.com/album/4GZ2sLNCa0XDwBk1WHZyQU"
 ---
 ## Bible Verse
 

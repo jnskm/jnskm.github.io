@@ -5,6 +5,7 @@ cover_image: "/assets/images/music/steadiness.png"
 youtube: "https://youtu.be/mCdgwQcPRdQ"
 youtube_music: "https://music.youtube.com/watch?v=mCdgwQcPRdQ"
 apple_music: "https://music.apple.com/us/album/steadiness-single/1809297870"
+spotify: "https://open.spotify.com/album/6owTMnHxDwRhNxLBtcjPVj"
 ---
 ## Bible Verse
 Psalm 112:7 (ASV)

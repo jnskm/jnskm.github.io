@@ -5,6 +5,7 @@ cover_image: "/assets/images/music/follow-me.png"
 youtube: "https://youtu.be/o5XrBpqNx7g"
 youtube_music: "https://music.youtube.com/watch?v=o5XrBpqNx7g"
 apple_music: "https://music.apple.com/us/album/follow-me-single/1811310101"
+spotify: "https://open.spotify.com/album/6AxuWlvItZD9cGWDE2KclU"
 ---
 ## Bible Verse
 Hebrews 7:25 (ASV)

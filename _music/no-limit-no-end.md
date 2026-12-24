@@ -7,7 +7,7 @@ cover_image: "/assets/images/music/no-limit-no-end.png"
 # File size should be under 100KB for best performance
 youtube: "https://youtu.be/Q8CI_kJ_P6A"
 youtube_music: "https://music.youtube.com/watch?v=Q8CI_kJ_P6A"
-spotify: ""
+spotify: "https://open.spotify.com/album/4M0vx2m7ghFla9yURjyMdU"
 apple_music: "https://music.apple.com/us/album/no-limit-no-end-single/1871914144"
 amazon_music: ""
 ---

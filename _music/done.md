@@ -5,6 +5,7 @@ cover_image: "/assets/images/music/done.png"
 youtube: "https://youtu.be/8yGFPQEiLNE"
 youtube_music: "https://music.youtube.com/watch?v=8yGFPQEiLNE"
 apple_music: "https://music.apple.com/us/album/done-single/1811311798"
+spotify: "https://open.spotify.com/album/6Kc8VRNdWKkNGboEbsuVNP"
 ---
 ## Bible Verse
 Psalm 18:30 (ASV)
