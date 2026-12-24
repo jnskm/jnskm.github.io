@@ -36,6 +36,8 @@ import job; automate streaming links as much as possible.
 | 34 | merge, push, live check (user approved 2026-12-24) | done | `main` ad5c17c pushed; 130 live files match the build; import run 51622331586 added 35 Spotify links; 54 of 54 Spotify links equal the public list; 0 open Dependabot alerts |
 | 35 | `setup_local_compression.sh` in the jnskm.com folder stops at the start (user decision 2026-12-24) | done | `site-fixes/35-disable-old-setup-script-V01.md` |
 | 36 | verse (from the cover) and lyrics (from the song's Keynote file) for "Exactly As You Are" | done | commit `site-fixes 36` |
+| 37 | the daily import adds a video to the song's existing page when that page has no YouTube link | done; 24 of 24 tests pass, the new test fails on the old code | commit `site-fixes 37` |
+| 38 | pages and covers for the 22 Spotify releases without a page (user decision 2026-12-24) | done | `site-fixes/38-pages-for-22-releases-V01.md` |
 
 ## Task: streaming-links
 
