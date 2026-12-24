@@ -30,7 +30,8 @@ import job; automate streaming links as much as possible.
 | 28 | cover size 1000 px in the compression scripts (user decision 2026-12-24) | done | commit `site-fixes 28` |
 | 29 | the two migration scripts in the jnskm.com folder stop at the start (user decision 2026-12-24) | done | `site-fixes/29-disable-old-migration-scripts-V01.patch` |
 | 30 | `bin/serve` and `build.sh` use Ruby 3.3.14 and the locked gems; preview at port 4010 (user decision 2026-12-24) | done | commit `site-fixes 30` |
-| 31a-31b | verification of 23b and 26-30 (workflow) | running | `site-fixes/31a-`, `31b-*-V01.md` |
+| 31a-31b | verification of 23b and 26-30 (workflow `wf_d44f29ea-9e6`, 6.5 minutes) | done; commits hold, small defects corrected in 32 | `site-fixes/31a-`, `31b-*-V01.md` |
+| 32 | corrections from 31: watcher with a broken link, `.claude/launch.json`, cover sizes in the guides, README limits | done; own tests only | commit `site-fixes 32` |
 
 ## Task: streaming-links
 

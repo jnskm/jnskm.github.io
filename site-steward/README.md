@@ -16,7 +16,7 @@ The current MVP reviews a single homepage URL and produces:
 From the repo root:
 
 ```bash
-python3 site-steward/site-steward review --url http://localhost:4000 --profile ministry
+python3 site-steward/site-steward review --url http://localhost:4010 --profile ministry
 ```
 
 Or from the tool directory:

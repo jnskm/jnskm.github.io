@@ -15,7 +15,7 @@ Automatically compresses images when you commit them to git.
 3. That's it! Images will be compressed automatically when you commit.
 
 **How it works:**
-- When you run `git commit`, it automatically compresses any staged image files
+- When you run `git commit`, it compresses the staged image files. It skips names with a space or an uppercase extension (`.PNG`)
 - The compressed images are automatically added to your commit
 - No manual steps needed!
 
@@ -87,6 +87,8 @@ ruby scripts/compress_images.rb assets/images/books/*.jpg
 ```
 
 ### Shell Script Alternative
+
+This script compresses covers but does not resize them.
 
 ```bash
 # Make script executable (first time only)

@@ -143,7 +143,8 @@ The extraction is deterministic: re-running `extract_book.py` reproduces identic
 - **Git note:** a GitHub Action (`check-new-music`) periodically auto-commits *"Add new music:"*
   to `main`. Before pushing, `git fetch origin && git rebase origin/main` (it only touches
   `.music-tracker.json`, so it rebases cleanly).
-- **Local preview:** `./bin/serve` (runs `ruby -S bundle exec jekyll serve` on frum's Ruby
+- **Local preview (since 2026-12-24):** `./bin/serve`, Ruby 3.3.14 from `.ruby-version`, http://127.0.0.1:4010.
+  Before that date: `./bin/serve` (ran `ruby -S bundle exec jekyll serve` on frum's Ruby
   3.1.2; the `bundle` on PATH is a different Ruby). NOTE: in a bare shell, `bundle exec jekyll`
   fails on a logger/version clash — this session I built by temporarily moving `Gemfile`/`Gemfile.lock`
   aside and running the standalone `jekyll` (4.4.1); `bin/serve` is the intended path.

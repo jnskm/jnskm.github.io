@@ -2,9 +2,9 @@
 title: "Book Title"
 date: 2025-01-01
 cover_image: "/assets/images/books/book-cover.jpg"
-# Recommended image dimensions: 300x450px (6:9 aspect ratio)
+# Recommended image dimensions: 1000x1500px (6:9 aspect ratio)
 # This ensures optimal display and fast loading on all devices
-# File size should be under 100KB for best performance
+# File size should be under 500KB for best performance
 series: "Series Name"  # Optional, e.g., "Tails of Grace"
 ---
 
