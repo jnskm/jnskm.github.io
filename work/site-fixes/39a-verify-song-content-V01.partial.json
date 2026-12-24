@@ -1,0 +1,43 @@
+{
+ "meta": {
+  "task": "site-fixes",
+  "chunk": "39a verify-song-content",
+  "version": "V01",
+  "status": "done",
+  "started": "2026-12-24 09:51:38 PST",
+  "finished": "2026-12-24 09:53:21 PST",
+  "record": "work/site-fixes/39a-verify-song-content-V01.md"
+ },
+ "verdict": "One defect in the checked content: _music/god-with-us.md:14 has the heading of Psalm 17 after Psalm 16:11. The other checked content matches: 22 covers (title; reference on 21, none on Literally Serious), 20 of 21 new verse texts plus Ephesians 1:4-5, 22 iTunes titles, links and dates, 22 Spotify titles, and all 24 lyric stanzas. The same source error is in four scripture.json entries, and two older pages have a wrong word in a verse.",
+ "findings": [
+  {
+   "title": "god-with-us.md: the heading of Psalm 17 follows the text of Psalm 16:11",
+   "evidence": "_music/god-with-us.md:14 ends 'pleasures for evermore. Psalm 17 A Prayer of David.' ebible.org and scrollmapper ASV texts both end at 'evermore.' bible-api.com returns the extra words in the text of Psalm 16:11, and data/library/scripture.json (lines 1910, 1917), which 38_make_release_pages.py reads, contains them.",
+   "is_true_defect": true,
+   "effect": "If published, the God With Us page shows words that are not part of Psalm 16:11. The other 20 new pages with a verse are not affected.",
+   "fix": "Delete ' Psalm 17 A Prayer of David.' from _music/god-with-us.md:14."
+  },
+  {
+   "title": "scripture.json holds the next psalm's heading in four last verses",
+   "evidence": "All 157 ASV verse entries in data/library/scripture.json were compared with ebible.org. Psalm 16:11, 23:6, 46:11 and 100:5 end with the heading of Psalm 17, 24, 47 and 101. The same text is in data/library/library.json.",
+   "is_true_defect": true,
+   "effect": "data/library/ is excluded from the site build, and in the searched site files only god-with-us.md contains such a heading. A page or script that later copies these entries will repeat the error.",
+   "fix": "Correct the four entries, and remove a trailing 'Psalm N ...' heading where scripts store text from bible-api.com. Rebuild library.json afterwards."
+  },
+  {
+   "title": "Two older pages have wrong words in the ASV text (outside commits 36 and 38)",
+   "evidence": "_music/forgiven.md:17 has 'taken it out that way'; both ASV sources have 'taken it out of the way' (Colossians 2:14). _music/more-than-sparrows.md:13 has 'much more value then they'; both have 'than they' (Matthew 6:26). scripture.json also has 'KINGS OF KINGS' for Revelation 19:16, where ebible.org has 'KING OF KINGS'; the search found that wording on no page.",
+   "is_true_defect": true,
+   "effect": "Two song pages show a wrong word in a verse. Not caused by the commits under check.",
+   "fix": "Correct the two pages and the three scripture.json entries."
+  }
+ ],
+ "not_checked": [
+  "Whether the lyrics match the sung audio; they were compared with the slides only.",
+  "A printed 1901 ASV; the comparison used two digital texts, with square brackets and apostrophe style ignored.",
+  "Whether the links open in a browser; Spotify titles came from the oembed endpoint and Apple data from the iTunes lookup.",
+  "The rendered site; no Jekyll build was run in this check.",
+  "Verse text typed on pages from before these commits, except a search for the errors found in scripture.json.",
+  "The other differences between scripture.json and ebible.org (17 verses differ in total) were not judged one by one; some are psalm headings that ebible.org includes in verse 1."
+ ]
+}
