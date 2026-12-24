@@ -1,5 +1,14 @@
 # Session Handoff — JNSKM site
 
+## 2026-12-24 update: Spotify lookup works, local preview repaired
+
+Full handoff: `work/site-fixes/33-handoff-V01.md`. Task index: `work/PROGRESS.md`.
+
+- The Spotify secrets saved on 2026-12-23 work. The daily import adds 35 links by itself.
+- Chunks 25 to 33 are on `task/site-fixes` and wait for the user's approval to push.
+
+---
+
 ## 2026-12-23 update: playlist links and local tool fixes published
 
 Full handoff: `work/site-fixes/24-handoff-V01.md`. Task index: `work/PROGRESS.md`.

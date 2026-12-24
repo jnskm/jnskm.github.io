@@ -32,6 +32,7 @@ import job; automate streaming links as much as possible.
 | 30 | `bin/serve` and `build.sh` use Ruby 3.3.14 and the locked gems; preview at port 4010 (user decision 2026-12-24) | done | commit `site-fixes 30` |
 | 31a-31b | verification of 23b and 26-30 (workflow `wf_d44f29ea-9e6`, 6.5 minutes) | done; commits hold, small defects corrected in 32 | `site-fixes/31a-`, `31b-*-V01.md` |
 | 32 | corrections from 31: watcher with a broken link, `.claude/launch.json`, cover sizes in the guides, README limits | done; own tests only | commit `site-fixes 32` |
+| 33 | handoff | done | `site-fixes/33-handoff-V01.md` |
 
 ## Task: streaming-links
 
