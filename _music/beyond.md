@@ -12,7 +12,14 @@ youtube_music: "https://music.youtube.com/watch?v=8bXS6Y-tn6o"
 
 ## Inspiration
 
-(Add inspiration and background for this song)
+Beyond was written during a time when life felt uncertain.
+There were challenges that seemed bigger than anything that could be solved by sight alone.
+In the middle of these moments, 2 Corinthians 5:7 provided a strong anchor:
+
+"For we walk by faith, not by sight."
+
+This song was created as a reminder that our lives are not limited by what we see.
+In Christ, we live by His promises, His Spirit, and His endless grace.
 
 ## Lyrics
 <pre class="lyrics-content">
