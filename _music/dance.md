@@ -12,7 +12,26 @@ For though the fig-tree shall not flourish, Neither shall fruit be in the vines;
 
 ## Inspiration
 
-(Add inspiration and background for this song)
+Dance was written for the times when life gives little.
+When the fields are empty.
+When the cupboards are bare.
+When it seems there is nothing left to celebrate.
+
+Habakkuk 3:17–19 gives us a clear and steady hope:
+
+"Though the fig tree should not blossom,
+nor fruit be on the vines,
+the produce of the olive fail
+and the fields yield no food,
+the flock be cut off from the fold
+and there be no herd in the stalls,
+yet I will rejoice in the Lord;
+I will take joy in the God of my salvation.
+God, the Lord, is my strength;
+he makes my feet like the deer’s;
+he makes me tread on my high places."
+
+Even when everything is lost, God remains our joy, our strength, and our song.
 
 ## Lyrics
 <pre class="lyrics-content">

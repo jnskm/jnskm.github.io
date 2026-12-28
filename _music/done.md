@@ -14,7 +14,20 @@ As for God, his way is perfect: The word of Jehovah is tried; He is a shield unt
 
 ## Inspiration
 
-(Add inspiration and background for this song)
+Done was written for the days when we feel like we have to race, prove, or chase something.
+When pressure rises.
+When worry grows.
+When it feels like everything depends on us.
+
+Psalm 18:30 reminds us that God is not uncertain:
+
+"This God—his way is perfect;
+the word of the Lord proves true;
+he is a shield for all those who take refuge in him."
+
+God’s plan is already perfect.
+His Word is already true.
+We do not have to build our own salvation — we are invited to rest, trust, and walk in the work that God has already finished.
 
 ## Lyrics
 <pre class="lyrics-content">
