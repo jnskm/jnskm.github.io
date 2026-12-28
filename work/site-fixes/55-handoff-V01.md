@@ -18,7 +18,7 @@ supersedes: 50-handoff-V01.md for the open questions and the next steps
 - origin/main is 99c8bbd, live on jnskm.com. 151 of 151 live files matched the build at chunk 53. Open Dependabot alerts: 0.
 - Commits on task/site-fixes after origin/main are records only and are not pushed. The owner's yes on 2026-12-28 covered
   the push of 99c8bbd; the next push needs a new yes. The daily import job commits to main: run git fetch first.
-- Pages without inspiration text: 79. Pages without lyrics: _template.md all-i-got.md check-the-heart.md lean.md look-to-jesus.md 
+- Song pages without inspiration text: 78 (chunk 52 says 79; that count included _template.md). Song pages without lyrics: all-i-got.md check-the-heart.md lean.md look-to-jesus.md 
 
 # Owner answers, 2026-12-28
 
