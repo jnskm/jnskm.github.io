@@ -12,7 +12,17 @@ Blessed are the poor in spirit: for theirs is the kingdom of heaven. Blessed are
 
 ## Inspiration
 
-(Add inspiration and background for this song)
+Blessed was written for those moments when doing the right thing feels hard.
+When kindness feels overlooked.
+When standing for truth brings tears instead of applause.
+
+Jesus spoke these words on a hillside, surrounded by ordinary people — fishermen, farmers, mothers, and children.
+He looked at their weary faces and said something the world had never heard:
+
+"Blessed are the poor in spirit... blessed are those who mourn... blessed are the peacemakers."
+
+This song reminds us that God's definition of "blessed" is not the world's.
+True blessing comes not from strength or success, but from walking humbly with Him.
 
 ## Lyrics
 <pre class="lyrics-content">

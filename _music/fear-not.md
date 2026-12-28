@@ -14,7 +14,19 @@ Fear thou not, for I am with thee; be not dismayed, for I am thy God; I will str
 
 ## Inspiration
 
-(Add inspiration and background for this song)
+Fear Not was written for the times when fear rises.
+When shadows seem larger than hope.
+When the heart feels small.
+
+Isaiah 41:10 speaks directly into those moments:
+
+"Fear not, for I am with you;
+be not dismayed, for I am your God;
+I will strengthen you, I will help you;
+I will uphold you with my righteous right hand."
+
+God does not promise that fear will never come.
+But He promises that we will never face it alone.
 
 ## Lyrics
 <pre class="lyrics-content">

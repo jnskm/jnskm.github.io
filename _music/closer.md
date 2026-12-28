@@ -14,7 +14,21 @@ O Jehovah, thou hast searched me, and known [me]. Thou knowest my downsitting an
 
 ## Inspiration
 
-(Add inspiration and background for this song)
+Closer was written for the times when we feel unseen.
+When the night is long and quiet.
+When it seems no one hears the cries of our hearts.
+
+Psalm 139 reminds us that God sees us completely — even when no one else does.
+
+"O Lord, You have searched me and known me!
+You know when I sit down and when I rise up;
+You discern my thoughts from afar.
+You search out my path and my lying down and are acquainted with all my ways.
+Even before a word is on my tongue, behold, O Lord, You know it altogether." (Psalm 139:1–4)
+
+This song is a gentle return to the truth:
+We are fully known and deeply loved.
+God is closer than our next breath.
 
 ## Lyrics
 <pre class="lyrics-content">

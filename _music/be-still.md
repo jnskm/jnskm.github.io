@@ -14,7 +14,11 @@ God is our refuge and strength, A very present help in trouble. Therefore will w
 
 ## Inspiration
 
-(Add inspiration and background for this song)
+Storms come in many forms -- fierce weather, broken dreams, losses we never expected. “Be Still” was born in one of those seasons. A season when every safety net gave way. The only thing left standing was the quiet, steady love of God. Psalm 46 whispered through the noise:
+
+“Be still, and know that I am God.”
+
+This song reminds us that even when our lives shake, God never does.
 
 ## Lyrics
 <pre class="lyrics-content">

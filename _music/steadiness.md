@@ -43,14 +43,6 @@ Every joy and every trial,
 You walk with me
 Through every mile.
 
-When the world
-Distracts my eyes,
-You remind me
-Where my anchor lies.
-Every joy and every trial,
-You walk with me
-Through every mile.
-
 You are my steadiness,
 My peace
 When I feel pressed.

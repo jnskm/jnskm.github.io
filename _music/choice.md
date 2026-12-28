@@ -12,7 +12,20 @@ And we know that to them that love God all things work together for good, [even]
 
 ## Inspiration
 
-(Add inspiration and background for this song)
+Choice was written for the times when life brings hardship.
+When the path ahead is unclear.
+When circumstances do not make sense.
+
+Romans 8:28 gives a promise strong enough to steady the heart:
+
+"And we know that in all things God works for the good of those who love Him, who have been called according to His purpose."
+
+Not everything in life is good.
+But God is always good.
+And He works through every hardship, every tear, and every broken piece to accomplish His perfect will.
+
+This song reminds us that each day we have a choice:
+To trust the Lord or turn away.
 
 ## Lyrics
 <pre class="lyrics-content">

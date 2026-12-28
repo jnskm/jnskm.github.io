@@ -12,7 +12,19 @@ For we have not a high priest that cannot be touched with the feeling of our inf
 
 ## Inspiration
 
-(Add inspiration and background for this song)
+You Stayed was written for the times when we feel abandoned.
+When sorrow presses hard.
+When loneliness surrounds the heart.
+
+Colossians 1:27 reminds us of the great mystery and the great hope:
+
+"To them God chose to make known how great among the Gentiles are the riches of the glory of this mystery,
+which is Christ in you, the hope of glory."
+
+Jesus does not stand far off.
+He is not distant from our pain.
+He is with us.
+He is the hope living inside us, even in the hardest moments.
 
 ## Lyrics
 <pre class="lyrics-content">

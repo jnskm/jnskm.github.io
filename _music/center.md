@@ -12,7 +12,15 @@ But the fruit of the Spirit is love, joy, peace, longsuffering, kindness, goodne
 
 ## Inspiration
 
-(Add inspiration and background for this song)
+Center was written for the restless heart — for the days when life feels like a spinning wheel we cannot slow down.
+Noise crowds in, deadlines press harder, and peace feels like a distant memory.
+
+Galatians 5:22 reminds us that peace is not something we create by effort.
+It is a gift of the Spirit.
+
+"But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness..."
+
+This song is a quiet return — a prayer to drift back into the center of His love, where joy and peace overflow, even when the world around us spins fast.
 
 ## Lyrics
 <pre class="lyrics-content">
