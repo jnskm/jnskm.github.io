@@ -54,6 +54,7 @@ import job; automate streaming links as much as possible.
 | 53 | merge, push, live check of 49-52 (user approved 2026-12-28) | done; questions 2-6, 10 and 11 of chunk 50 wait for the user | `site-fixes/53-publication-V01.md` |
 | 54 | Suno lookup: lyrics for All I Got, Check The Heart, Lean, Look To Jesus; wording in God's Got Me, God With Us ("give, walk in light"), Everything To Me (first verse). User answers 2026-12-28: "sit" (God With Us), "share the light" (Need Time Alone, probable), "shine or shout" (Show Up, probable), spacing "함께 하시네" (probable); the pages already have these four | waits for the user to sign in to Suno in Chrome; the public profile @jnskm lists no songs | -- |
 | 55 | handoff: published state, owner answers, Suno lookup steps | done; paused at the owner's request | `site-fixes/55-handoff-V01.md` |
+| 56 | lyrics for the last 4 pages and corrections on 3 pages from the owner's Suno library | done; own tests only; not pushed; one line of Check The Heart waits for the user | `site-fixes/56-suno-lyrics-V01.md` |
 | -- | open after 40: 22 new songs and "Exactly As You Are" have no themes, so they are in no playlist; `data/library` rebuild needs the two "you-see-me" songs separated; playlist layout finds a song page only by its YouTube link; Short imported before the full video keeps the page | waits for the user | `site-fixes/38-*`, `39b-*` |
 
 ## Task: streaming-links
