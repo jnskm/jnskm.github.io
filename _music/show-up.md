@@ -32,7 +32,7 @@ Show up, show up every day
 Stick with love when skies turn gray
 
 We don’t need to win or race
-God just asked for steady grace
+God just asks for steady grace
 Do our best in work and play
 Serve the Lord in every way
 
