@@ -50,6 +50,7 @@ import job; automate streaming links as much as possible.
 | 49 | merge, push, live check of 43-48 (user approved 2026-12-24) | done | `main` 610df6e pushed; Pages deployment and CodeQL succeeded; 151 live files match the build; 0 open Dependabot alerts |
 | 50 | handoff: published state, 11 questions for the owner, steps after the answers | done; paused at the owner's request | `site-fixes/50-handoff-V01.md` |
 | 51 | evidence for questions 7-9 and inspiration drafts for 12 songs from the owner's Word files | done; waits for the owner | `site-fixes/51-devotional-sources-V01.md` |
+| 52 | inspiration texts on 13 song pages; unsung text removed from Can't Feel and Steadiness (user decisions 2026-12-28) | done; own tests only; not pushed | `site-fixes/52-inspirations-and-lyric-cuts-V01.md` |
 | -- | open after 40: 22 new songs and "Exactly As You Are" have no themes, so they are in no playlist; `data/library` rebuild needs the two "you-see-me" songs separated; playlist layout finds a song page only by its YouTube link; Short imported before the full video keeps the page | waits for the user | `site-fixes/38-*`, `39b-*` |
 
 ## Task: streaming-links

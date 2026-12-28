@@ -14,7 +14,19 @@ Wherefore we faint not; but though our outward man is decaying, yet our inward m
 
 ## Inspiration
 
-(Add inspiration and background for this song)
+Eternal was written for the times when this life feels hard.
+When pain is real.
+When hope seems far away.
+
+2 Corinthians 4:16–18 lifts our eyes beyond what we see:
+
+"So we do not lose heart. Though our outer self is wasting away, our inner self is being renewed day by day.
+For this light momentary affliction is preparing for us an eternal weight of glory beyond all comparison,
+as we look not to the things that are seen but to the things that are unseen.
+For the things that are seen are transient, but the things that are unseen are eternal."
+
+This world is not the end.
+God is preparing something far greater, far longer lasting, and far more beautiful than anything we can imagine.
 
 ## Lyrics
 <pre class="lyrics-content">
