@@ -19,11 +19,35 @@ Thou wilt keep [him] in perfect peace, [whose] mind [is] stayed [on thee]; becau
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+We try to find peace in a busy day,
+Checkin’ boxes, hopin’ stress goes away.
+But every time we finish one,
+Another task has just begun.
 
-[Chorus]
-(Add lyrics here)
+Don’t look around — look to Jesus.
+Don’t stress at home, at work, or church — He sees us.
+Don’t carry the weight of what people say,
+Let the Lord be our peace today.
+
+The more we try, the more we fall,
+The list gets longer — we lose it all.
+But when we fix our eyes above,
+We find deep rest in perfect love.
+
+Don’t look around — look to Jesus.
+Don’t stress at home, at work, or church — He sees us.
+Don’t carry the weight of what people say,
+Let the Lord be our peace today.
+
+You don’t need to have it all together.
+You don’t need to prove your worth to anyone ever.
+It’s loud out there — but God gives peace.
+He’s steady. He’s close. Let the worry cease.
+
+Don’t look around — look to Jesus.
+Don’t stress at home, at work, or church — He sees us.
+Don’t carry the weight of what people say,
+Let the Lord be our peace today.
 </pre>
 
 ## Listen On
