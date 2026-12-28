@@ -12,7 +12,19 @@ How long, O Jehovah? wilt thou forget me for ever? How long wilt thou hide thy f
 
 ## Inspiration
 
-(Add inspiration and background for this song)
+Can't Feel was written for those moments when God feels far away.
+When prayers seem unanswered.
+When silence feels heavier than the words we try to pray.
+
+Psalm 13 begins with David crying out,
+"How long, O Lord? Will you forget me forever?"
+
+He doesn't hide his struggle.
+He doesn't pretend everything is fine.
+And yet, even through tears, David holds on to a simple, unbreakable truth:
+"But I trust in Your unfailing love."
+
+This song is a prayer from the in-between — from the quiet spaces where we cannot feel Him, but choose to believe He is still holding us.
 
 ## Lyrics
 <pre class="lyrics-content">
@@ -100,27 +112,6 @@ Mmm…
 You’re still here…
 When I can’t feel a thing
 Your love surrounds me still…
-
-When I can’t feel You
-You’re still holdin’ me
-
-Even when the night
-Won’t break
-You don’t ever leave
-
-In the silence,
-In the shadows
-You’re still near
-I am not alone
-You’re still here
-
-Yeah,
-I’ll trust in Your unfailing love
-Even if I can’t feel nothin’
-
-You’re still my God
-And I will sing…
-You’re still here…
 </pre>
 
 ## Listen On

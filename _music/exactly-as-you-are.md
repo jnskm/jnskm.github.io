@@ -18,7 +18,31 @@ even as he chose us in him before the foundation of the world, that we should be
 
 ## Inspiration
 
-(Add inspiration and background for this song)
+Before God made the world, He chose us.
+
+"Even as he chose us in him before the foundation of the world, that we should be holy and without blemish before him in love." Ephesians 1:4
+
+Before success.
+Before the fall.
+Before we did anything at all.
+
+We count our wins. We hide our scars.
+We compare. We compete.
+But we cannot earn the love of God.
+He gave it first, in Jesus.
+
+Not my record.
+Not my past.
+Grace wrote my name.
+
+He chose me to be His child.
+He is the One who makes me holy.
+
+I am His.
+Already chosen.
+Already loved.
+
+Exactly as I am.
 
 ## Lyrics
 <pre class="lyrics-content">
