@@ -19,11 +19,50 @@ for they all did cast in of their superfluity; but she of her want did cast in a
 
 ## Lyrics
 <pre class="lyrics-content">
-[Verse 1]
-(Add lyrics here)
+Two coins in my hand
+Don’t look like much to man
+But You see what I bring
+You hear everything
 
-[Chorus]
-(Add lyrics here)
+Hard days, empty plate
+Still I show up and wait
+You don’t count the gold
+You just want my soul
+
+All I got — I give it up
+You are enough — You fill my cup
+Don’t know how — but I believe
+You won’t leave — You’re here with me
+
+Rich ones gave from their wealth
+I give from nothin’ else
+I give my fear and fight
+You say that’s alright
+
+Tired hands, worn-out shoes
+Not much left to lose
+But I lift it high
+And I testify
+
+All I got — I give it up
+You are enough — You fill my cup
+Don’t know how — but I believe
+You won’t leave — You’re here with me
+
+She gave two coins, and You called it gold
+She gave her all, though the world said no
+She didn’t wait till life was fine
+She gave in faith, and You called it mine
+
+So I’m not waitin’ to have it all
+I give You now — I give it small
+You’re not askin’ for a show
+You just want my soul to grow
+
+All I got — I give it up
+You are enough — You fill my cup
+Don’t know how — but I believe
+You won’t leave — You’re here with me
 </pre>
 
 ## Listen On

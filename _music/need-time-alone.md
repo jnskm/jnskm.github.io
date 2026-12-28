@@ -20,7 +20,7 @@ And in the morning, a great while before day, he rose up and went out, and depar
 ## Lyrics
 <pre class="lyrics-content">
 I love the laughter, I love the sound
-Good food and friends all gather round
+Good food and friends all gathered ’round
 We talk for hours, we share the light
 But I feel the pull when it’s late at night
 

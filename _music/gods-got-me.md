@@ -48,14 +48,14 @@ God’s got me, yeah, He’s in control
 I don’t stress when the storm gets loud
 God’s on my side and I say it proud
 He beat the world, He paid the cost
-I might feel shaken, but I’m…
+I might feel shaken, but I’m never lost
 
 God’s got me, I ain’t letting go
 Walking with me through the highs and lows
 Trouble comes, but I already know
 God’s got me, yeah, He’s in control
 
-Yeah, I’m safe and sound
+God’s got me, yeah, I’m safe and sound
 He lifts me up when I hit the ground
 Life gets rough, but He runs the show
 God’s got me, yeah, He’s in control
