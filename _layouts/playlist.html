@@ -56,7 +56,6 @@ layout: default
             <div class="playlist-song-info">
               <p class="playlist-song-title">
                 {{ song.title }}
-                {% if song.collaboration %}<span class="playlist-song-qualifier"> · {{ song.collaboration }}</span>{% endif %}
                 {% if song.is_remix %}<span class="playlist-song-qualifier"> · Remix</span>{% endif %}
                 {% if song.is_korean %}<span class="playlist-song-qualifier"> · Korean</span>{% endif %}
               </p>
