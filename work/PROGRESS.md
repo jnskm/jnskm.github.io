@@ -56,6 +56,7 @@ import job; automate streaming links as much as possible.
 | 55 | handoff: published state, owner answers, Suno lookup steps | done; paused at the owner's request | `site-fixes/55-handoff-V01.md` |
 | 56 | lyrics for the last 4 pages and corrections on 3 pages from the owner's Suno library | done; own tests only; pushed 2026-12-28; one line of Check The Heart waits for the user | `site-fixes/56-suno-lyrics-V01.md` |
 | 57 | merge, push, live check of 53-56 (user approved 2026-12-28) | done; one Check The Heart line waits for the user | `site-fixes/57-publication-V01.md` |
+| 58 | Suno profile names Mareon and KA Choir removed from the playlist pages (user decisions 2026-12-29) | done; own tests only | `site-fixes/58-playlist-profile-labels-V01.md` |
 | -- | open after 40: 22 new songs and "Exactly As You Are" have no themes, so they are in no playlist; `data/library` rebuild needs the two "you-see-me" songs separated; playlist layout finds a song page only by its YouTube link; Short imported before the full video keeps the page | waits for the user | `site-fixes/38-*`, `39b-*` |
 
 ## Task: streaming-links
